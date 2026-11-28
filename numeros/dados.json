@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-11-28T09:59:22",
- "seguidores": 7739,
+ "atualizado_em": "2026-11-28T11:03:04",
+ "seguidores": 7757,
  "posts": 73,
  "t28": {
-  "views": 216564,
-  "accounts_engaged": 8261,
-  "total_interactions": 19734,
-  "profile_views": 7800,
-  "likes": 9960,
-  "comments": 671,
-  "shares": 2674,
-  "saves": 1557,
+  "views": 217310,
+  "accounts_engaged": 8275,
+  "total_interactions": 19780,
+  "profile_views": 7818,
+  "likes": 9997,
+  "comments": 672,
+  "shares": 2675,
+  "saves": 1561,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-11-28",
-   "valor": 1271
+   "valor": 1732
   }
  ],
  "seguidores_serie": [
@@ -273,8 +273,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1095.8,
-   "views": 1393.6,
+   "alcance": 1096.3,
+   "views": 1394.3,
    "compart": 32.0,
    "salvos": 6.7,
    "seguidores": null,
@@ -283,8 +283,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 880.5,
-   "views": 1352.2,
+   "alcance": 880.7,
+   "views": 1352.8,
    "compart": 6.4,
    "salvos": 4.8,
    "seguidores": 2.8,
@@ -356,8 +356,8 @@
    "titulo": "Seu advogado nunca te pediu Pix. Esse aqui pediu."
   },
   {
-   "views": 2729,
-   "alcance": 1956,
+   "views": 2732,
+   "alcance": 1959,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -366,9 +366,9 @@
   }
  ],
  "canais": {
-  "instagram": 768,
+  "instagram": 769,
   "comentario": 155,
-  "whatsapp": 430
+  "whatsapp": 432
  },
  "por_dia": [
   [
@@ -529,9 +529,9 @@
   ],
   [
    "2026-11-28",
-   5
+   8
   ]
  ],
  "repositorio": 62,
- "total_publico": 1353
+ "total_publico": 1356
 }
