@@ -96,7 +96,7 @@ nav.abas button.ativa{background:var(--linha);color:var(--texto)}
 pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:var(--fundo);border-radius:10px;padding:10px;margin:10px 0 0;max-height:220px;overflow:auto}
 .aviso{font-size:12px;color:var(--apagado);margin-top:8px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#fff;color:#111;font-weight:700;padding:10px 16px;border-radius:24px;box-shadow:0 6px 24px rgba(0,0,0,.4);z-index:9;display:none}
-#cur-view .filtros{gap:4px}#cur-view .filtros button{padding:7px 9px;font-size:12.5px}.tiras{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px}.mini{position:relative;flex:0 0 auto;width:96px}.mini img{width:96px;height:120px;object-fit:cover;border-radius:8px;background:#222;display:block}.mini span{position:absolute;left:5px;bottom:5px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.mini.vid,.mini.vid img{width:120px}.mini.vid img{height:213px}.mini .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;text-shadow:0 1px 8px #000}</style>
+#cur-view .filtros{gap:4px}#cur-view .filtros button{padding:7px 9px;font-size:12.5px}.tiras{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px}.mini{position:relative;flex:0 0 auto;width:96px}.mini img{width:96px;height:120px;object-fit:cover;border-radius:8px;background:#222;display:block}.mini span{position:absolute;left:5px;bottom:5px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.mini.vid,.mini.vid img{width:120px}.mini.vid img{height:213px}.mini .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;text-shadow:0 1px 8px #000}.cartao.tema{margin-bottom:8px;padding:12px}.tema-t{font-size:15px;line-height:1.4;margin-top:4px}.tema-c{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.tema-b{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}.tema-b button{border:0;border-radius:10px;padding:10px 2px;font-size:12.5px;font-weight:800;min-width:0}.tema-b button:disabled{opacity:.35}</style>
 </head>
 <body>
 <main>
@@ -143,8 +143,8 @@ pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:
   <div id="producao-view" hidden><div class="cartao"><div style="font-weight:800">Produção</div><div class="sub">O que você enviou para Produção. A sessão Pautas olha esta lista antes de cada sugestão. O tema que você escolher com ela sai daqui; o que não escolher continua.</div></div><div id="producao"><div class="vazio">Carregando…</div></div></div>
   <div id="biblioteca-view" hidden><div class="cartao"><div style="font-weight:800">Biblioteca</div><div class="sub">Conteúdos prontos que ainda não têm data para sair, em fila. Para escolher um quando faltar ideia. Em carrossel, "Agendar para" põe a peça na Curadoria no dia escolhido, se as aprovações estiverem em ordem; aí ela sai daqui. Stories e Reels ficam só como pedido. Nada aqui publica.</div></div><div id="biblioteca"><div class="vazio">Carregando…</div></div></div>
   <div id="pautas-view" hidden><div class="cartao"><div style="font-weight:800">Pautas</div><div class="sub">Ideias de conteúdo. Enviar manda a ideia para Produção. Sugestões da Pautas que você não escolher voltam para cá. Ideia que virou conteúdo sai da lista. Descartar tira a ideia da lista.</div></div><div id="pautas"><div class="vazio">Carregando…</div></div></div>
-  <div class="sub" style="margin:6px 2px 10px">Poste de cima para baixo: a ordem alterna um post que favorece a direita, um que favorece a esquerda e um neutro ou sem prova.</div>
-  <div class="sub" style="margin-bottom:10px">Toque num item para abrir. Salve as imagens (já na ordem do carrossel), copie a legenda, poste no Instagram e marque como publicado: aparece para os dois.</div>
+  <div id="temas-topo"><div class="filtros"><button class="ativa" id="s-todos" onclick="subTema(false)">Todos</button><button id="s-rev" onclick="subTema(true)">Em revisão</button></div>
+  <div class="sub" id="temas-aviso" style="margin:0 2px 10px"></div></div>
   <div id="cands"><div class="vazio">Carregando…</div></div>
 </div>
 <div class="toast" id="toast"></div>
@@ -411,7 +411,7 @@ async function novoQuadro(){
   try{ await pedirPend("", new URLSearchParams({quadro: nome})); }catch(e){ toast("Não consegui criar"); }
 }
 function filtro(f){ filtroAtual = f; $("f-pend").classList.toggle("ativa", f === "pendente"); $("f-pau").classList.toggle("ativa", f === "pautas"); $("f-bib").classList.toggle("ativa", f === "biblioteca"); $("f-pro").classList.toggle("ativa", f === "producao"); $("producao-view").hidden = f !== "producao"; $("biblioteca-view").hidden = f !== "biblioteca";
-  $("pautas-view").hidden = f !== "pautas"; { const x = f === "pautas" || f === "biblioteca" || f === "producao", c = $("cands"); c.hidden = x; if (c.previousElementSibling) c.previousElementSibling.hidden = x; if (c.previousElementSibling && c.previousElementSibling.previousElementSibling) c.previousElementSibling.previousElementSibling.hidden = x; }
+  $("pautas-view").hidden = f !== "pautas"; { const x = f === "pautas" || f === "biblioteca" || f === "producao"; $("cands").hidden = x; $("temas-topo").hidden = x; }
   if (f === "pautas") carregarPautas(); else if (f === "biblioteca") carregarBiblioteca(); else if (f === "producao") carregarProducao(); else desenharCur(); }
 let bibDados = null, bibTipo = ler("bibTipo") || "Stories";
 function tipoPeca(c){ const f = (c.formato || "").toLowerCase(); return f.startsWith("reels") ? "Reels" : f.startsWith("carrossel") ? "Carrossel" : "Stories"; }
@@ -817,47 +817,54 @@ async function carregarAmao(){
        if (JSON.stringify(novo) !== JSON.stringify(amao) && !(document.activeElement && document.activeElement.tagName === "TEXTAREA")){ amao = novo; desenharAmao(); } }
   catch(e){}
 }
-async function carregarCur(){
-  // Lições da auditoria fora da Curadoria por enquanto (Roberta, 23/11; volta a ser decidido na quinta, 26/11).
-  carregarDia();
-  try{
-    const r = await fetch(BASE + "/cockpit/curadoria", {headers: H(), cache: "no-store"});
-    candidatos = (await r.json()).itens; desenharCur();
-  }catch(e){ $("cands").innerHTML = '<div class="vazio">Sem conexão com o robô.</div>'; }
-}
+let temasRevisao = false;
 function quando(iso){ if(!iso) return ""; const d = new Date(iso); return d.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"}) + " " + d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
+async function carregarCur(){
+  try{
+    const r = await fetch(BASE + "/cockpit/temas", {headers: H(), cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    candidatos = (await r.json()).itens; desenharCur();
+  }catch(e){ $("cands").innerHTML = '<div class="vazio">Não consegui carregar a lista agora.</div>'; }
+}
+function subTema(v){ temasRevisao = v; desenharCur(); }
+const CANAL_TEMA = {instagram: "Direct", whatsapp: "WhatsApp", comentario: "Comentário", email: "E-mail"};
 function desenharCur(){
-  const lista = candidatos.filter(c => c.status === filtroAtual);
-  $("f-pend").textContent = `Para postar (${candidatos.filter(c => c.status === "pendente").length})`;
+  const todos = candidatos.filter(c => !c.revisao), rev = candidatos.filter(c => c.revisao), lista = temasRevisao ? rev : todos;
+  $("f-pend").textContent = `Para postar (${todos.length})`;
+  $("s-todos").textContent = `Todos (${todos.length})`; $("s-rev").textContent = `Em revisão (${rev.length})`;
+  $("s-todos").classList.toggle("ativa", !temasRevisao); $("s-rev").classList.toggle("ativa", temasRevisao);
+  $("temas-aviso").textContent = temasRevisao ? "Separados para você avaliar. Aqui não vencem e ninguém é avisado."
+    : "Todas as consultas, as mais novas primeiro. A cor mostra o resultado da checagem.";
   if (!lista.length){ $("cands").innerHTML = '<div class="vazio">Nada aqui.</div>'; return; }
+  const aviso = (t, bg, fg) => `<span class="chip" style="background:${bg || "var(--linha)"};color:${fg || "var(--texto)"}">${t}</span>`;
   $("cands").innerHTML = lista.map(c => {
-    const [bg, fg] = corRotulo(c.rotulo), aberto = abertos[c.id];
-    const meta = c.status === "publicado_manual"
-      ? `publicado por ${c.publicado_por === "roberta" ? "Roberta" : c.publicado_por === "helio" ? "Helio" : "?"} · ${quando(c.publicado_em)}`
-      : `${c.ordem ? "#" + c.ordem + " · " : ""}${({direita: "favorece a direita", esquerda: "favorece a esquerda", neutro: "neutro / sem prova"})[c.lado] || ""}${c.lado ? " · " : ""}${quando(c.criado_em)} · ${c.imagens.length === 2 ? "carrossel (original + card)" : "só o card"}${c.recebido > 1 ? " · pedido " + c.recebido + "×" : ""}${c.idioma === "en" ? " · 🇺🇸 @fakenometer" : ""}`;
-    const fotos = c.imagens.map((q, i) => `<div class="n"><img id="img-${c.id}-${q}" alt=""><span>${i + 1}</span></div>`).join("");
-    const acoes = c.status === "publicado_manual"
-      ? `<button class="b-desc" onclick="acao('${c.id}','desfazer')">↩︎ Desfazer</button>`
-      : (c.imagens.length === 2
-          // Uma imagem por vez: no iPhone, compartilhar as duas juntas às vezes
-          // só salva uma nas Fotos (Roberta, 2026-10-20).
-          ? `<button class="b-salvar" onclick="salvar('${c.id}','original')">📲 Salvar 1 · post original</button>
-             <button class="b-salvar" onclick="salvar('${c.id}','card')">📲 Salvar 2 · card</button>`
-          : `<button class="b-salvar" onclick="salvar('${c.id}')" style="grid-column:1/-1">📲 Salvar o card</button>`) +
-        `
-         <button class="b-copiar" onclick="copiar('${c.id}')">📋 Copiar legenda</button>
-         <button class="b-feito" onclick="acao('${c.id}','publicado')">✅ Publiquei</button>
-         <div style="grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px"><button class="b-copiar" onclick="acao('${c.id}','para_pautas')">Pautas</button><button class="b-copiar" onclick="acao('${c.id}','para_producao')">Produção</button><button class="b-desc" onclick="acao('${c.id}','descartar')">Excluir</button></div>`;
-    return `<div class="cand"><div class="cab" onclick="abrir('${c.id}')">
-        <div class="titulo"><div style="font-weight:700">${esc(c.titulo) || "(sem título)"}</div><div class="meta">${meta}</div></div>
-        <span class="chip" style="background:${bg};color:${fg}">${esc(nomeRotulo(c.rotulo))}</span></div>
-      ${aberto ? `<div class="corpo"><div class="fotos">${fotos}</div>
-        <div class="acoes">${acoes}</div>
-        ${blocoMusica(c.musica)}
-        <pre class="leg">${esc(c.legenda)}</pre>
-        <div class="aviso">${c.imagens.length === 2 ? "Salve a 1 e depois a 2. " : ""}Se o botão não salvar: toque e segure cada imagem acima → <b>Adicionar às Fotos</b>. No Instagram: + → Post → ícone de várias fotos → escolha a 1 e depois a 2 → cole a legenda.</div></div>` : ""}</div>`;
+    const [bg, fg] = (c.rotulo || "").startsWith("Em parte") ? ["var(--amarelo)", "#111"] : corRotulo(c.rotulo);
+    const nome = c.rotulo === "Inconclusivo" ? "Sem prova" : c.rotulo === "Sem afirmação verificável" ? "Sem afirmação" : c.rotulo;
+    const chips = [c.corrigir ? aviso("corrigir no Instagram", "var(--vermelho)", "#fff") : "", nome ? aviso(esc(nome), bg, fg) : "",
+      c.golpe ? aviso("golpe") : "", c.sem_fonte ? aviso("sem fonte") : "", c.equipe ? aviso("equipe") : ""].join("");
+    const bt = (classe, qual, texto, trava) => `<button class="${classe}" ${trava ? "disabled" : ""} onclick="acaoTema('${esc(c.id)}','${qual}')">${texto}</button>`;
+    const semTema = !(c.titulo || "").trim();
+    return `<div class="cartao tema">
+      <div class="sub">${quando(c.em)} · ${esc(CANAL_TEMA[c.canal] || c.canal || "canal não registrado")}${c.pedidos > 1 ? " · pedido " + c.pedidos + "×" : ""}</div>
+      <div class="tema-t">${semTema ? '<span style="color:var(--apagado)">Mensagem sem tema identificado</span>' : esc(c.titulo)}</div>
+      <div class="tema-c">${chips}</div>
+      <div class="tema-b">${c.revisao ? bt("b-desc", "voltar", "Voltar") : bt("b-salvar", "revisar", "Revisar")}${bt("b-copiar", "para_pautas", "Pautas", semTema)}${bt("b-feito", "para_producao", "Produção", semTema)}${bt("b-desc", "descartar", "Excluir")}</div></div>`;
   }).join("");
-  lista.filter(c => abertos[c.id]).forEach(c => c.imagens.forEach(q => mostrarImg(c.id, q)));
+}
+let temaOcupado = false;
+async function acaoTema(id, qual){
+  if (temaOcupado) return; temaOcupado = true;
+  try{
+    const r = await fetch(`${BASE}/cockpit/temas/${id}/${qual}`, {method: "POST", headers: H()});
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json(), c = candidatos.find(x => x.id === id);
+    if (j.ja_decidido) toast("Esse tema já tinha sido decidido");
+    else toast({revisar: "Separado em revisão", voltar: "Voltou para Todos", para_pautas: "Enviado para Pautas", para_producao: "Enviado para Produção", descartar: "Excluído"}[qual]);
+    if (c && !j.ja_decidido && (qual === "revisar" || qual === "voltar")) c.revisao = qual === "revisar";
+    else candidatos = candidatos.filter(x => x.id !== id);
+    desenharCur();
+  }catch(e){ toast("Não consegui salvar: sem conexão?"); }
+  finally{ temaOcupado = false; }
 }
 function abrir(id){ abertos[id] = !abertos[id]; desenharCur(); }
 async function blobImg(id, q){
