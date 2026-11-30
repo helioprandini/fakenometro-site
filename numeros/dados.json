@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-11-30T02:58:19",
+ "atualizado_em": "2026-11-30T04:01:23",
  "seguidores": 8350,
  "posts": 74,
  "t28": {
-  "views": 241612,
+  "views": 241704,
   "accounts_engaged": 8633,
-  "total_interactions": 20758,
-  "profile_views": 8418,
+  "total_interactions": 20757,
+  "profile_views": 8420,
   "likes": 10600,
   "comments": 703,
   "shares": 2734,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-11-29",
-   "valor": 10803
+   "valor": 10818
   }
  ],
  "seguidores_serie": [
@@ -275,8 +275,8 @@
   {
    "grupo": "reels",
    "posts": 32,
-   "alcance": 1143.1,
-   "views": 1452.7,
+   "alcance": 1143.2,
+   "views": 1452.8,
    "compart": 33.7,
    "salvos": 7.0,
    "seguidores": null,
@@ -285,8 +285,8 @@
   {
    "grupo": "carrossel",
    "posts": 18,
-   "alcance": 853.6,
-   "views": 1315.0,
+   "alcance": 853.9,
+   "views": 1315.6,
    "compart": 6.6,
    "salvos": 4.5,
    "seguidores": 2.6,
@@ -349,8 +349,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2811,
-   "alcance": 1998,
+   "views": 2813,
+   "alcance": 2001,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-23",
