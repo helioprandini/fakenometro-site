@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-02T15:59:08",
- "seguidores": 8719,
+ "atualizado_em": "2026-12-02T17:02:31",
+ "seguidores": 8730,
  "posts": 78,
  "t28": {
-  "views": 252984,
-  "accounts_engaged": 8801,
-  "total_interactions": 21065,
-  "profile_views": 8598,
-  "likes": 10749,
-  "comments": 715,
-  "shares": 2743,
-  "saves": 1789,
+  "views": 253609,
+  "accounts_engaged": 8821,
+  "total_interactions": 21114,
+  "profile_views": 8623,
+  "likes": 10774,
+  "comments": 717,
+  "shares": 2750,
+  "saves": 1794,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-02",
-   "valor": 3028
+   "valor": 3289
   }
  ],
  "seguidores_serie": [
@@ -277,8 +277,8 @@
   {
    "grupo": "reels",
    "posts": 32,
-   "alcance": 1153.1,
-   "views": 1467.1,
+   "alcance": 1155.7,
+   "views": 1472.1,
    "compart": 33.8,
    "salvos": 7.4,
    "seguidores": null,
@@ -287,9 +287,9 @@
   {
    "grupo": "carrossel",
    "posts": 18,
-   "alcance": 872.1,
-   "views": 1342.8,
-   "compart": 6.8,
+   "alcance": 872.8,
+   "views": 1343.4,
+   "compart": 6.9,
    "salvos": 4.1,
    "seguidores": 2.7,
    "visitas_perfil": 9.3
@@ -297,7 +297,7 @@
  ],
  "top": [
   {
-   "views": 7025,
+   "views": 7026,
    "alcance": 4946,
    "compart": 292,
    "formato": "reels",
@@ -306,7 +306,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5526,
+   "views": 5527,
    "alcance": 3941,
    "compart": 47,
    "formato": "reels",
@@ -333,6 +333,15 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
+   "views": 2891,
+   "alcance": 2052,
+   "compart": 16,
+   "formato": "carrossel",
+   "quando": "2026-11-23",
+   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
+   "titulo": "O que é o fakenometro?"
+  },
+  {
    "views": 2889,
    "alcance": 2231,
    "compart": 2,
@@ -340,15 +349,6 @@
    "quando": "2026-10-30",
    "link": "https://www.instagram.com/reel/DfIyqdrpnyM/",
    "titulo": "Charuto engorda? Segundo a revista piauí, Daniel Vorcaro perguntou isso ao ChatGPT. A gent"
-  },
-  {
-   "views": 2884,
-   "alcance": 2046,
-   "compart": 15,
-   "formato": "carrossel",
-   "quando": "2026-11-23",
-   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
-   "titulo": "O que é o fakenometro?"
   },
   {
    "views": 2854,
@@ -370,7 +370,7 @@
   }
  ],
  "canais": {
-  "instagram": 812,
+  "instagram": 816,
   "comentario": 162,
   "whatsapp": 514
  },
@@ -549,9 +549,9 @@
   ],
   [
    "2026-12-02",
-   15
+   19
   ]
  ],
- "repositorio": 65,
- "total_publico": 1488
+ "repositorio": 66,
+ "total_publico": 1492
 }
