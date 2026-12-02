@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-02T05:45:31",
- "seguidores": 8636,
+ "atualizado_em": "2026-12-02T07:02:45",
+ "seguidores": 8648,
  "posts": 77,
  "t28": {
-  "views": 247571,
-  "accounts_engaged": 8676,
-  "total_interactions": 20763,
-  "profile_views": 8451,
-  "likes": 10600,
+  "views": 248576,
+  "accounts_engaged": 8730,
+  "total_interactions": 20788,
+  "profile_views": 8477,
+  "likes": 10620,
   "comments": 694,
-  "shares": 2700,
-  "saves": 1762,
+  "shares": 2701,
+  "saves": 1765,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-02",
-   "valor": 176
+   "valor": 720
   }
  ],
  "seguidores_serie": [
@@ -277,8 +277,8 @@
   {
    "grupo": "reels",
    "posts": 31,
-   "alcance": 1176.6,
-   "views": 1494.4,
+   "alcance": 1177.8,
+   "views": 1495.2,
    "compart": 33.6,
    "salvos": 7.2,
    "seguidores": null,
@@ -287,8 +287,8 @@
   {
    "grupo": "carrossel",
    "posts": 19,
-   "alcance": 912.6,
-   "views": 1395.1,
+   "alcance": 913.8,
+   "views": 1396.1,
    "compart": 6.6,
    "salvos": 4.6,
    "seguidores": 2.5,
@@ -342,8 +342,8 @@
    "titulo": "Charuto engorda? Segundo a revista piauí, Daniel Vorcaro perguntou isso ao ChatGPT. A gent"
   },
   {
-   "views": 2864,
-   "alcance": 2038,
+   "views": 2868,
+   "alcance": 2044,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -370,9 +370,9 @@
   }
  ],
  "canais": {
-  "instagram": 803,
+  "instagram": 805,
   "comentario": 162,
-  "whatsapp": 508
+  "whatsapp": 509
  },
  "por_dia": [
   [
@@ -546,8 +546,12 @@
   [
    "2026-12-01",
    38
+  ],
+  [
+   "2026-12-02",
+   3
   ]
  ],
  "repositorio": 65,
- "total_publico": 1473
+ "total_publico": 1476
 }
