@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-02T07:02:45",
- "seguidores": 8648,
+ "atualizado_em": "2026-12-02T08:05:37",
+ "seguidores": 8657,
  "posts": 77,
  "t28": {
-  "views": 248576,
+  "views": 249168,
   "accounts_engaged": 8730,
-  "total_interactions": 20788,
-  "profile_views": 8477,
-  "likes": 10620,
+  "total_interactions": 20800,
+  "profile_views": 8490,
+  "likes": 10629,
   "comments": 694,
-  "shares": 2701,
-  "saves": 1765,
+  "shares": 2702,
+  "saves": 1766,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-02",
-   "valor": 720
+   "valor": 996
   }
  ],
  "seguidores_serie": [
@@ -277,8 +277,8 @@
   {
    "grupo": "reels",
    "posts": 31,
-   "alcance": 1177.8,
-   "views": 1495.2,
+   "alcance": 1178.2,
+   "views": 1495.6,
    "compart": 33.6,
    "salvos": 7.2,
    "seguidores": null,
@@ -287,8 +287,8 @@
   {
    "grupo": "carrossel",
    "posts": 19,
-   "alcance": 913.8,
-   "views": 1396.1,
+   "alcance": 914.0,
+   "views": 1396.6,
    "compart": 6.6,
    "salvos": 4.6,
    "seguidores": 2.5,
@@ -342,7 +342,7 @@
    "titulo": "Charuto engorda? Segundo a revista piauí, Daniel Vorcaro perguntou isso ao ChatGPT. A gent"
   },
   {
-   "views": 2868,
+   "views": 2873,
    "alcance": 2044,
    "compart": 15,
    "formato": "carrossel",
