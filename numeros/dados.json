@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-02T14:55:49",
- "seguidores": 8710,
+ "atualizado_em": "2026-12-02T15:59:08",
+ "seguidores": 8719,
  "posts": 78,
  "t28": {
-  "views": 252248,
-  "accounts_engaged": 8785,
-  "total_interactions": 20951,
-  "profile_views": 8573,
-  "likes": 10716,
-  "comments": 709,
-  "shares": 2712,
-  "saves": 1784,
+  "views": 252984,
+  "accounts_engaged": 8801,
+  "total_interactions": 21065,
+  "profile_views": 8598,
+  "likes": 10749,
+  "comments": 715,
+  "shares": 2743,
+  "saves": 1789,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-02",
-   "valor": 2511
+   "valor": 3028
   }
  ],
  "seguidores_serie": [
@@ -271,24 +271,24 @@
   "2026-11-29": 19,
   "2026-11-30": 11,
   "2026-12-01": 8,
-  "2026-12-02": 2
+  "2026-12-02": 3
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 32,
-   "alcance": 1148.6,
-   "views": 1461.0,
-   "compart": 32.6,
-   "salvos": 7.2,
+   "alcance": 1153.1,
+   "views": 1467.1,
+   "compart": 33.8,
+   "salvos": 7.4,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 18,
-   "alcance": 871.8,
-   "views": 1342.0,
+   "alcance": 872.1,
+   "views": 1342.8,
    "compart": 6.8,
    "salvos": 4.1,
    "seguidores": 2.7,
@@ -306,7 +306,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5525,
+   "views": 5526,
    "alcance": 3941,
    "compart": 47,
    "formato": "reels",
@@ -342,7 +342,7 @@
    "titulo": "Charuto engorda? Segundo a revista piauí, Daniel Vorcaro perguntou isso ao ChatGPT. A gent"
   },
   {
-   "views": 2879,
+   "views": 2884,
    "alcance": 2046,
    "compart": 15,
    "formato": "carrossel",
@@ -351,7 +351,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 2852,
+   "views": 2854,
    "alcance": 1867,
    "compart": 6,
    "formato": "carrossel",
@@ -372,7 +372,7 @@
  "canais": {
   "instagram": 812,
   "comentario": 162,
-  "whatsapp": 513
+  "whatsapp": 514
  },
  "por_dia": [
   [
@@ -549,9 +549,9 @@
   ],
   [
    "2026-12-02",
-   14
+   15
   ]
  ],
  "repositorio": 65,
- "total_publico": 1487
+ "total_publico": 1488
 }
