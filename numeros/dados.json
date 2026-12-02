@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-02T03:40:11",
- "seguidores": 8624,
+ "atualizado_em": "2026-12-02T04:42:55",
+ "seguidores": 8626,
  "posts": 77,
  "t28": {
-  "views": 256534,
+  "views": 256805,
   "accounts_engaged": 8933,
-  "total_interactions": 21196,
-  "profile_views": 8669,
-  "likes": 10862,
+  "total_interactions": 21200,
+  "profile_views": 8675,
+  "likes": 10866,
   "comments": 714,
   "shares": 2724,
   "saves": 1818,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-01",
-   "valor": 9066
+   "valor": 9201
   }
  ],
  "seguidores_serie": [
@@ -276,8 +276,8 @@
   {
    "grupo": "reels",
    "posts": 31,
-   "alcance": 1175.7,
-   "views": 1493.4,
+   "alcance": 1176.0,
+   "views": 1493.7,
    "compart": 33.6,
    "salvos": 7.2,
    "seguidores": null,
@@ -286,8 +286,8 @@
   {
    "grupo": "carrossel",
    "posts": 19,
-   "alcance": 912.2,
-   "views": 1393.2,
+   "alcance": 912.4,
+   "views": 1394.1,
    "compart": 6.6,
    "salvos": 4.6,
    "seguidores": 2.5,
@@ -341,7 +341,7 @@
    "titulo": "Charuto engorda? Segundo a revista piauí, Daniel Vorcaro perguntou isso ao ChatGPT. A gent"
   },
   {
-   "views": 2859,
+   "views": 2862,
    "alcance": 2038,
    "compart": 15,
    "formato": "carrossel",
