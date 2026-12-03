@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-03T13:02:57",
- "seguidores": 8846,
+ "atualizado_em": "2026-12-03T14:06:35",
+ "seguidores": 8849,
  "posts": 80,
  "t28": {
-  "views": 256290,
+  "views": 256479,
   "accounts_engaged": 8772,
-  "total_interactions": 21044,
-  "profile_views": 8617,
-  "likes": 10671,
-  "comments": 770,
+  "total_interactions": 21056,
+  "profile_views": 8623,
+  "likes": 10680,
+  "comments": 771,
   "shares": 2762,
-  "saves": 1784,
+  "saves": 1785,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 1782
+   "valor": 1875
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-02",
-   "valor": 0
+   "valor": 183
   },
   {
    "dia": "2026-12-03",
@@ -278,8 +278,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1078.0,
-   "views": 1387.2,
+   "alcance": 1079.2,
+   "views": 1388.8,
    "compart": 32.9,
    "salvos": 7.2,
    "seguidores": null,
@@ -288,8 +288,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 924.9,
-   "views": 1416.8,
+   "alcance": 925.1,
+   "views": 1416.9,
    "compart": 7.3,
    "salvos": 4.4,
    "seguidores": 2.8,
@@ -334,7 +334,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2942,
+   "views": 2943,
    "alcance": 2101,
    "compart": 16,
    "formato": "carrossel",
@@ -373,7 +373,7 @@
  "canais": {
   "instagram": 829,
   "comentario": 162,
-  "whatsapp": 525
+  "whatsapp": 528
  },
  "por_dia": [
   [
@@ -554,9 +554,9 @@
   ],
   [
    "2026-12-03",
-   12
+   15
   ]
  ],
  "repositorio": 67,
- "total_publico": 1516
+ "total_publico": 1519
 }
