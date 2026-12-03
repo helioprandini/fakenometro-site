@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-03T11:59:58",
- "seguidores": 8845,
- "posts": 79,
+ "atualizado_em": "2026-12-03T13:02:57",
+ "seguidores": 8846,
+ "posts": 80,
  "t28": {
-  "views": 256144,
+  "views": 256290,
   "accounts_engaged": 8772,
-  "total_interactions": 21036,
-  "profile_views": 8612,
-  "likes": 10664,
+  "total_interactions": 21044,
+  "profile_views": 8617,
+  "likes": 10671,
   "comments": 770,
   "shares": 2762,
   "saves": 1784,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 1691
+   "valor": 1782
   }
  ],
  "seguidores_serie": [
@@ -272,24 +272,24 @@
   "2026-11-30": 11,
   "2026-12-01": 8,
   "2026-12-02": 5,
-  "2026-12-03": 3
+  "2026-12-03": 4
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1150.9,
-   "views": 1470.2,
-   "compart": 33.5,
-   "salvos": 7.6,
+   "alcance": 1078.0,
+   "views": 1387.2,
+   "compart": 32.9,
+   "salvos": 7.2,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 924.2,
-   "views": 1416.0,
+   "alcance": 924.9,
+   "views": 1416.8,
    "compart": 7.3,
    "salvos": 4.4,
    "seguidores": 2.8,
@@ -307,7 +307,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5530,
+   "views": 5531,
    "alcance": 3948,
    "compart": 47,
    "formato": "reels",
@@ -334,8 +334,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2940,
-   "alcance": 2099,
+   "views": 2942,
+   "alcance": 2101,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -361,19 +361,19 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2806,
-   "alcance": 2460,
-   "compart": 21,
-   "formato": "reels",
-   "quando": "2026-10-30",
-   "link": "https://www.instagram.com/reel/DfGXLQEk5PC/",
-   "titulo": "Seu advogado nunca te pediu Pix. Esse aqui pediu."
+   "views": 2502,
+   "alcance": 1801,
+   "compart": 8,
+   "formato": "carrossel",
+   "quando": "2026-11-30",
+   "link": "https://www.instagram.com/p/DgX0GNviYQh/",
+   "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   }
  ],
  "canais": {
-  "instagram": 824,
+  "instagram": 829,
   "comentario": 162,
-  "whatsapp": 524
+  "whatsapp": 525
  },
  "por_dia": [
   [
@@ -554,9 +554,9 @@
   ],
   [
    "2026-12-03",
-   6
+   12
   ]
  ],
- "repositorio": 66,
- "total_publico": 1510
+ "repositorio": 67,
+ "total_publico": 1516
 }
