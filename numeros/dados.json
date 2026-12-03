@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-03T18:40:42",
+ "atualizado_em": "2026-12-03T19:44:44",
  "seguidores": 8881,
  "posts": 81,
  "t28": {
-  "views": 258646,
+  "views": 258747,
   "accounts_engaged": 8800,
-  "total_interactions": 21139,
-  "profile_views": 8666,
-  "likes": 10726,
+  "total_interactions": 21145,
+  "profile_views": 8669,
+  "likes": 10731,
   "comments": 777,
   "shares": 2771,
   "saves": 1795,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 2933
+   "valor": 2988
   }
  ],
  "seguidores_serie": [
@@ -278,8 +278,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1014.9,
-   "views": 1305.9,
+   "alcance": 1015.8,
+   "views": 1307.1,
    "compart": 32.9,
    "salvos": 7.2,
    "seguidores": null,
@@ -371,7 +371,7 @@
   }
  ],
  "canais": {
-  "instagram": 838,
+  "instagram": 839,
   "comentario": 163,
   "whatsapp": 530
  },
@@ -554,9 +554,9 @@
   ],
   [
    "2026-12-03",
-   27
+   28
   ]
  ],
  "repositorio": 67,
- "total_publico": 1531
+ "total_publico": 1532
 }
