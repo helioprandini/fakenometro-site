@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T17:56:11",
- "seguidores": 9060,
- "posts": 83,
+ "atualizado_em": "2026-12-04T18:59:47",
+ "seguidores": 9063,
+ "posts": 84,
  "t28": {
-  "views": 264657,
-  "accounts_engaged": 8786,
-  "total_interactions": 20625,
-  "profile_views": 8617,
-  "likes": 10615,
-  "comments": 748,
-  "shares": 2630,
-  "saves": 1780,
+  "views": 265261,
+  "accounts_engaged": 8793,
+  "total_interactions": 20660,
+  "profile_views": 8626,
+  "likes": 10628,
+  "comments": 749,
+  "shares": 2639,
+  "saves": 1781,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 3821
+   "valor": 4135
   }
  ],
  "seguidores_serie": [
@@ -278,23 +278,23 @@
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 34,
-   "alcance": 1038.0,
-   "views": 1334.4,
-   "compart": 29.6,
-   "salvos": 7.1,
+   "posts": 33,
+   "alcance": 1018.7,
+   "views": 1312.2,
+   "compart": 30.0,
+   "salvos": 7.3,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 16,
-   "alcance": 978.6,
-   "views": 1493.6,
-   "compart": 7.7,
-   "salvos": 4.8,
-   "seguidores": 3.0,
-   "visitas_perfil": 10.4
+   "posts": 17,
+   "alcance": 922.5,
+   "views": 1418.1,
+   "compart": 7.2,
+   "salvos": 4.5,
+   "seguidores": 2.8,
+   "visitas_perfil": 9.9
   }
  ],
  "top": [
@@ -326,6 +326,15 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
+   "views": 3143,
+   "alcance": 2144,
+   "compart": 16,
+   "formato": "carrossel",
+   "quando": "2026-11-23",
+   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
+   "titulo": "O que é o fakenometro?"
+  },
+  {
    "views": 3137,
    "alcance": 2549,
    "compart": 6,
@@ -333,15 +342,6 @@
    "quando": "2026-11-05",
    "link": "https://www.instagram.com/reel/DfVsbrcgkZ2/",
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
-  },
-  {
-   "views": 2981,
-   "alcance": 2135,
-   "compart": 16,
-   "formato": "carrossel",
-   "quando": "2026-11-23",
-   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
-   "titulo": "O que é o fakenometro?"
   },
   {
    "views": 2854,
