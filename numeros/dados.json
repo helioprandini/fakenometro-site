@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-03T20:48:47",
- "seguidores": 8889,
- "posts": 81,
+ "atualizado_em": "2026-12-03T21:52:22",
+ "seguidores": 8900,
+ "posts": 82,
  "t28": {
-  "views": 259217,
-  "accounts_engaged": 8800,
-  "total_interactions": 21184,
-  "profile_views": 8673,
-  "likes": 10745,
-  "comments": 777,
-  "shares": 2782,
-  "saves": 1795,
+  "views": 260000,
+  "accounts_engaged": 8832,
+  "total_interactions": 21202,
+  "profile_views": 8688,
+  "likes": 10753,
+  "comments": 780,
+  "shares": 2783,
+  "saves": 1800,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 3418
+   "valor": 4075
   }
  ],
  "seguidores_serie": [
@@ -276,24 +276,24 @@
  },
  "formatos": [
   {
-   "grupo": "reels",
-   "posts": 33,
-   "alcance": 1023.0,
-   "views": 1319.2,
-   "compart": 32.9,
-   "salvos": 7.2,
-   "seguidores": null,
-   "visitas_perfil": null
+   "grupo": "carrossel",
+   "posts": 16,
+   "alcance": 969.7,
+   "views": 1481.6,
+   "compart": 7.7,
+   "salvos": 4.6,
+   "seguidores": 3.0,
+   "visitas_perfil": 10.4
   },
   {
-   "grupo": "carrossel",
-   "posts": 17,
-   "alcance": 925.7,
-   "views": 1417.5,
-   "compart": 7.3,
-   "salvos": 4.4,
-   "seguidores": 2.8,
-   "visitas_perfil": 9.9
+   "grupo": "reels",
+   "posts": 34,
+   "alcance": 956.6,
+   "views": 1235.6,
+   "compart": 31.9,
+   "salvos": 6.9,
+   "seguidores": null,
+   "visitas_perfil": null
   }
  ],
  "top": [
@@ -352,8 +352,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2505,
-   "alcance": 1801,
+   "views": 2510,
+   "alcance": 1803,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -371,7 +371,7 @@
   }
  ],
  "canais": {
-  "instagram": 840,
+  "instagram": 843,
   "comentario": 163,
   "whatsapp": 530
  },
@@ -554,9 +554,9 @@
   ],
   [
    "2026-12-03",
-   29
+   32
   ]
  ],
  "repositorio": 67,
- "total_publico": 1533
+ "total_publico": 1536
 }
