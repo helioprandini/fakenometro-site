@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T07:52:36",
- "seguidores": 8976,
+ "atualizado_em": "2026-12-04T08:55:31",
+ "seguidores": 8979,
  "posts": 82,
  "t28": {
-  "views": 260986,
+  "views": 261320,
   "accounts_engaged": 8717,
-  "total_interactions": 20363,
-  "profile_views": 8477,
-  "likes": 10459,
+  "total_interactions": 20378,
+  "profile_views": 8486,
+  "likes": 10469,
   "comments": 747,
-  "shares": 2614,
-  "saves": 1746,
+  "shares": 2615,
+  "saves": 1747,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 925
+   "valor": 1127
   }
  ],
  "seguidores_serie": [
@@ -273,14 +273,14 @@
   "2026-12-01": 8,
   "2026-12-02": 5,
   "2026-12-03": 5,
-  "2026-12-04": 1
+  "2026-12-04": 2
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1018.8,
-   "views": 1309.2,
+   "alcance": 1021.0,
+   "views": 1312.4,
    "compart": 32.6,
    "salvos": 7.1,
    "seguidores": null,
@@ -289,8 +289,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 975.4,
-   "views": 1489.4,
+   "alcance": 975.5,
+   "views": 1489.6,
    "compart": 7.7,
    "salvos": 4.7,
    "seguidores": 3.0,
@@ -353,8 +353,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2534,
-   "alcance": 1818,
+   "views": 2535,
+   "alcance": 1820,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -373,7 +373,7 @@
  ],
  "canais": {
   "instagram": 847,
-  "comentario": 163,
+  "comentario": 164,
   "whatsapp": 531
  },
  "por_dia": [
@@ -559,9 +559,9 @@
   ],
   [
    "2026-12-04",
-   4
+   5
   ]
  ],
  "repositorio": 67,
- "total_publico": 1541
+ "total_publico": 1542
 }
