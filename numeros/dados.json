@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-03T23:58:34",
- "seguidores": 8939,
+ "atualizado_em": "2026-12-04T01:02:15",
+ "seguidores": 8943,
  "posts": 82,
  "t28": {
-  "views": 262893,
-  "accounts_engaged": 8904,
-  "total_interactions": 21348,
-  "profile_views": 8759,
-  "likes": 10829,
-  "comments": 782,
-  "shares": 2804,
-  "saves": 1822,
+  "views": 264074,
+  "accounts_engaged": 8929,
+  "total_interactions": 21396,
+  "profile_views": 8779,
+  "likes": 10862,
+  "comments": 783,
+  "shares": 2807,
+  "saves": 1826,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 5969
+   "valor": 6829
   }
  ],
  "seguidores_serie": [
@@ -278,8 +278,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 979.3,
-   "views": 1266.4,
+   "alcance": 997.4,
+   "views": 1284.9,
    "compart": 32.5,
    "salvos": 7.0,
    "seguidores": null,
@@ -288,8 +288,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 971.0,
-   "views": 1484.6,
+   "alcance": 971.9,
+   "views": 1485.1,
    "compart": 7.7,
    "salvos": 4.6,
    "seguidores": 3.0,
@@ -334,8 +334,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2955,
-   "alcance": 2113,
+   "views": 2956,
+   "alcance": 2115,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -352,8 +352,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2517,
-   "alcance": 1803,
+   "views": 2519,
+   "alcance": 1806,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -371,7 +371,7 @@
   }
  ],
  "canais": {
-  "instagram": 844,
+  "instagram": 845,
   "comentario": 163,
   "whatsapp": 530
  },
@@ -555,8 +555,12 @@
   [
    "2026-12-03",
    33
+  ],
+  [
+   "2026-12-04",
+   1
   ]
  ],
  "repositorio": 67,
- "total_publico": 1537
+ "total_publico": 1538
 }
