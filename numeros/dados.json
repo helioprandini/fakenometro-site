@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T12:05:49",
- "seguidores": 9005,
+ "atualizado_em": "2026-12-04T12:37:48",
+ "seguidores": 9015,
  "posts": 83,
  "t28": {
-  "views": 262352,
+  "views": 262515,
   "accounts_engaged": 8733,
-  "total_interactions": 20436,
-  "profile_views": 8518,
-  "likes": 10501,
+  "total_interactions": 20447,
+  "profile_views": 8527,
+  "likes": 10508,
   "comments": 747,
   "shares": 2618,
-  "saves": 1756,
+  "saves": 1757,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 1852
+   "valor": 1980
   }
  ],
  "seguidores_serie": [
@@ -273,14 +273,14 @@
   "2026-12-01": 8,
   "2026-12-02": 5,
   "2026-12-03": 5,
-  "2026-12-04": 4
+  "2026-12-04": 6
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1024.9,
-   "views": 1317.2,
+   "alcance": 1026.2,
+   "views": 1319.0,
    "compart": 29.5,
    "salvos": 7.1,
    "seguidores": null,
@@ -289,8 +289,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 976.6,
-   "views": 1491.6,
+   "alcance": 976.7,
+   "views": 1491.9,
    "compart": 7.7,
    "salvos": 4.7,
    "seguidores": 3.0,
@@ -308,7 +308,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5532,
+   "views": 5533,
    "alcance": 3948,
    "compart": 47,
    "formato": "reels",
@@ -335,7 +335,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2972,
+   "views": 2974,
    "alcance": 2127,
    "compart": 16,
    "formato": "carrossel",
@@ -372,7 +372,7 @@
   }
  ],
  "canais": {
-  "instagram": 848,
+  "instagram": 849,
   "comentario": 164,
   "whatsapp": 538
  },
@@ -559,9 +559,9 @@
   ],
   [
    "2026-12-04",
-   13
+   14
   ]
  ],
  "repositorio": 67,
- "total_publico": 1550
+ "total_publico": 1551
 }
