@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T06:49:13",
- "seguidores": 8961,
+ "atualizado_em": "2026-12-04T07:52:36",
+ "seguidores": 8976,
  "posts": 82,
  "t28": {
-  "views": 259980,
-  "accounts_engaged": 8690,
-  "total_interactions": 20344,
-  "profile_views": 8451,
-  "likes": 10444,
+  "views": 260986,
+  "accounts_engaged": 8717,
+  "total_interactions": 20363,
+  "profile_views": 8477,
+  "likes": 10459,
   "comments": 747,
   "shares": 2614,
-  "saves": 1743,
+  "saves": 1746,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 340
+   "valor": 925
   }
  ],
  "seguidores_serie": [
@@ -272,14 +272,15 @@
   "2026-11-30": 11,
   "2026-12-01": 8,
   "2026-12-02": 5,
-  "2026-12-03": 5
+  "2026-12-03": 5,
+  "2026-12-04": 1
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1015.1,
-   "views": 1305.3,
+   "alcance": 1018.8,
+   "views": 1309.2,
    "compart": 32.6,
    "salvos": 7.1,
    "seguidores": null,
@@ -288,10 +289,10 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 973.6,
-   "views": 1487.9,
+   "alcance": 975.4,
+   "views": 1489.4,
    "compart": 7.7,
-   "salvos": 4.6,
+   "salvos": 4.7,
    "seguidores": 3.0,
    "visitas_perfil": 10.4
   }
@@ -334,8 +335,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2964,
-   "alcance": 2121,
+   "views": 2969,
+   "alcance": 2127,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -352,8 +353,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2527,
-   "alcance": 1808,
+   "views": 2534,
+   "alcance": 1818,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -371,9 +372,9 @@
   }
  ],
  "canais": {
-  "instagram": 845,
+  "instagram": 847,
   "comentario": 163,
-  "whatsapp": 530
+  "whatsapp": 531
  },
  "por_dia": [
   [
@@ -558,9 +559,9 @@
   ],
   [
    "2026-12-04",
-   1
+   4
   ]
  ],
  "repositorio": 67,
- "total_publico": 1538
+ "total_publico": 1541
 }
