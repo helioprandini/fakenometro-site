@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-04T04:42:22",
- "seguidores": 8952,
+ "atualizado_em": "2026-12-04T05:45:11",
+ "seguidores": 8955,
  "posts": 82,
  "t28": {
-  "views": 265164,
-  "accounts_engaged": 8957,
-  "total_interactions": 21434,
-  "profile_views": 8801,
-  "likes": 10890,
-  "comments": 783,
-  "shares": 2807,
-  "saves": 1833,
+  "views": 259540,
+  "accounts_engaged": 8690,
+  "total_interactions": 20339,
+  "profile_views": 8441,
+  "likes": 10440,
+  "comments": 747,
+  "shares": 2614,
+  "saves": 1742,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-06",
-   "valor": 3975
-  },
   {
    "dia": "2026-11-07",
    "valor": 3444
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-03",
-   "valor": 7509
+   "valor": 7620
+  },
+  {
+   "dia": "2026-12-04",
+   "valor": 52
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-06",
-   "valor": 296
-  },
   {
    "dia": "2026-11-07",
    "valor": 247
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-03",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-04",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -278,8 +278,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1011.9,
-   "views": 1301.1,
+   "alcance": 1013.7,
+   "views": 1303.1,
    "compart": 32.6,
    "salvos": 7.0,
    "seguidores": null,
@@ -288,8 +288,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 973.4,
-   "views": 1486.8,
+   "alcance": 973.6,
+   "views": 1487.4,
    "compart": 7.7,
    "salvos": 4.6,
    "seguidores": 3.0,
@@ -334,7 +334,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2960,
+   "views": 2963,
    "alcance": 2121,
    "compart": 16,
    "formato": "carrossel",
@@ -352,7 +352,7 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2523,
+   "views": 2527,
    "alcance": 1808,
    "compart": 8,
    "formato": "carrossel",
