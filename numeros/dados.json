@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T13:59:01",
- "seguidores": 9240,
+ "atualizado_em": "2026-12-05T15:03:02",
+ "seguidores": 9244,
  "posts": 84,
  "t28": {
-  "views": 269045,
-  "accounts_engaged": 8796,
-  "total_interactions": 19937,
-  "profile_views": 8579,
-  "likes": 10550,
+  "views": 269533,
+  "accounts_engaged": 8798,
+  "total_interactions": 19948,
+  "profile_views": 8589,
+  "likes": 10557,
   "comments": 738,
-  "shares": 2323,
-  "saves": 1804,
+  "shares": 2324,
+  "saves": 1805,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 2414
+   "valor": 2730
   }
  ],
  "seguidores_serie": [
@@ -274,14 +274,14 @@
   "2026-12-02": 5,
   "2026-12-03": 5,
   "2026-12-04": 10,
-  "2026-12-05": 6
+  "2026-12-05": 8
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1000.3,
-   "views": 1287.7,
+   "alcance": 1000.5,
+   "views": 1287.9,
    "compart": 29.5,
    "salvos": 7.1,
    "seguidores": null,
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 898.6,
-   "views": 1433.7,
+   "alcance": 900.6,
+   "views": 1438.2,
    "compart": 7.4,
    "salvos": 4.9,
    "seguidores": 1.6,
@@ -318,8 +318,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4243,
-   "alcance": 2385,
+   "views": 4304,
+   "alcance": 2414,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -345,7 +345,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2566,
+   "views": 2567,
    "alcance": 1847,
    "compart": 8,
    "formato": "carrossel",
@@ -373,9 +373,9 @@
   }
  ],
  "canais": {
-  "instagram": 858,
+  "instagram": 859,
   "comentario": 165,
-  "whatsapp": 547
+  "whatsapp": 548
  },
  "por_dia": [
   [
@@ -564,9 +564,9 @@
   ],
   [
    "2026-12-05",
-   9
+   11
   ]
  ],
  "repositorio": 68,
- "total_publico": 1570
+ "total_publico": 1572
 }
