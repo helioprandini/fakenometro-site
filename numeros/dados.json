@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T21:39:29",
- "seguidores": 9096,
+ "atualizado_em": "2026-12-04T22:43:31",
+ "seguidores": 9113,
  "posts": 84,
  "t28": {
-  "views": 267145,
-  "accounts_engaged": 8817,
-  "total_interactions": 20760,
-  "profile_views": 8666,
-  "likes": 10682,
+  "views": 268039,
+  "accounts_engaged": 8855,
+  "total_interactions": 20798,
+  "profile_views": 8688,
+  "likes": 10711,
   "comments": 757,
   "shares": 2642,
-  "saves": 1797,
+  "saves": 1804,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 4913
+   "valor": 5613
   }
  ],
  "seguidores_serie": [
@@ -279,8 +279,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1021.4,
-   "views": 1316.5,
+   "alcance": 1022.4,
+   "views": 1317.7,
    "compart": 30.1,
    "salvos": 7.3,
    "seguidores": null,
@@ -289,12 +289,12 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 931.7,
-   "views": 1445.8,
+   "alcance": 934.8,
+   "views": 1454.2,
    "compart": 7.3,
    "salvos": 4.5,
    "seguidores": 2.9,
-   "visitas_perfil": 10.1
+   "visitas_perfil": 10.2
   }
  ],
  "top": [
@@ -308,7 +308,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5533,
+   "views": 5534,
    "alcance": 3948,
    "compart": 47,
    "formato": "reels",
@@ -326,8 +326,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3448,
-   "alcance": 2213,
+   "views": 3528,
+   "alcance": 2231,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -353,8 +353,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2552,
-   "alcance": 1835,
+   "views": 2555,
+   "alcance": 1837,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -363,7 +363,7 @@
   },
   {
    "views": 2317,
-   "alcance": 1870,
+   "alcance": 1872,
    "compart": 7,
    "formato": "reels",
    "quando": "2026-11-02",
