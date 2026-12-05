@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T11:52:10",
- "seguidores": 9230,
+ "atualizado_em": "2026-12-05T12:55:01",
+ "seguidores": 9234,
  "posts": 84,
  "t28": {
-  "views": 268295,
-  "accounts_engaged": 8780,
-  "total_interactions": 19906,
-  "profile_views": 8559,
-  "likes": 10533,
-  "comments": 737,
-  "shares": 2322,
-  "saves": 1799,
+  "views": 268681,
+  "accounts_engaged": 8790,
+  "total_interactions": 19926,
+  "profile_views": 8566,
+  "likes": 10544,
+  "comments": 738,
+  "shares": 2323,
+  "saves": 1802,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 1956
+   "valor": 2184
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 0
+   "valor": 196
   },
   {
    "dia": "2026-12-05",
@@ -279,23 +279,23 @@
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 33,
-   "alcance": 1030.2,
-   "views": 1326.1,
-   "compart": 30.4,
-   "salvos": 7.3,
+   "posts": 34,
+   "alcance": 1000.0,
+   "views": 1287.4,
+   "compart": 29.5,
+   "salvos": 7.1,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 17,
-   "alcance": 952.9,
-   "views": 1508.2,
-   "compart": 7.3,
-   "salvos": 4.6,
-   "seguidores": 2.9,
-   "visitas_perfil": 10.4
+   "posts": 16,
+   "alcance": 897.6,
+   "views": 1429.1,
+   "compart": 7.4,
+   "salvos": 4.9,
+   "seguidores": 1.6,
+   "visitas_perfil": 7.9
   }
  ],
  "top": [
@@ -318,6 +318,15 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
+   "views": 4179,
+   "alcance": 2376,
+   "compart": 17,
+   "formato": "carrossel",
+   "quando": "2026-11-23",
+   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
+   "titulo": "O que é o fakenometro?"
+  },
+  {
    "views": 4144,
    "alcance": 3173,
    "compart": 348,
@@ -327,15 +336,6 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 4121,
-   "alcance": 2357,
-   "compart": 17,
-   "formato": "carrossel",
-   "quando": "2026-11-23",
-   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
-   "titulo": "O que é o fakenometro?"
-  },
-  {
    "views": 3137,
    "alcance": 2549,
    "compart": 6,
@@ -343,15 +343,6 @@
    "quando": "2026-11-05",
    "link": "https://www.instagram.com/reel/DfVsbrcgkZ2/",
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
-  },
-  {
-   "views": 2854,
-   "alcance": 1867,
-   "compart": 6,
-   "formato": "carrossel",
-   "quando": "2026-11-02",
-   "link": "https://www.instagram.com/p/DfP64KUicug/",
-   "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
    "views": 2566,
@@ -370,6 +361,15 @@
    "quando": "2026-11-02",
    "link": "https://www.instagram.com/reel/DfQOOv2D1eu/",
    "titulo": "Em menos de cinco dias depois da eleição, o Tarcísio aumentou a gasolina, o diesel, o gás "
+  },
+  {
+   "views": 2283,
+   "alcance": 1630,
+   "compart": 1,
+   "formato": "carrossel",
+   "quando": "2026-11-22",
+   "link": "https://www.instagram.com/p/DgDE7mDFrOD/",
+   "titulo": "O que vocês mais perguntaram esta semana, de 15 a 21 de novembro, com a resposta e a fonte"
   }
  ],
  "canais": {
