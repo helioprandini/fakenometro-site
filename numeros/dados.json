@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-04T23:46:54",
- "seguidores": 9125,
+ "atualizado_em": "2026-12-05T00:50:01",
+ "seguidores": 9136,
  "posts": 84,
  "t28": {
-  "views": 268915,
-  "accounts_engaged": 8876,
-  "total_interactions": 20871,
-  "profile_views": 8706,
-  "likes": 10744,
-  "comments": 757,
-  "shares": 2652,
-  "saves": 1812,
+  "views": 269514,
+  "accounts_engaged": 8899,
+  "total_interactions": 20905,
+  "profile_views": 8719,
+  "likes": 10762,
+  "comments": 759,
+  "shares": 2655,
+  "saves": 1818,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 6138
+   "valor": 6480
   }
  ],
  "seguidores_serie": [
@@ -279,8 +279,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1023.7,
-   "views": 1319.1,
+   "alcance": 1024.8,
+   "views": 1320.2,
    "compart": 30.1,
    "salvos": 7.3,
    "seguidores": null,
@@ -289,8 +289,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 938.0,
-   "views": 1461.5,
+   "alcance": 939.9,
+   "views": 1466.4,
    "compart": 7.3,
    "salvos": 4.5,
    "seguidores": 2.9,
@@ -326,8 +326,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3594,
-   "alcance": 2258,
+   "views": 3646,
+   "alcance": 2267,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
