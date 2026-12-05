@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T17:41:43",
- "seguidores": 9280,
+ "atualizado_em": "2026-12-05T18:45:15",
+ "seguidores": 9293,
  "posts": 84,
  "t28": {
-  "views": 271097,
-  "accounts_engaged": 8868,
-  "total_interactions": 20258,
-  "profile_views": 8657,
-  "likes": 10611,
-  "comments": 743,
+  "views": 271685,
+  "accounts_engaged": 8881,
+  "total_interactions": 20287,
+  "profile_views": 8673,
+  "likes": 10626,
+  "comments": 745,
   "shares": 2427,
-  "saves": 1830,
+  "saves": 1838,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 3840
+   "valor": 4227
   }
  ],
  "seguidores_serie": [
@@ -280,8 +280,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1003.1,
-   "views": 1292.4,
+   "alcance": 1003.6,
+   "views": 1293.2,
    "compart": 29.5,
    "salvos": 7.2,
    "seguidores": null,
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 906.9,
-   "views": 1452.2,
+   "alcance": 909.0,
+   "views": 1456.3,
    "compart": 7.4,
    "salvos": 4.9,
    "seguidores": 1.6,
@@ -318,8 +318,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4462,
-   "alcance": 2480,
+   "views": 4510,
+   "alcance": 2501,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -336,8 +336,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3137,
-   "alcance": 2549,
+   "views": 3138,
+   "alcance": 2552,
    "compart": 6,
    "formato": "reels",
    "quando": "2026-11-05",
@@ -345,8 +345,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2568,
-   "alcance": 1850,
+   "views": 2571,
+   "alcance": 1852,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -375,7 +375,7 @@
  "canais": {
   "instagram": 859,
   "comentario": 165,
-  "whatsapp": 550
+  "whatsapp": 553
  },
  "por_dia": [
   [
@@ -564,9 +564,9 @@
   ],
   [
    "2026-12-05",
-   13
+   16
   ]
  ],
  "repositorio": 68,
- "total_publico": 1574
+ "total_publico": 1577
 }
