@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T10:48:20",
- "seguidores": 9221,
+ "atualizado_em": "2026-12-05T11:52:10",
+ "seguidores": 9230,
  "posts": 84,
  "t28": {
-  "views": 267775,
-  "accounts_engaged": 8769,
-  "total_interactions": 19868,
-  "profile_views": 8545,
-  "likes": 10505,
+  "views": 268295,
+  "accounts_engaged": 8780,
+  "total_interactions": 19906,
+  "profile_views": 8559,
+  "likes": 10533,
   "comments": 737,
   "shares": 2322,
-  "saves": 1794,
+  "saves": 1799,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 1700
+   "valor": 1956
   }
  ],
  "seguidores_serie": [
@@ -280,9 +280,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1029.7,
-   "views": 1325.8,
-   "compart": 30.3,
+   "alcance": 1030.2,
+   "views": 1326.1,
+   "compart": 30.4,
    "salvos": 7.3,
    "seguidores": null,
    "visitas_perfil": null
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 950.6,
-   "views": 1502.8,
+   "alcance": 952.9,
+   "views": 1508.2,
    "compart": 7.3,
    "salvos": 4.6,
    "seguidores": 2.9,
@@ -309,7 +309,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5534,
+   "views": 5535,
    "alcance": 3954,
    "compart": 47,
    "formato": "reels",
@@ -327,8 +327,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 4059,
-   "alcance": 2332,
+   "views": 4121,
+   "alcance": 2357,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -375,7 +375,7 @@
  "canais": {
   "instagram": 858,
   "comentario": 165,
-  "whatsapp": 545
+  "whatsapp": 546
  },
  "por_dia": [
   [
@@ -564,9 +564,9 @@
   ],
   [
    "2026-12-05",
-   7
+   8
   ]
  ],
  "repositorio": 68,
- "total_publico": 1568
+ "total_publico": 1569
 }
