@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-04T20:03:59",
- "seguidores": 9068,
+ "atualizado_em": "2026-12-04T20:35:52",
+ "seguidores": 9075,
  "posts": 84,
  "t28": {
-  "views": 266083,
+  "views": 266432,
   "accounts_engaged": 8794,
-  "total_interactions": 20695,
-  "profile_views": 8638,
-  "likes": 10645,
+  "total_interactions": 20702,
+  "profile_views": 8642,
+  "likes": 10651,
   "comments": 749,
   "shares": 2641,
   "saves": 1787,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 4391
+   "valor": 4597
   }
  ],
  "seguidores_serie": [
@@ -279,8 +279,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1019.9,
-   "views": 1314.1,
+   "alcance": 1020.1,
+   "views": 1314.9,
    "compart": 30.1,
    "salvos": 7.3,
    "seguidores": null,
@@ -289,12 +289,12 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 925.4,
-   "views": 1429.3,
+   "alcance": 927.2,
+   "views": 1434.5,
    "compart": 7.3,
    "salvos": 4.5,
    "seguidores": 2.9,
-   "visitas_perfil": 9.9
+   "visitas_perfil": 10.0
   }
  ],
  "top": [
@@ -326,8 +326,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3280,
-   "alcance": 2161,
+   "views": 3321,
+   "alcance": 2181,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -353,7 +353,7 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2548,
+   "views": 2551,
    "alcance": 1833,
    "compart": 8,
    "formato": "carrossel",
