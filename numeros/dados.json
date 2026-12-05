@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T06:37:18",
- "seguidores": 9158,
+ "atualizado_em": "2026-12-05T07:39:53",
+ "seguidores": 9176,
  "posts": 84,
  "t28": {
-  "views": 265313,
-  "accounts_engaged": 8657,
-  "total_interactions": 19692,
-  "profile_views": 8467,
-  "likes": 10412,
+  "views": 265800,
+  "accounts_engaged": 8693,
+  "total_interactions": 19737,
+  "profile_views": 8490,
+  "likes": 10430,
   "comments": 736,
-  "shares": 2312,
-  "saves": 1757,
+  "shares": 2314,
+  "saves": 1770,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 212
+   "valor": 524
   }
  ],
  "seguidores_serie": [
@@ -280,8 +280,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1026.4,
-   "views": 1321.7,
+   "alcance": 1026.9,
+   "views": 1322.3,
    "compart": 30.2,
    "salvos": 7.3,
    "seguidores": null,
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 943.2,
-   "views": 1473.8,
+   "alcance": 944.2,
+   "views": 1477.5,
    "compart": 7.3,
    "salvos": 4.6,
    "seguidores": 2.9,
@@ -327,8 +327,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3722,
-   "alcance": 2288,
+   "views": 3753,
+   "alcance": 2291,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -354,7 +354,7 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2559,
+   "views": 2560,
    "alcance": 1842,
    "compart": 8,
    "formato": "carrossel",
@@ -375,7 +375,7 @@
  "canais": {
   "instagram": 856,
   "comentario": 165,
-  "whatsapp": 541
+  "whatsapp": 543
  },
  "por_dia": [
   [
@@ -564,9 +564,9 @@
   ],
   [
    "2026-12-05",
-   1
+   3
   ]
  ],
  "repositorio": 68,
- "total_publico": 1562
+ "total_publico": 1564
 }
