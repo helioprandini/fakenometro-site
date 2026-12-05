@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-05T03:58:52",
- "seguidores": 9145,
+ "atualizado_em": "2026-12-05T05:01:54",
+ "seguidores": 9146,
  "posts": 84,
  "t28": {
-  "views": 270008,
-  "accounts_engaged": 8930,
-  "total_interactions": 20945,
-  "profile_views": 8734,
-  "likes": 10787,
-  "comments": 761,
-  "shares": 2656,
-  "saves": 1825,
+  "views": 265066,
+  "accounts_engaged": 8651,
+  "total_interactions": 19673,
+  "profile_views": 8458,
+  "likes": 10401,
+  "comments": 736,
+  "shares": 2312,
+  "saves": 1753,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-07",
-   "valor": 3444
-  },
   {
    "dia": "2026-11-08",
    "valor": 7905
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-04",
-   "valor": 6750
+   "valor": 6812
+  },
+  {
+   "dia": "2026-12-05",
+   "valor": 0
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-07",
-   "valor": 247
-  },
   {
    "dia": "2026-11-08",
    "valor": 333
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-04",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-05",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 942.4,
-   "views": 1470.8,
+   "alcance": 942.6,
+   "views": 1471.4,
    "compart": 7.3,
    "salvos": 4.5,
    "seguidores": 2.9,
@@ -327,7 +327,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3694,
+   "views": 3698,
    "alcance": 2285,
    "compart": 17,
    "formato": "carrossel",
