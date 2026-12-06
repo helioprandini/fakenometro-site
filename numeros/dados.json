@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T03:52:36",
- "seguidores": 9417,
+ "atualizado_em": "2026-12-06T04:55:09",
+ "seguidores": 9421,
  "posts": 84,
  "t28": {
-  "views": 274580,
+  "views": 274684,
   "accounts_engaged": 9113,
-  "total_interactions": 20671,
-  "profile_views": 8821,
-  "likes": 10838,
-  "comments": 750,
-  "shares": 2451,
-  "saves": 1893,
+  "total_interactions": 20689,
+  "profile_views": 8829,
+  "likes": 10845,
+  "comments": 751,
+  "shares": 2454,
+  "saves": 1895,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 6156
+   "valor": 6199
   }
  ],
  "seguidores_serie": [
@@ -281,9 +281,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1032.0,
-   "views": 1327.2,
-   "compart": 30.7,
+   "alcance": 1032.4,
+   "views": 1327.5,
+   "compart": 30.8,
    "salvos": 7.6,
    "seguidores": null,
    "visitas_perfil": null
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 974.1,
-   "views": 1551.4,
+   "alcance": 974.6,
+   "views": 1551.7,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -310,7 +310,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5538,
+   "views": 5540,
    "alcance": 3954,
    "compart": 47,
    "formato": "reels",
@@ -355,8 +355,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2594,
-   "alcance": 1865,
+   "views": 2595,
+   "alcance": 1867,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
