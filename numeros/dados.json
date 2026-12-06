@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T09:37:45",
- "seguidores": 9472,
+ "atualizado_em": "2026-12-06T10:41:25",
+ "seguidores": 9480,
  "posts": 84,
  "t28": {
-  "views": 262415,
+  "views": 262776,
   "accounts_engaged": 8595,
-  "total_interactions": 19223,
-  "profile_views": 8453,
-  "likes": 10232,
+  "total_interactions": 19260,
+  "profile_views": 8465,
+  "likes": 10257,
   "comments": 695,
-  "shares": 2182,
-  "saves": 1780,
+  "shares": 2185,
+  "saves": 1781,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 920
+   "valor": 1211
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1035.6,
-   "views": 1331.8,
+   "alcance": 1036.2,
+   "views": 1332.4,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 976.9,
-   "views": 1555.8,
+   "alcance": 977.6,
+   "views": 1557.1,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -319,8 +319,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4543,
-   "alcance": 2531,
+   "views": 4545,
+   "alcance": 2535,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -355,8 +355,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2601,
-   "alcance": 1877,
+   "views": 2604,
+   "alcance": 1880,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -364,8 +364,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2319,
-   "alcance": 1808,
+   "views": 2322,
+   "alcance": 1813,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -374,9 +374,9 @@
   }
  ],
  "canais": {
-  "instagram": 870,
+  "instagram": 871,
   "comentario": 167,
-  "whatsapp": 556
+  "whatsapp": 557
  },
  "por_dia": [
   [
@@ -569,9 +569,9 @@
   ],
   [
    "2026-12-06",
-   3
+   5
   ]
  ],
  "repositorio": 70,
- "total_publico": 1593
+ "total_publico": 1595
 }
