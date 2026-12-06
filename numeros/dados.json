@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-06T04:55:09",
- "seguidores": 9421,
+ "atualizado_em": "2026-12-06T05:57:43",
+ "seguidores": 9424,
  "posts": 84,
  "t28": {
-  "views": 274684,
-  "accounts_engaged": 9113,
-  "total_interactions": 20689,
-  "profile_views": 8829,
-  "likes": 10845,
-  "comments": 751,
-  "shares": 2454,
-  "saves": 1895,
+  "views": 261387,
+  "accounts_engaged": 8546,
+  "total_interactions": 19114,
+  "profile_views": 8395,
+  "likes": 10174,
+  "comments": 693,
+  "shares": 2172,
+  "saves": 1774,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-08",
-   "valor": 7905
-  },
   {
    "dia": "2026-11-09",
    "valor": 6218
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 6199
+   "valor": 6234
+  },
+  {
+   "dia": "2026-12-06",
+   "valor": 99
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-08",
-   "valor": 333
-  },
   {
    "dia": "2026-11-09",
    "valor": 283
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-05",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-06",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1032.4,
-   "views": 1327.5,
+   "alcance": 1032.6,
+   "views": 1328.6,
    "compart": 30.8,
    "salvos": 7.6,
    "seguidores": null,
@@ -292,7 +292,7 @@
    "grupo": "carrossel",
    "posts": 17,
    "alcance": 974.6,
-   "views": 1551.7,
+   "views": 1552.7,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -319,7 +319,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4537,
+   "views": 4543,
    "alcance": 2531,
    "compart": 17,
    "formato": "carrossel",
@@ -355,7 +355,7 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2595,
+   "views": 2598,
    "alcance": 1867,
    "compart": 9,
    "formato": "carrossel",
