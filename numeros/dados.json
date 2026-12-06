@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T07:00:42",
- "seguidores": 9435,
+ "atualizado_em": "2026-12-06T08:03:46",
+ "seguidores": 9453,
  "posts": 84,
  "t28": {
-  "views": 261612,
-  "accounts_engaged": 8553,
-  "total_interactions": 19147,
-  "profile_views": 8409,
-  "likes": 10189,
+  "views": 261878,
+  "accounts_engaged": 8566,
+  "total_interactions": 19172,
+  "profile_views": 8428,
+  "likes": 10204,
   "comments": 693,
-  "shares": 2178,
-  "saves": 1775,
+  "shares": 2179,
+  "saves": 1776,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 233
+   "valor": 456
   }
  ],
  "seguidores_serie": [
@@ -275,14 +275,14 @@
   "2026-12-03": 5,
   "2026-12-04": 10,
   "2026-12-05": 14,
-  "2026-12-06": 5
+  "2026-12-06": 6
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1033.2,
-   "views": 1328.9,
+   "alcance": 1034.5,
+   "views": 1331.1,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 975.3,
-   "views": 1552.9,
+   "alcance": 976.5,
+   "views": 1554.9,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -310,7 +310,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5540,
+   "views": 5541,
    "alcance": 3954,
    "compart": 47,
    "formato": "reels",
@@ -355,8 +355,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2598,
-   "alcance": 1870,
+   "views": 2600,
+   "alcance": 1875,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -364,13 +364,13 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2318,
-   "alcance": 1875,
-   "compart": 7,
+   "views": 2319,
+   "alcance": 1808,
+   "compart": 22,
    "formato": "reels",
-   "quando": "2026-11-02",
-   "link": "https://www.instagram.com/reel/DfQOOv2D1eu/",
-   "titulo": "Em menos de cinco dias depois da eleição, o Tarcísio aumentou a gasolina, o diesel, o gás "
+   "quando": "2026-12-03",
+   "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
+   "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   }
  ],
  "canais": {
