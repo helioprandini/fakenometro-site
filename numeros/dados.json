@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T01:47:31",
- "seguidores": 9408,
+ "atualizado_em": "2026-12-06T02:50:05",
+ "seguidores": 9411,
  "posts": 84,
  "t28": {
-  "views": 274317,
-  "accounts_engaged": 9068,
-  "total_interactions": 20639,
-  "profile_views": 8812,
-  "likes": 10824,
+  "views": 274519,
+  "accounts_engaged": 9095,
+  "total_interactions": 20655,
+  "profile_views": 8819,
+  "likes": 10831,
   "comments": 750,
-  "shares": 2447,
-  "saves": 1887,
+  "shares": 2449,
+  "saves": 1890,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 6047
+   "valor": 6102
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1030.5,
-   "views": 1325.5,
+   "alcance": 1031.7,
+   "views": 1327.0,
    "compart": 30.7,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 972.4,
-   "views": 1549.4,
+   "alcance": 973.5,
+   "views": 1551.2,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -301,7 +301,7 @@
  ],
  "top": [
   {
-   "views": 7030,
+   "views": 7031,
    "alcance": 4946,
    "compart": 292,
    "formato": "reels",
@@ -310,7 +310,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5537,
+   "views": 5538,
    "alcance": 3954,
    "compart": 47,
    "formato": "reels",
@@ -319,7 +319,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4535,
+   "views": 4537,
    "alcance": 2528,
    "compart": 17,
    "formato": "carrossel",
@@ -328,7 +328,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 4146,
+   "views": 4147,
    "alcance": 3173,
    "compart": 348,
    "formato": "reels",
@@ -337,8 +337,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3138,
-   "alcance": 2552,
+   "views": 3139,
+   "alcance": 2556,
    "compart": 6,
    "formato": "reels",
    "quando": "2026-11-05",
@@ -346,7 +346,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2854,
+   "views": 2856,
    "alcance": 1867,
    "compart": 6,
    "formato": "carrossel",
@@ -355,7 +355,7 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2592,
+   "views": 2594,
    "alcance": 1862,
    "compart": 9,
    "formato": "carrossel",
@@ -364,8 +364,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2317,
-   "alcance": 1872,
+   "views": 2318,
+   "alcance": 1875,
    "compart": 7,
    "formato": "reels",
    "quando": "2026-11-02",
