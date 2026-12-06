@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T14:54:33",
- "seguidores": 9515,
+ "atualizado_em": "2026-12-06T15:58:40",
+ "seguidores": 9530,
  "posts": 84,
  "t28": {
-  "views": 263815,
-  "accounts_engaged": 8637,
-  "total_interactions": 19384,
-  "profile_views": 8518,
-  "likes": 10330,
+  "views": 264108,
+  "accounts_engaged": 8646,
+  "total_interactions": 19417,
+  "profile_views": 8533,
+  "likes": 10344,
   "comments": 698,
-  "shares": 2190,
-  "saves": 1802,
+  "shares": 2192,
+  "saves": 1812,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 2019
+   "valor": 2261
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1038.6,
-   "views": 1335.2,
+   "alcance": 1039.2,
+   "views": 1336.2,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 980.5,
-   "views": 1561.1,
+   "alcance": 981.3,
+   "views": 1562.9,
    "compart": 7.4,
    "salvos": 4.7,
    "seguidores": 2.9,
@@ -319,7 +319,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4551,
+   "views": 4559,
    "alcance": 2542,
    "compart": 17,
    "formato": "carrossel",
@@ -355,8 +355,8 @@
    "titulo": "O Instagram vai ficar 6 horas fora do ar toda madrugada? Calma."
   },
   {
-   "views": 2617,
-   "alcance": 1885,
+   "views": 2621,
+   "alcance": 1887,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -364,7 +364,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2333,
+   "views": 2336,
    "alcance": 1823,
    "compart": 22,
    "formato": "reels",
@@ -376,7 +376,7 @@
  "canais": {
   "instagram": 871,
   "comentario": 167,
-  "whatsapp": 557
+  "whatsapp": 558
  },
  "por_dia": [
   [
@@ -569,9 +569,9 @@
   ],
   [
    "2026-12-06",
-   5
+   6
   ]
  ],
  "repositorio": 70,
- "total_publico": 1595
+ "total_publico": 1596
 }
