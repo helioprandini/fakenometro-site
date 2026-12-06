@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-05T19:58:24",
- "seguidores": 9305,
+ "atualizado_em": "2026-12-05T21:02:32",
+ "seguidores": 9315,
  "posts": 84,
  "t28": {
-  "views": 271999,
+  "views": 272310,
   "accounts_engaged": 8941,
-  "total_interactions": 20344,
-  "profile_views": 8694,
-  "likes": 10658,
+  "total_interactions": 20376,
+  "profile_views": 8712,
+  "likes": 10675,
   "comments": 745,
-  "shares": 2429,
-  "saves": 1845,
+  "shares": 2430,
+  "saves": 1855,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-05",
-   "valor": 4451
+   "valor": 4635
   }
  ],
  "seguidores_serie": [
@@ -274,24 +274,24 @@
   "2026-12-02": 5,
   "2026-12-03": 5,
   "2026-12-04": 10,
-  "2026-12-05": 10
+  "2026-12-05": 11
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1004.6,
-   "views": 1294.1,
+   "alcance": 1005.6,
+   "views": 1295.3,
    "compart": 29.5,
-   "salvos": 7.2,
+   "salvos": 7.3,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 910.4,
-   "views": 1457.6,
+   "alcance": 911.4,
+   "views": 1459.8,
    "compart": 7.4,
    "salvos": 4.9,
    "seguidores": 1.6,
@@ -318,7 +318,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4514,
+   "views": 4515,
    "alcance": 2511,
    "compart": 17,
    "formato": "carrossel",
@@ -345,8 +345,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2573,
-   "alcance": 1855,
+   "views": 2576,
+   "alcance": 1857,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -363,18 +363,18 @@
    "titulo": "Em menos de cinco dias depois da eleição, o Tarcísio aumentou a gasolina, o diesel, o gás "
   },
   {
-   "views": 2287,
-   "alcance": 1632,
-   "compart": 1,
-   "formato": "carrossel",
-   "quando": "2026-11-22",
-   "link": "https://www.instagram.com/p/DgDE7mDFrOD/",
-   "titulo": "O que vocês mais perguntaram esta semana, de 15 a 21 de novembro, com a resposta e a fonte"
+   "views": 2288,
+   "alcance": 1782,
+   "compart": 22,
+   "formato": "reels",
+   "quando": "2026-12-03",
+   "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
+   "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   }
  ],
  "canais": {
   "instagram": 860,
-  "comentario": 165,
+  "comentario": 166,
   "whatsapp": 553
  },
  "por_dia": [
@@ -564,9 +564,9 @@
   ],
   [
    "2026-12-05",
-   17
+   18
   ]
  ],
  "repositorio": 68,
- "total_publico": 1578
+ "total_publico": 1579
 }
