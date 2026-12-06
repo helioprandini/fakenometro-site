@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T18:37:09",
- "seguidores": 9565,
+ "atualizado_em": "2026-12-06T19:40:46",
+ "seguidores": 9567,
  "posts": 86,
  "t28": {
-  "views": 265018,
-  "accounts_engaged": 8698,
-  "total_interactions": 19549,
-  "profile_views": 8578,
-  "likes": 10415,
+  "views": 265394,
+  "accounts_engaged": 8717,
+  "total_interactions": 19584,
+  "profile_views": 8591,
+  "likes": 10441,
   "comments": 702,
-  "shares": 2199,
-  "saves": 1831,
+  "shares": 2200,
+  "saves": 1835,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 2976
+   "valor": 3131
   }
  ],
  "seguidores_serie": [
@@ -275,14 +275,14 @@
   "2026-12-03": 5,
   "2026-12-04": 10,
   "2026-12-05": 14,
-  "2026-12-06": 9
+  "2026-12-06": 10
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1041.2,
-   "views": 1338.7,
+   "alcance": 1041.7,
+   "views": 1339.4,
    "compart": 31.0,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,12 +291,12 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 873.8,
-   "views": 1397.6,
+   "alcance": 877.8,
+   "views": 1408.2,
    "compart": 7.0,
-   "salvos": 4.6,
+   "salvos": 4.7,
    "seguidores": 1.5,
-   "visitas_perfil": 7.6
+   "visitas_perfil": 7.8
   }
  ],
  "top": [
@@ -319,7 +319,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4564,
+   "views": 4565,
    "alcance": 2552,
    "compart": 17,
    "formato": "carrossel",
@@ -346,8 +346,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2625,
-   "alcance": 1892,
+   "views": 2629,
+   "alcance": 1895,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -355,7 +355,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2341,
+   "views": 2342,
    "alcance": 1825,
    "compart": 22,
    "formato": "reels",
@@ -376,7 +376,7 @@
  "canais": {
   "instagram": 872,
   "comentario": 167,
-  "whatsapp": 562
+  "whatsapp": 563
  },
  "por_dia": [
   [
@@ -569,9 +569,9 @@
   ],
   [
    "2026-12-06",
-   11
+   12
   ]
  ],
  "repositorio": 70,
- "total_publico": 1601
+ "total_publico": 1602
 }
