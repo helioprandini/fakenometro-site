@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T21:47:03",
- "seguidores": 9590,
+ "atualizado_em": "2026-12-06T22:51:10",
+ "seguidores": 9608,
  "posts": 86,
  "t28": {
-  "views": 266222,
-  "accounts_engaged": 8771,
-  "total_interactions": 19681,
-  "profile_views": 8626,
-  "likes": 10493,
-  "comments": 705,
-  "shares": 2208,
-  "saves": 1846,
+  "views": 266625,
+  "accounts_engaged": 8811,
+  "total_interactions": 19728,
+  "profile_views": 8643,
+  "likes": 10522,
+  "comments": 706,
+  "shares": 2211,
+  "saves": 1852,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 3739
+   "valor": 3982
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1042.6,
-   "views": 1340.5,
+   "alcance": 1043.2,
+   "views": 1341.3,
    "compart": 31.0,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,10 +291,10 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 883.1,
-   "views": 1417.2,
+   "alcance": 885.3,
+   "views": 1421.0,
    "compart": 7.0,
-   "salvos": 4.7,
+   "salvos": 4.8,
    "seguidores": 1.5,
    "visitas_perfil": 7.9
   }
@@ -319,8 +319,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4571,
-   "alcance": 2559,
+   "views": 4573,
+   "alcance": 2563,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -346,8 +346,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2630,
-   "alcance": 1895,
+   "views": 2632,
+   "alcance": 1897,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -355,7 +355,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2346,
+   "views": 2347,
    "alcance": 1830,
    "compart": 22,
    "formato": "reels",
@@ -374,9 +374,9 @@
   }
  ],
  "canais": {
-  "instagram": 872,
+  "instagram": 874,
   "comentario": 168,
-  "whatsapp": 566
+  "whatsapp": 569
  },
  "por_dia": [
   [
@@ -569,9 +569,9 @@
   ],
   [
    "2026-12-06",
-   16
+   21
   ]
  ],
  "repositorio": 70,
- "total_publico": 1606
+ "total_publico": 1611
 }
