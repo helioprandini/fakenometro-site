@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-07T05:39:17",
- "seguidores": 9633,
+ "atualizado_em": "2026-12-07T06:41:55",
+ "seguidores": 9637,
  "posts": 86,
  "t28": {
-  "views": 257259,
-  "accounts_engaged": 8387,
-  "total_interactions": 18649,
-  "profile_views": 8283,
-  "likes": 10047,
+  "views": 257471,
+  "accounts_engaged": 8389,
+  "total_interactions": 18692,
+  "profile_views": 8294,
+  "likes": 10053,
   "comments": 623,
-  "shares": 2053,
-  "saves": 1762,
+  "shares": 2069,
+  "saves": 1764,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-07",
-   "valor": 34
+   "valor": 163
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1045.7,
-   "views": 1343.7,
+   "alcance": 1046.9,
+   "views": 1345.6,
    "compart": 31.2,
    "salvos": 7.7,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 889.2,
-   "views": 1427.9,
+   "alcance": 890.6,
+   "views": 1430.6,
    "compart": 7.0,
    "salvos": 4.8,
    "seguidores": 1.5,
@@ -301,8 +301,8 @@
  ],
  "top": [
   {
-   "views": 7032,
-   "alcance": 4957,
+   "views": 7033,
+   "alcance": 4969,
    "compart": 292,
    "formato": "reels",
    "quando": "2026-11-08",
@@ -310,7 +310,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5542,
+   "views": 5544,
    "alcance": 3961,
    "compart": 47,
    "formato": "reels",
@@ -319,8 +319,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4579,
-   "alcance": 2570,
+   "views": 4580,
+   "alcance": 2573,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -355,8 +355,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2354,
-   "alcance": 1835,
+   "views": 2356,
+   "alcance": 1837,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -376,7 +376,7 @@
  "canais": {
   "instagram": 877,
   "comentario": 168,
-  "whatsapp": 571
+  "whatsapp": 572
  },
  "por_dia": [
   [
@@ -573,9 +573,9 @@
   ],
   [
    "2026-12-07",
-   2
+   3
   ]
  ],
  "repositorio": 70,
- "total_publico": 1616
+ "total_publico": 1617
 }
