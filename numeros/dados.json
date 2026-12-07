@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-06T20:43:56",
- "seguidores": 9575,
+ "atualizado_em": "2026-12-06T21:47:03",
+ "seguidores": 9590,
  "posts": 86,
  "t28": {
-  "views": 265769,
-  "accounts_engaged": 8763,
-  "total_interactions": 19640,
-  "profile_views": 8604,
-  "likes": 10464,
+  "views": 266222,
+  "accounts_engaged": 8771,
+  "total_interactions": 19681,
+  "profile_views": 8626,
+  "likes": 10493,
   "comments": 705,
-  "shares": 2207,
-  "saves": 1844,
+  "shares": 2208,
+  "saves": 1846,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 3381
+   "valor": 3739
   }
  ],
  "seguidores_serie": [
@@ -281,8 +281,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1042.0,
-   "views": 1340.0,
+   "alcance": 1042.6,
+   "views": 1340.5,
    "compart": 31.0,
    "salvos": 7.6,
    "seguidores": null,
@@ -291,8 +291,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 880.8,
-   "views": 1412.4,
+   "alcance": 883.1,
+   "views": 1417.2,
    "compart": 7.0,
    "salvos": 4.7,
    "seguidores": 1.5,
@@ -319,8 +319,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4567,
-   "alcance": 2552,
+   "views": 4571,
+   "alcance": 2559,
    "compart": 17,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -328,7 +328,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 4147,
+   "views": 4148,
    "alcance": 3173,
    "compart": 348,
    "formato": "reels",
@@ -346,7 +346,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2629,
+   "views": 2630,
    "alcance": 1895,
    "compart": 9,
    "formato": "carrossel",
@@ -355,8 +355,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2345,
-   "alcance": 1825,
+   "views": 2346,
+   "alcance": 1830,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -375,8 +375,8 @@
  ],
  "canais": {
   "instagram": 872,
-  "comentario": 167,
-  "whatsapp": 564
+  "comentario": 168,
+  "whatsapp": 566
  },
  "por_dia": [
   [
@@ -569,9 +569,9 @@
   ],
   [
    "2026-12-06",
-   13
+   16
   ]
  ],
  "repositorio": 70,
- "total_publico": 1603
+ "total_publico": 1606
 }
