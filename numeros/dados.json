@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-07T03:02:24",
- "seguidores": 9622,
+ "atualizado_em": "2026-12-07T04:04:57",
+ "seguidores": 9627,
  "posts": 86,
  "t28": {
-  "views": 267143,
-  "accounts_engaged": 8827,
-  "total_interactions": 19805,
-  "profile_views": 8666,
-  "likes": 10566,
+  "views": 267184,
+  "accounts_engaged": 8830,
+  "total_interactions": 19810,
+  "profile_views": 8672,
+  "likes": 10569,
   "comments": 706,
   "shares": 2220,
-  "saves": 1858,
+  "saves": 1860,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-06",
-   "valor": 4315
+   "valor": 4374
   }
  ],
  "seguidores_serie": [
@@ -292,7 +292,7 @@
    "grupo": "carrossel",
    "posts": 17,
    "alcance": 888.9,
-   "views": 1426.4,
+   "views": 1426.6,
    "compart": 7.0,
    "salvos": 4.8,
    "seguidores": 1.5,
@@ -346,7 +346,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2633,
+   "views": 2634,
    "alcance": 1902,
    "compart": 9,
    "formato": "carrossel",
