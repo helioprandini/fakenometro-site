@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-07T23:40:14",
- "seguidores": 9708,
+ "atualizado_em": "2026-12-08T00:43:15",
+ "seguidores": 9721,
  "posts": 87,
  "t28": {
-  "views": 261041,
-  "accounts_engaged": 8539,
-  "total_interactions": 19078,
-  "profile_views": 8421,
-  "likes": 10236,
-  "comments": 644,
-  "shares": 2108,
-  "saves": 1799,
+  "views": 261559,
+  "accounts_engaged": 8554,
+  "total_interactions": 19143,
+  "profile_views": 8436,
+  "likes": 10269,
+  "comments": 648,
+  "shares": 2109,
+  "saves": 1812,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-07",
-   "valor": 3113
+   "valor": 3636
   }
  ],
  "seguidores_serie": [
@@ -282,18 +282,18 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1004.0,
-   "views": 1292.9,
-   "compart": 31.5,
-   "salvos": 7.6,
+   "alcance": 1007.4,
+   "views": 1297.5,
+   "compart": 31.6,
+   "salvos": 7.7,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 887.3,
-   "views": 1425.8,
+   "alcance": 888.5,
+   "views": 1427.5,
    "compart": 7.9,
    "salvos": 4.8,
    "seguidores": 1.4,
@@ -320,8 +320,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4589,
-   "alcance": 2580,
+   "views": 4594,
+   "alcance": 2587,
    "compart": 23,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -347,8 +347,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2655,
-   "alcance": 1912,
+   "views": 2657,
+   "alcance": 1915,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -356,7 +356,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2368,
+   "views": 2369,
    "alcance": 1850,
    "compart": 22,
    "formato": "reels",
@@ -365,8 +365,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2351,
-   "alcance": 1520,
+   "views": 2353,
+   "alcance": 1522,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
