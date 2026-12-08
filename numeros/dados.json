@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T19:03:05",
- "seguidores": 9963,
+ "atualizado_em": "2026-12-08T20:06:51",
+ "seguidores": 9978,
  "posts": 88,
  "t28": {
-  "views": 261739,
-  "accounts_engaged": 8679,
-  "total_interactions": 19197,
-  "profile_views": 8477,
-  "likes": 10368,
-  "comments": 669,
-  "shares": 2006,
-  "saves": 1871,
+  "views": 262033,
+  "accounts_engaged": 8680,
+  "total_interactions": 19228,
+  "profile_views": 8489,
+  "likes": 10384,
+  "comments": 671,
+  "shares": 2007,
+  "saves": 1875,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 5695
+   "valor": 5944
   }
  ],
  "seguidores_serie": [
@@ -283,8 +283,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1016.4,
-   "views": 1305.3,
+   "alcance": 1018.3,
+   "views": 1307.8,
    "compart": 31.0,
    "salvos": 7.6,
    "seguidores": null,
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 872.4,
-   "views": 1412.9,
+   "alcance": 872.7,
+   "views": 1413.6,
    "compart": 9.1,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -321,7 +321,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4676,
+   "views": 4677,
    "alcance": 2630,
    "compart": 43,
    "formato": "carrossel",
@@ -357,7 +357,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2399,
+   "views": 2400,
    "alcance": 1877,
    "compart": 22,
    "formato": "reels",
@@ -367,7 +367,7 @@
   },
   {
    "views": 2397,
-   "alcance": 1550,
+   "alcance": 1552,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
