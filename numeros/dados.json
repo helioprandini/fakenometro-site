@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T18:06:08",
- "seguidores": 9956,
+ "atualizado_em": "2026-12-08T19:03:05",
+ "seguidores": 9963,
  "posts": 88,
  "t28": {
-  "views": 261450,
-  "accounts_engaged": 8652,
-  "total_interactions": 19148,
-  "profile_views": 8464,
-  "likes": 10344,
-  "comments": 665,
-  "shares": 2003,
-  "saves": 1866,
+  "views": 261739,
+  "accounts_engaged": 8679,
+  "total_interactions": 19197,
+  "profile_views": 8477,
+  "likes": 10368,
+  "comments": 669,
+  "shares": 2006,
+  "saves": 1871,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 5452
+   "valor": 5695
   }
  ],
  "seguidores_serie": [
@@ -283,9 +283,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1014.2,
-   "views": 1302.9,
-   "compart": 30.9,
+   "alcance": 1016.4,
+   "views": 1305.3,
+   "compart": 31.0,
    "salvos": 7.6,
    "seguidores": null,
    "visitas_perfil": null
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 871.8,
-   "views": 1412.5,
+   "alcance": 872.4,
+   "views": 1412.9,
    "compart": 9.1,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -321,8 +321,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4671,
-   "alcance": 2627,
+   "views": 4676,
+   "alcance": 2630,
    "compart": 43,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -367,7 +367,7 @@
   },
   {
    "views": 2397,
-   "alcance": 1547,
+   "alcance": 1550,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -378,7 +378,7 @@
  "canais": {
   "instagram": 892,
   "comentario": 168,
-  "whatsapp": 608
+  "whatsapp": 611
  },
  "por_dia": [
   [
@@ -579,9 +579,9 @@
   ],
   [
    "2026-12-08",
-   35
+   38
   ]
  ],
  "repositorio": 70,
- "total_publico": 1668
+ "total_publico": 1671
 }
