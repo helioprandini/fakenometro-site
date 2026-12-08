@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T12:37:55",
- "seguidores": 9884,
+ "atualizado_em": "2026-12-08T13:41:05",
+ "seguidores": 9897,
  "posts": 88,
  "t28": {
-  "views": 258829,
-  "accounts_engaged": 8533,
-  "total_interactions": 18858,
-  "profile_views": 8385,
-  "likes": 10197,
-  "comments": 640,
-  "shares": 1984,
-  "saves": 1838,
+  "views": 259258,
+  "accounts_engaged": 8538,
+  "total_interactions": 18905,
+  "profile_views": 8396,
+  "likes": 10225,
+  "comments": 642,
+  "shares": 1986,
+  "saves": 1840,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 3206
+   "valor": 3493
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-07",
-   "valor": 0
+   "valor": 141
   },
   {
    "dia": "2026-12-08",
@@ -283,8 +283,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1000.7,
-   "views": 1285.7,
+   "alcance": 1002.9,
+   "views": 1288.0,
    "compart": 30.8,
    "salvos": 7.5,
    "seguidores": null,
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 866.8,
-   "views": 1403.0,
+   "alcance": 867.6,
+   "views": 1404.4,
    "compart": 9.1,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -321,7 +321,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4653,
+   "views": 4654,
    "alcance": 2623,
    "compart": 43,
    "formato": "carrossel",
@@ -348,7 +348,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2698,
+   "views": 2699,
    "alcance": 1935,
    "compart": 9,
    "formato": "carrossel",
@@ -358,7 +358,7 @@
   },
   {
    "views": 2392,
-   "alcance": 1870,
+   "alcance": 1872,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -376,9 +376,9 @@
   }
  ],
  "canais": {
-  "instagram": 890,
+  "instagram": 891,
   "comentario": 168,
-  "whatsapp": 598
+  "whatsapp": 601
  },
  "por_dia": [
   [
@@ -579,9 +579,9 @@
   ],
   [
    "2026-12-08",
-   23
+   27
   ]
  ],
  "repositorio": 70,
- "total_publico": 1656
+ "total_publico": 1660
 }
