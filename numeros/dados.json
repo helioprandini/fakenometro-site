@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T05:57:14",
- "seguidores": 9780,
+ "atualizado_em": "2026-12-08T06:59:48",
+ "seguidores": 9803,
  "posts": 87,
  "t28": {
-  "views": 255365,
-  "accounts_engaged": 8389,
-  "total_interactions": 18363,
-  "profile_views": 8267,
-  "likes": 10001,
-  "comments": 623,
-  "shares": 1912,
-  "saves": 1788,
+  "views": 256107,
+  "accounts_engaged": 8401,
+  "total_interactions": 18437,
+  "profile_views": 8292,
+  "likes": 10036,
+  "comments": 625,
+  "shares": 1916,
+  "saves": 1800,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 319
+   "valor": 950
   }
  ],
  "seguidores_serie": [
@@ -283,8 +283,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1013.6,
-   "views": 1303.7,
+   "alcance": 1016.2,
+   "views": 1307.9,
    "compart": 31.6,
    "salvos": 7.7,
    "seguidores": null,
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 891.4,
-   "views": 1431.4,
+   "alcance": 892.9,
+   "views": 1433.4,
    "compart": 8.1,
    "salvos": 4.8,
    "seguidores": 1.4,
@@ -321,8 +321,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4613,
-   "alcance": 2594,
+   "views": 4621,
+   "alcance": 2601,
    "compart": 26,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -348,8 +348,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2672,
-   "alcance": 1923,
+   "views": 2677,
+   "alcance": 1928,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -357,8 +357,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2375,
-   "alcance": 1855,
+   "views": 2379,
+   "alcance": 1857,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -366,8 +366,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2360,
-   "alcance": 1528,
+   "views": 2364,
+   "alcance": 1531,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -378,7 +378,7 @@
  "canais": {
   "instagram": 882,
   "comentario": 168,
-  "whatsapp": 585
+  "whatsapp": 587
  },
  "por_dia": [
   [
@@ -579,9 +579,9 @@
   ],
   [
    "2026-12-08",
-   2
+   4
   ]
  ],
  "repositorio": 70,
- "total_publico": 1635
+ "total_publico": 1637
 }
