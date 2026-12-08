@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T16:51:52",
- "seguidores": 9940,
+ "atualizado_em": "2026-12-08T18:06:08",
+ "seguidores": 9956,
  "posts": 88,
  "t28": {
-  "views": 260912,
-  "accounts_engaged": 8647,
-  "total_interactions": 19086,
-  "profile_views": 8444,
-  "likes": 10318,
-  "comments": 661,
-  "shares": 1996,
-  "saves": 1858,
+  "views": 261450,
+  "accounts_engaged": 8652,
+  "total_interactions": 19148,
+  "profile_views": 8464,
+  "likes": 10344,
+  "comments": 665,
+  "shares": 2003,
+  "saves": 1866,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 4969
+   "valor": 5452
   }
  ],
  "seguidores_serie": [
@@ -277,14 +277,14 @@
   "2026-12-05": 14,
   "2026-12-06": 12,
   "2026-12-07": 7,
-  "2026-12-08": 7
+  "2026-12-08": 8
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1011.1,
-   "views": 1298.2,
+   "alcance": 1014.2,
+   "views": 1302.9,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 870.6,
-   "views": 1409.9,
+   "alcance": 871.8,
+   "views": 1412.5,
    "compart": 9.1,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -321,7 +321,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4666,
+   "views": 4671,
    "alcance": 2627,
    "compart": 43,
    "formato": "carrossel",
@@ -348,8 +348,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2718,
-   "alcance": 1946,
+   "views": 2723,
+   "alcance": 1948,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -357,7 +357,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2398,
+   "views": 2399,
    "alcance": 1877,
    "compart": 22,
    "formato": "reels",
@@ -366,8 +366,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2393,
-   "alcance": 1545,
+   "views": 2397,
+   "alcance": 1547,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -378,7 +378,7 @@
  "canais": {
   "instagram": 892,
   "comentario": 168,
-  "whatsapp": 603
+  "whatsapp": 608
  },
  "por_dia": [
   [
@@ -579,9 +579,9 @@
   ],
   [
    "2026-12-08",
-   30
+   35
   ]
  ],
  "repositorio": 70,
- "total_publico": 1663
+ "total_publico": 1668
 }
