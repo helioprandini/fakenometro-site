@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T23:47:49",
- "seguidores": 10035,
+ "atualizado_em": "2026-12-09T00:50:36",
+ "seguidores": 10054,
  "posts": 89,
  "t28": {
-  "views": 263928,
-  "accounts_engaged": 8843,
-  "total_interactions": 20042,
-  "profile_views": 8562,
-  "likes": 10534,
-  "comments": 677,
-  "shares": 2295,
-  "saves": 1905,
+  "views": 264432,
+  "accounts_engaged": 8863,
+  "total_interactions": 20141,
+  "profile_views": 8579,
+  "likes": 10583,
+  "comments": 679,
+  "shares": 2304,
+  "saves": 1917,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 7204
+   "valor": 7560
   }
  ],
  "seguidores_serie": [
@@ -277,14 +277,15 @@
   "2026-12-05": 14,
   "2026-12-06": 12,
   "2026-12-07": 7,
-  "2026-12-08": 9
+  "2026-12-08": 9,
+  "2026-12-09": 2
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1017.1,
-   "views": 1307.5,
+   "alcance": 1019.1,
+   "views": 1310.0,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -293,10 +294,10 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 875.4,
-   "views": 1418.4,
+   "alcance": 876.7,
+   "views": 1423.9,
    "compart": 24.7,
-   "salvos": 5.1,
+   "salvos": 5.2,
    "seguidores": 1.2,
    "visitas_perfil": 7.2
   }
@@ -312,7 +313,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5545,
+   "views": 5547,
    "alcance": 3961,
    "compart": 47,
    "formato": "reels",
@@ -321,7 +322,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4690,
+   "views": 4700,
    "alcance": 2630,
    "compart": 292,
    "formato": "carrossel",
@@ -348,7 +349,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2737,
+   "views": 2741,
    "alcance": 1953,
    "compart": 9,
    "formato": "carrossel",
@@ -357,8 +358,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2407,
-   "alcance": 1880,
+   "views": 2409,
+   "alcance": 1882,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -366,8 +367,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2404,
-   "alcance": 1558,
+   "views": 2405,
+   "alcance": 1560,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -376,9 +377,9 @@
   }
  ],
  "canais": {
-  "instagram": 893,
+  "instagram": 895,
   "comentario": 168,
-  "whatsapp": 614
+  "whatsapp": 616
  },
  "por_dia": [
   [
@@ -583,9 +584,9 @@
   ],
   [
    "2026-12-09",
-   1
+   5
   ]
  ],
  "repositorio": 70,
- "total_publico": 1675
+ "total_publico": 1679
 }
