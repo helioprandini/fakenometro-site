@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T14:47:55",
- "seguidores": 10259,
- "posts": 90,
+ "atualizado_em": "2026-12-09T15:51:26",
+ "seguidores": 10291,
+ "posts": 91,
  "t28": {
-  "views": 260430,
-  "accounts_engaged": 8850,
-  "total_interactions": 19679,
-  "profile_views": 8442,
-  "likes": 10335,
-  "comments": 630,
-  "shares": 2245,
-  "saves": 1906,
+  "views": 261346,
+  "accounts_engaged": 8898,
+  "total_interactions": 19793,
+  "profile_views": 8470,
+  "likes": 10381,
+  "comments": 638,
+  "shares": 2261,
+  "saves": 1920,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 3739
+   "valor": 4425
   }
  ],
  "seguidores_serie": [
@@ -278,14 +278,14 @@
   "2026-12-06": 12,
   "2026-12-07": 7,
   "2026-12-08": 9,
-  "2026-12-09": 10
+  "2026-12-09": 12
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1004.2,
-   "views": 1288.9,
+   "alcance": 999.7,
+   "views": 1284.1,
    "compart": 30.3,
    "salvos": 7.5,
    "seguidores": null,
@@ -294,9 +294,9 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 848.2,
-   "views": 1394.9,
-   "compart": 26.3,
+   "alcance": 849.7,
+   "views": 1397.0,
+   "compart": 26.6,
    "salvos": 5.1,
    "seguidores": 1.3,
    "visitas_perfil": 6.9
@@ -322,8 +322,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4747,
-   "alcance": 2652,
+   "views": 4757,
+   "alcance": 2656,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -349,17 +349,17 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2789,
-   "alcance": 1990,
-   "compart": 10,
+   "views": 2800,
+   "alcance": 1995,
+   "compart": 14,
    "formato": "carrossel",
    "quando": "2026-11-30",
    "link": "https://www.instagram.com/p/DgX0GNviYQh/",
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2449,
-   "alcance": 1588,
+   "views": 2453,
+   "alcance": 1593,
    "compart": 83,
    "formato": "reels",
    "quando": "2026-12-02",
