@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-08T22:45:07",
- "seguidores": 10019,
+ "atualizado_em": "2026-12-08T23:47:49",
+ "seguidores": 10035,
  "posts": 89,
  "t28": {
-  "views": 263375,
-  "accounts_engaged": 8799,
-  "total_interactions": 19919,
-  "profile_views": 8543,
-  "likes": 10491,
-  "comments": 676,
-  "shares": 2267,
-  "saves": 1898,
+  "views": 263928,
+  "accounts_engaged": 8843,
+  "total_interactions": 20042,
+  "profile_views": 8562,
+  "likes": 10534,
+  "comments": 677,
+  "shares": 2295,
+  "saves": 1905,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 6750
+   "valor": 7204
   }
  ],
  "seguidores_serie": [
@@ -283,8 +283,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1016.0,
-   "views": 1306.0,
+   "alcance": 1017.1,
+   "views": 1307.5,
    "compart": 30.9,
    "salvos": 7.6,
    "seguidores": null,
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 874.9,
-   "views": 1417.2,
+   "alcance": 875.4,
+   "views": 1418.4,
    "compart": 24.7,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -321,7 +321,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4687,
+   "views": 4690,
    "alcance": 2630,
    "compart": 292,
    "formato": "carrossel",
@@ -348,7 +348,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2732,
+   "views": 2737,
    "alcance": 1953,
    "compart": 9,
    "formato": "carrossel",
@@ -366,8 +366,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2401,
-   "alcance": 1556,
+   "views": 2404,
+   "alcance": 1558,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -376,9 +376,9 @@
   }
  ],
  "canais": {
-  "instagram": 892,
+  "instagram": 893,
   "comentario": 168,
-  "whatsapp": 612
+  "whatsapp": 614
  },
  "por_dia": [
   [
@@ -579,9 +579,13 @@
   ],
   [
    "2026-12-08",
-   39
+   41
+  ],
+  [
+   "2026-12-09",
+   1
   ]
  ],
  "repositorio": 70,
- "total_publico": 1672
+ "total_publico": 1675
 }
