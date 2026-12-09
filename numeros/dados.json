@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T08:42:35",
- "seguidores": 10198,
- "posts": 89,
+ "atualizado_em": "2026-12-09T09:45:31",
+ "seguidores": 10211,
+ "posts": 90,
  "t28": {
-  "views": 258673,
-  "accounts_engaged": 8668,
-  "total_interactions": 19432,
-  "profile_views": 8370,
-  "likes": 10194,
+  "views": 259127,
+  "accounts_engaged": 8698,
+  "total_interactions": 19484,
+  "profile_views": 8389,
+  "likes": 10231,
   "comments": 623,
-  "shares": 2240,
-  "saves": 1869,
+  "shares": 2241,
+  "saves": 1873,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 2418
+   "valor": 2757
   }
  ],
  "seguidores_serie": [
@@ -283,23 +283,23 @@
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 34,
-   "alcance": 1028.9,
-   "views": 1320.9,
-   "compart": 31.2,
-   "salvos": 7.7,
+   "posts": 35,
+   "alcance": 1000.4,
+   "views": 1284.2,
+   "compart": 30.3,
+   "salvos": 7.5,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 16,
-   "alcance": 885.5,
-   "views": 1439.1,
-   "compart": 24.9,
-   "salvos": 5.3,
+   "posts": 15,
+   "alcance": 844.7,
+   "views": 1388.1,
+   "compart": 26.3,
+   "salvos": 5.1,
    "seguidores": 1.2,
-   "visitas_perfil": 7.2
+   "visitas_perfil": 6.9
   }
  ],
  "top": [
@@ -322,7 +322,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4735,
+   "views": 4737,
    "alcance": 2648,
    "compart": 292,
    "formato": "carrossel",
@@ -349,9 +349,9 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2775,
-   "alcance": 1977,
-   "compart": 9,
+   "views": 2781,
+   "alcance": 1980,
+   "compart": 10,
    "formato": "carrossel",
    "quando": "2026-11-30",
    "link": "https://www.instagram.com/p/DgX0GNviYQh/",
@@ -368,7 +368,7 @@
   },
   {
    "views": 2424,
-   "alcance": 1892,
+   "alcance": 1895,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
