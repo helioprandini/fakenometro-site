@@ -710,11 +710,12 @@ function cartaoAmao(m, i){
     ${m.revisao ? `<div class="sub" style="margin-top:8px;font-weight:700">${m.revisao.consultas ? "Marcada a consulta " + m.revisao.consultas.join(" e ") + "." : "Marcado."} Na sessão do Theo, escreva: revisar os marcados.</div>` : ""}
     ${blocoAmao("O que a pessoa disse", m.pergunta)}
     ${blocoAmao("Sobre a checagem", sobre)}
+    ${m.capa_falha ? `<div class="sub" style="margin-top:10px;font-weight:700">Capa do post que não abriu</div><img data-capa="${esc(m.capa_falha)}" alt="Capa do post" style="display:block;max-width:100%;max-height:360px;margin-top:6px;border-radius:8px;border:1px solid var(--linha)">` : ""}
     ${blocoAmao("O que ela mandou", m.recebido)}
     ${blocoAmao("Resultado que demos", nomeRotulo(m.resultado || "") === "—" ? "" : nomeRotulo(m.resultado))}
     ${m.resposta ? `<div class="sub" style="margin-top:10px;font-weight:700">Resposta proposta (pode editar)</div>
       <textarea id="amao-t-${i}" rows="9" style="width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit">${esc(m.resposta)}</textarea>`
-      : (consultasAmao(m) || blocoAmao("O que temos", m.texto))}
+      : (consultasAmao(m) || blocoAmao("O que temos", m.capa_falha ? String(m.texto || "").replace(/^CAPA GUARDADA:.*\n?/m, "") : m.texto))}
     <div class="acoes">${acoes}</div></div>`;
 }
 // Um botão por consulta no cartão agrupado (Roberta, 12/11: "Pode manter grupado, mas me coloca um botão de revisão por
@@ -785,6 +786,11 @@ function linhaSelo(m){
   if (m.sem_selo_com_fonte) nomes.push("resposta com fonte, selo não achado");
   return `<div class="sub" style="margin-top:4px;font-weight:700">Selo: ${esc(nomes.join(" · ") || "sem fonte nem selo")}</div>`;
 }
+const capasFalha = {};
+async function capaFalha(nome){
+  if (!capasFalha[nome]){ const r = await fetch(`${BASE}/cockpit/capa_falha/${encodeURIComponent(nome)}`, {headers: H()}); if (!r.ok) throw new Error(r.status); capasFalha[nome] = await r.blob(); }
+  return capasFalha[nome];
+}
 function desenharAmao(){
   desenharValBotoes();
   if (valSub === "amostra") return;
@@ -795,6 +801,7 @@ function desenharAmao(){
   if (new URLSearchParams(location.hash.slice(1)).get("caso")) valSelo = "";
   const mostrados = valSub === "revisar" && valSelo ? lista.filter(([m]) => temSelo(m, valSelo)) : lista;
   $("amao").innerHTML = topo + (valSub === "revisar" ? botoesSelo(lista) : "") + (mostrados.length ? mostrados.map(([m, i]) => cartaoAmao(m, i)).join("") : '<div class="vazio">Nada aqui agora.</div>');
+  document.querySelectorAll("#amao img[data-capa]").forEach(e => capaFalha(e.dataset.capa).then(b => { e.src = URL.createObjectURL(b); }).catch(() => { e.alt = "A capa não abriu"; }));
   const caso = new URLSearchParams(location.hash.slice(1)).get("caso");
   if (caso && $("caso-" + caso)) $("caso-" + caso).scrollIntoView();
 }
