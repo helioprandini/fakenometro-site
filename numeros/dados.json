@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T00:50:36",
- "seguidores": 10054,
+ "atualizado_em": "2026-12-09T01:53:36",
+ "seguidores": 10060,
  "posts": 89,
  "t28": {
-  "views": 264432,
-  "accounts_engaged": 8863,
-  "total_interactions": 20141,
-  "profile_views": 8579,
-  "likes": 10583,
+  "views": 264800,
+  "accounts_engaged": 8871,
+  "total_interactions": 20211,
+  "profile_views": 8591,
+  "likes": 10620,
   "comments": 679,
-  "shares": 2304,
-  "saves": 1917,
+  "shares": 2310,
+  "saves": 1928,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-08",
-   "valor": 7560
+   "valor": 7915
   }
  ],
  "seguidores_serie": [
@@ -284,9 +284,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1019.1,
-   "views": 1310.0,
-   "compart": 30.9,
+   "alcance": 1021.6,
+   "views": 1312.3,
+   "compart": 31.1,
    "salvos": 7.6,
    "seguidores": null,
    "visitas_perfil": null
@@ -294,9 +294,9 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 876.7,
-   "views": 1423.9,
-   "compart": 24.7,
+   "alcance": 877.7,
+   "views": 1425.4,
+   "compart": 24.9,
    "salvos": 5.2,
    "seguidores": 1.2,
    "visitas_perfil": 7.2
@@ -322,7 +322,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4700,
+   "views": 4706,
    "alcance": 2630,
    "compart": 292,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2741,
+   "views": 2742,
    "alcance": 1953,
    "compart": 9,
    "formato": "carrossel",
@@ -358,8 +358,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2409,
-   "alcance": 1882,
+   "views": 2410,
+   "alcance": 1885,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -367,8 +367,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2405,
-   "alcance": 1560,
+   "views": 2409,
+   "alcance": 1562,
    "compart": 82,
    "formato": "reels",
    "quando": "2026-12-02",
