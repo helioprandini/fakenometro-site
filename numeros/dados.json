@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T07:39:19",
- "seguidores": 10175,
+ "atualizado_em": "2026-12-09T08:42:35",
+ "seguidores": 10198,
  "posts": 89,
  "t28": {
-  "views": 257920,
-  "accounts_engaged": 8610,
-  "total_interactions": 19315,
-  "profile_views": 8332,
-  "likes": 10134,
-  "comments": 614,
-  "shares": 2237,
-  "saves": 1857,
+  "views": 258673,
+  "accounts_engaged": 8668,
+  "total_interactions": 19432,
+  "profile_views": 8370,
+  "likes": 10194,
+  "comments": 623,
+  "shares": 2240,
+  "saves": 1869,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 1796
+   "valor": 2418
   }
  ],
  "seguidores_serie": [
@@ -284,8 +284,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1026.7,
-   "views": 1319.1,
+   "alcance": 1028.9,
+   "views": 1320.9,
    "compart": 31.2,
    "salvos": 7.7,
    "seguidores": null,
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 882.3,
-   "views": 1435.2,
+   "alcance": 885.5,
+   "views": 1439.1,
    "compart": 24.9,
    "salvos": 5.3,
    "seguidores": 1.2,
@@ -322,8 +322,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4729,
-   "alcance": 2641,
+   "views": 4735,
+   "alcance": 2648,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -349,8 +349,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2768,
-   "alcance": 1972,
+   "views": 2775,
+   "alcance": 1977,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -358,8 +358,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2427,
-   "alcance": 1575,
+   "views": 2434,
+   "alcance": 1580,
    "compart": 83,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -367,8 +367,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2420,
-   "alcance": 1890,
+   "views": 2424,
+   "alcance": 1892,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -377,9 +377,9 @@
   }
  ],
  "canais": {
-  "instagram": 901,
+  "instagram": 902,
   "comentario": 168,
-  "whatsapp": 618
+  "whatsapp": 619
  },
  "por_dia": [
   [
@@ -584,9 +584,9 @@
   ],
   [
    "2026-12-09",
-   13
+   15
   ]
  ],
  "repositorio": 70,
- "total_publico": 1687
+ "total_publico": 1689
 }
