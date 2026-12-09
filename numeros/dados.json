@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T09:45:31",
- "seguidores": 10211,
+ "atualizado_em": "2026-12-09T10:48:19",
+ "seguidores": 10219,
  "posts": 90,
  "t28": {
-  "views": 259127,
-  "accounts_engaged": 8698,
-  "total_interactions": 19484,
-  "profile_views": 8389,
-  "likes": 10231,
-  "comments": 623,
-  "shares": 2241,
-  "saves": 1873,
+  "views": 259402,
+  "accounts_engaged": 8710,
+  "total_interactions": 19527,
+  "profile_views": 8397,
+  "likes": 10255,
+  "comments": 627,
+  "shares": 2243,
+  "saves": 1878,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 2757
+   "valor": 2888
   }
  ],
  "seguidores_serie": [
@@ -284,8 +284,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1000.4,
-   "views": 1284.2,
+   "alcance": 1001.6,
+   "views": 1286.3,
    "compart": 30.3,
    "salvos": 7.5,
    "seguidores": null,
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 844.7,
-   "views": 1388.1,
+   "alcance": 845.8,
+   "views": 1390.7,
    "compart": 26.3,
    "salvos": 5.1,
    "seguidores": 1.2,
@@ -304,7 +304,7 @@
  ],
  "top": [
   {
-   "views": 7034,
+   "views": 7035,
    "alcance": 4969,
    "compart": 292,
    "formato": "reels",
@@ -313,7 +313,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5547,
+   "views": 5548,
    "alcance": 3961,
    "compart": 47,
    "formato": "reels",
@@ -322,7 +322,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4737,
+   "views": 4739,
    "alcance": 2648,
    "compart": 292,
    "formato": "carrossel",
@@ -331,7 +331,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 4149,
+   "views": 4150,
    "alcance": 3173,
    "compart": 348,
    "formato": "reels",
@@ -340,7 +340,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3141,
+   "views": 3142,
    "alcance": 2559,
    "compart": 6,
    "formato": "reels",
@@ -358,7 +358,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2434,
+   "views": 2438,
    "alcance": 1580,
    "compart": 83,
    "formato": "reels",
@@ -367,7 +367,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2424,
+   "views": 2427,
    "alcance": 1895,
    "compart": 22,
    "formato": "reels",
