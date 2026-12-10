@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T10:54:55",
- "seguidores": 10521,
+ "atualizado_em": "2026-12-10T11:57:59",
+ "seguidores": 10540,
  "posts": 79,
  "t28": {
-  "views": 262473,
-  "accounts_engaged": 8671,
-  "total_interactions": 19655,
-  "profile_views": 8380,
-  "likes": 10158,
+  "views": 263019,
+  "accounts_engaged": 8702,
+  "total_interactions": 19727,
+  "profile_views": 8398,
+  "likes": 10193,
   "comments": 615,
-  "shares": 2307,
-  "saves": 1926,
+  "shares": 2312,
+  "saves": 1938,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-10",
-   "valor": 2497
+   "valor": 2839
   }
  ],
  "seguidores_serie": [
@@ -279,14 +279,14 @@
   "2026-12-07": 7,
   "2026-12-08": 9,
   "2026-12-09": 15,
-  "2026-12-10": 6
+  "2026-12-10": 8
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1084.2,
-   "views": 1385.5,
+   "alcance": 1089.1,
+   "views": 1390.3,
    "compart": 32.5,
    "salvos": 7.8,
    "seguidores": null,
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 861.7,
-   "views": 1418.3,
+   "alcance": 862.1,
+   "views": 1418.8,
    "compart": 26.8,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -368,7 +368,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2451,
+   "views": 2452,
    "alcance": 1907,
    "compart": 22,
    "formato": "reels",
@@ -380,7 +380,7 @@
  "canais": {
   "instagram": 917,
   "comentario": 169,
-  "whatsapp": 638
+  "whatsapp": 641
  },
  "por_dia": [
   [
@@ -589,9 +589,9 @@
   ],
   [
    "2026-12-10",
-   9
+   12
   ]
  ],
  "repositorio": 71,
- "total_publico": 1724
+ "total_publico": 1727
 }
