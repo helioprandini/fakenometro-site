@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T20:01:39",
- "seguidores": 10340,
+ "atualizado_em": "2026-12-09T21:04:21",
+ "seguidores": 10353,
  "posts": 91,
  "t28": {
-  "views": 263569,
-  "accounts_engaged": 8996,
-  "total_interactions": 20145,
-  "profile_views": 8538,
-  "likes": 10521,
-  "comments": 647,
-  "shares": 2323,
-  "saves": 1944,
+  "views": 264371,
+  "accounts_engaged": 9013,
+  "total_interactions": 20213,
+  "profile_views": 8549,
+  "likes": 10551,
+  "comments": 652,
+  "shares": 2332,
+  "saves": 1947,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 6376
+   "valor": 6854
   }
  ],
  "seguidores_serie": [
@@ -284,18 +284,18 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1016.5,
-   "views": 1306.1,
+   "alcance": 1029.2,
+   "views": 1321.1,
    "compart": 31.8,
-   "salvos": 7.5,
+   "salvos": 7.6,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 852.7,
-   "views": 1402.2,
+   "alcance": 853.9,
+   "views": 1404.7,
    "compart": 26.6,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -322,8 +322,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4765,
-   "alcance": 2659,
+   "views": 4771,
+   "alcance": 2663,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -349,8 +349,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2805,
-   "alcance": 2003,
+   "views": 2815,
+   "alcance": 2006,
    "compart": 14,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -358,8 +358,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2469,
-   "alcance": 1604,
+   "views": 2474,
+   "alcance": 1612,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -379,7 +379,7 @@
  "canais": {
   "instagram": 910,
   "comentario": 169,
-  "whatsapp": 630
+  "whatsapp": 631
  },
  "por_dia": [
   [
@@ -584,9 +584,9 @@
   ],
   [
    "2026-12-09",
-   35
+   36
   ]
  ],
  "repositorio": 71,
- "total_publico": 1709
+ "total_publico": 1710
 }
