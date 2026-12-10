@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T00:01:40",
- "seguidores": 10399,
+ "atualizado_em": "2026-12-10T01:05:19",
+ "seguidores": 10403,
  "posts": 79,
  "t28": {
-  "views": 266582,
-  "accounts_engaged": 9069,
-  "total_interactions": 20552,
-  "profile_views": 8596,
-  "likes": 10667,
+  "views": 266970,
+  "accounts_engaged": 9093,
+  "total_interactions": 20582,
+  "profile_views": 8604,
+  "likes": 10687,
   "comments": 659,
-  "shares": 2398,
-  "saves": 1976,
+  "shares": 2399,
+  "saves": 1981,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 8138
+   "valor": 8377
   }
  ],
  "seguidores_serie": [
@@ -284,9 +284,9 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1057.0,
-   "views": 1352.0,
-   "compart": 32.1,
+   "alcance": 1060.7,
+   "views": 1355.7,
+   "compart": 32.2,
    "salvos": 7.7,
    "seguidores": null,
    "visitas_perfil": null
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 856.0,
-   "views": 1409.7,
+   "alcance": 856.5,
+   "views": 1410.3,
    "compart": 26.6,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -322,7 +322,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4778,
+   "views": 4780,
    "alcance": 2663,
    "compart": 292,
    "formato": "carrossel",
@@ -349,8 +349,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2829,
-   "alcance": 2006,
+   "views": 2832,
+   "alcance": 2011,
    "compart": 14,
    "formato": "carrossel",
    "quando": "2026-11-30",
