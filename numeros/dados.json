@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-09T21:04:21",
- "seguidores": 10353,
- "posts": 91,
+ "atualizado_em": "2026-12-09T22:06:53",
+ "seguidores": 10367,
+ "posts": 81,
  "t28": {
-  "views": 264371,
-  "accounts_engaged": 9013,
-  "total_interactions": 20213,
-  "profile_views": 8549,
-  "likes": 10551,
-  "comments": 652,
-  "shares": 2332,
-  "saves": 1947,
+  "views": 265183,
+  "accounts_engaged": 9020,
+  "total_interactions": 20403,
+  "profile_views": 8565,
+  "likes": 10593,
+  "comments": 653,
+  "shares": 2388,
+  "saves": 1960,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-09",
-   "valor": 6854
+   "valor": 7324
   }
  ],
  "seguidores_serie": [
@@ -284,18 +284,18 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1029.2,
-   "views": 1321.1,
-   "compart": 31.8,
-   "salvos": 7.6,
+   "alcance": 1040.8,
+   "views": 1335.2,
+   "compart": 32.1,
+   "salvos": 7.7,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 853.9,
-   "views": 1404.7,
+   "alcance": 854.8,
+   "views": 1407.2,
    "compart": 26.6,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -304,7 +304,7 @@
  ],
  "top": [
   {
-   "views": 7035,
+   "views": 7036,
    "alcance": 4969,
    "compart": 292,
    "formato": "reels",
@@ -313,7 +313,7 @@
    "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
   },
   {
-   "views": 5548,
+   "views": 5549,
    "alcance": 3968,
    "compart": 47,
    "formato": "reels",
@@ -349,7 +349,7 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2815,
+   "views": 2823,
    "alcance": 2006,
    "compart": 14,
    "formato": "carrossel",
@@ -358,7 +358,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2474,
+   "views": 2481,
    "alcance": 1612,
    "compart": 84,
    "formato": "reels",
@@ -367,7 +367,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2437,
+   "views": 2439,
    "alcance": 1900,
    "compart": 22,
    "formato": "reels",
@@ -377,7 +377,7 @@
   }
  ],
  "canais": {
-  "instagram": 910,
+  "instagram": 911,
   "comentario": 169,
   "whatsapp": 631
  },
@@ -584,9 +584,9 @@
   ],
   [
    "2026-12-09",
-   36
+   37
   ]
  ],
  "repositorio": 71,
- "total_publico": 1710
+ "total_publico": 1711
 }
