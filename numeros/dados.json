@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T13:41:03",
- "seguidores": 10562,
- "posts": 79,
+ "atualizado_em": "2026-12-10T14:44:18",
+ "seguidores": 10570,
+ "posts": 80,
  "t28": {
-  "views": 263621,
-  "accounts_engaged": 8727,
-  "total_interactions": 19797,
-  "profile_views": 8427,
-  "likes": 10228,
-  "comments": 620,
-  "shares": 2315,
-  "saves": 1945,
+  "views": 264040,
+  "accounts_engaged": 8736,
+  "total_interactions": 19847,
+  "profile_views": 8433,
+  "likes": 10252,
+  "comments": 622,
+  "shares": 2321,
+  "saves": 1948,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-10",
-   "valor": 3304
+   "valor": 3684
   }
  ],
  "seguidores_serie": [
@@ -279,28 +279,28 @@
   "2026-12-07": 7,
   "2026-12-08": 9,
   "2026-12-09": 15,
-  "2026-12-10": 9
+  "2026-12-10": 12
  },
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 35,
-   "alcance": 1093.8,
-   "views": 1395.9,
-   "compart": 32.5,
-   "salvos": 7.8,
+   "posts": 34,
+   "alcance": 1054.8,
+   "views": 1348.6,
+   "compart": 33.3,
+   "salvos": 8.0,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 15,
-   "alcance": 862.7,
-   "views": 1420.1,
-   "compart": 26.8,
-   "salvos": 5.1,
-   "seguidores": 1.3,
-   "visitas_perfil": 6.9
+   "posts": 16,
+   "alcance": 811.6,
+   "views": 1337.2,
+   "compart": 25.1,
+   "salvos": 4.8,
+   "seguidores": 1.2,
+   "visitas_perfil": 6.6
   }
  ],
  "top": [
@@ -323,8 +323,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4795,
-   "alcance": 2674,
+   "views": 4801,
+   "alcance": 2678,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -341,17 +341,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3142,
-   "alcance": 2559,
-   "compart": 6,
-   "formato": "reels",
-   "quando": "2026-11-05",
-   "link": "https://www.instagram.com/reel/DfVsbrcgkZ2/",
-   "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
-  },
-  {
-   "views": 2849,
-   "alcance": 2019,
+   "views": 2853,
+   "alcance": 2022,
    "compart": 14,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -359,8 +350,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2507,
-   "alcance": 1637,
+   "views": 2510,
+   "alcance": 1639,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -368,19 +359,28 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2454,
-   "alcance": 1907,
+   "views": 2456,
+   "alcance": 1912,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
+  },
+  {
+   "views": 2312,
+   "alcance": 1655,
+   "compart": 1,
+   "formato": "carrossel",
+   "quando": "2026-11-22",
+   "link": "https://www.instagram.com/p/DgDE7mDFrOD/",
+   "titulo": "O que vocês mais perguntaram esta semana, de 15 a 21 de novembro, com a resposta e a fonte"
   }
  ],
  "canais": {
   "instagram": 918,
-  "comentario": 169,
-  "whatsapp": 643
+  "comentario": 171,
+  "whatsapp": 644
  },
  "por_dia": [
   [
@@ -589,9 +589,9 @@
   ],
   [
    "2026-12-10",
-   15
+   18
   ]
  ],
  "repositorio": 71,
- "total_publico": 1730
+ "total_publico": 1733
 }
