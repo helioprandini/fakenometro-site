@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T09:52:49",
- "seguidores": 10497,
+ "atualizado_em": "2026-12-10T10:54:55",
+ "seguidores": 10521,
  "posts": 79,
  "t28": {
-  "views": 261755,
-  "accounts_engaged": 8648,
-  "total_interactions": 19577,
-  "profile_views": 8355,
-  "likes": 10118,
-  "comments": 613,
-  "shares": 2301,
-  "saves": 1913,
+  "views": 262473,
+  "accounts_engaged": 8671,
+  "total_interactions": 19655,
+  "profile_views": 8380,
+  "likes": 10158,
+  "comments": 615,
+  "shares": 2307,
+  "saves": 1926,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-10",
-   "valor": 1920
+   "valor": 2497
   }
  ],
  "seguidores_serie": [
@@ -285,9 +285,9 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 1080.6,
-   "views": 1380.1,
-   "compart": 32.4,
+   "alcance": 1084.2,
+   "views": 1385.5,
+   "compart": 32.5,
    "salvos": 7.8,
    "seguidores": null,
    "visitas_perfil": null
@@ -295,9 +295,9 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 860.9,
-   "views": 1417.4,
-   "compart": 26.7,
+   "alcance": 861.7,
+   "views": 1418.3,
+   "compart": 26.8,
    "salvos": 5.1,
    "seguidores": 1.3,
    "visitas_perfil": 6.9
@@ -323,7 +323,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4792,
+   "views": 4793,
    "alcance": 2674,
    "compart": 292,
    "formato": "carrossel",
@@ -350,8 +350,8 @@
    "titulo": "Einstein reprovou em matemática? A desculpa é boa, mas é fake."
   },
   {
-   "views": 2846,
-   "alcance": 2017,
+   "views": 2848,
+   "alcance": 2019,
    "compart": 14,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -359,8 +359,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2501,
-   "alcance": 1630,
+   "views": 2505,
+   "alcance": 1634,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -368,8 +368,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2449,
-   "alcance": 1905,
+   "views": 2451,
+   "alcance": 1907,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -380,7 +380,7 @@
  "canais": {
   "instagram": 917,
   "comentario": 169,
-  "whatsapp": 637
+  "whatsapp": 638
  },
  "por_dia": [
   [
@@ -589,9 +589,9 @@
   ],
   [
    "2026-12-10",
-   8
+   9
   ]
  ],
  "repositorio": 71,
- "total_publico": 1723
+ "total_publico": 1724
 }
