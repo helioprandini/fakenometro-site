@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-11T11:36:34",
- "seguidores": 10651,
+ "atualizado_em": "2026-12-11T12:39:21",
+ "seguidores": 10650,
  "posts": 80,
  "t28": {
-  "views": 255985,
+  "views": 255995,
   "accounts_engaged": 8153,
-  "total_interactions": 18996,
+  "total_interactions": 18997,
   "profile_views": 8201,
-  "likes": 9774,
+  "likes": 9775,
   "comments": 603,
   "shares": 2255,
   "saves": 1852,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 49
+   "valor": 57
   }
  ],
  "seguidores_serie": [
@@ -287,8 +287,8 @@
    "grupo": "reels",
    "posts": 34,
    "alcance": 1077.1,
-   "views": 1374.7,
-   "compart": 33.6,
+   "views": 1374.8,
+   "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
    "visitas_perfil": null
@@ -296,8 +296,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 823.4,
-   "views": 1358.2,
+   "alcance": 823.6,
+   "views": 1358.4,
    "compart": 25.2,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -306,7 +306,7 @@
  ],
  "top": [
   {
-   "views": 7037,
+   "views": 7038,
    "alcance": 4969,
    "compart": 292,
    "formato": "reels",
@@ -342,7 +342,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2916,
+   "views": 2917,
    "alcance": 2055,
    "compart": 15,
    "formato": "carrossel",
