@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-11T03:55:27",
+ "atualizado_em": "2026-12-11T04:58:05",
  "seguidores": 10651,
  "posts": 80,
  "t28": {
-  "views": 267080,
+  "views": 267082,
   "accounts_engaged": 8807,
   "total_interactions": 20165,
   "profile_views": 8544,
@@ -378,7 +378,7 @@
   }
  ],
  "canais": {
-  "instagram": 921,
+  "instagram": 923,
   "comentario": 171,
   "whatsapp": 652
  },
@@ -590,8 +590,12 @@
   [
    "2026-12-10",
    29
+  ],
+  [
+   "2026-12-11",
+   2
   ]
  ],
  "repositorio": 71,
- "total_publico": 1744
+ "total_publico": 1746
 }
