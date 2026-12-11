@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-11T06:01:20",
+ "atualizado_em": "2026-12-11T06:32:37",
  "seguidores": 10650,
  "posts": 80,
  "t28": {
-  "views": 255890,
+  "views": 255891,
   "accounts_engaged": 8148,
   "total_interactions": 18985,
   "profile_views": 8194,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 2
+   "valor": 4
   }
  ],
  "seguidores_serie": [
@@ -279,7 +279,8 @@
   "2026-12-07": 7,
   "2026-12-08": 9,
   "2026-12-09": 15,
-  "2026-12-10": 13
+  "2026-12-10": 13,
+  "2026-12-11": 1
  },
  "formatos": [
   {
@@ -296,7 +297,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 822.2,
-   "views": 1355.3,
+   "views": 1355.4,
    "compart": 25.2,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -378,7 +379,7 @@
   }
  ],
  "canais": {
-  "instagram": 924,
+  "instagram": 925,
   "comentario": 171,
   "whatsapp": 652
  },
@@ -593,9 +594,9 @@
   ],
   [
    "2026-12-11",
-   3
+   4
   ]
  ],
  "repositorio": 71,
- "total_publico": 1747
+ "total_publico": 1748
 }
