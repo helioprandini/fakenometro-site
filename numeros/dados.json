@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T20:01:02",
- "seguidores": 10635,
+ "atualizado_em": "2026-12-10T21:04:05",
+ "seguidores": 10646,
  "posts": 80,
  "t28": {
-  "views": 266504,
-  "accounts_engaged": 8776,
-  "total_interactions": 20086,
-  "profile_views": 8520,
-  "likes": 10369,
-  "comments": 628,
-  "shares": 2345,
-  "saves": 1972,
+  "views": 266788,
+  "accounts_engaged": 8789,
+  "total_interactions": 20141,
+  "profile_views": 8534,
+  "likes": 10399,
+  "comments": 629,
+  "shares": 2349,
+  "saves": 1975,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-10",
-   "valor": 5456
+   "valor": 5587
   }
  ],
  "seguidores_serie": [
@@ -285,8 +285,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1075.3,
-   "views": 1372.3,
+   "alcance": 1076.1,
+   "views": 1373.4,
    "compart": 33.5,
    "salvos": 8.0,
    "seguidores": null,
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 819.3,
-   "views": 1349.4,
+   "alcance": 820.6,
+   "views": 1351.4,
    "compart": 25.2,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -323,8 +323,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4818,
-   "alcance": 2693,
+   "views": 4819,
+   "alcance": 2696,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -341,8 +341,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2889,
-   "alcance": 2046,
+   "views": 2898,
+   "alcance": 2052,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -350,7 +350,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2526,
+   "views": 2527,
    "alcance": 1655,
    "compart": 84,
    "formato": "reels",
@@ -359,7 +359,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2460,
+   "views": 2462,
    "alcance": 1917,
    "compart": 22,
    "formato": "reels",
@@ -380,7 +380,7 @@
  "canais": {
   "instagram": 920,
   "comentario": 171,
-  "whatsapp": 648
+  "whatsapp": 650
  },
  "por_dia": [
   [
@@ -589,9 +589,9 @@
   ],
   [
    "2026-12-10",
-   24
+   26
   ]
  ],
  "repositorio": 71,
- "total_publico": 1739
+ "total_publico": 1741
 }
