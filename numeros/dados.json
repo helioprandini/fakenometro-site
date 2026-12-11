@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2026-12-11T16:55:01",
- "seguidores": 10652,
+ "atualizado_em": "2026-12-11T17:58:32",
+ "seguidores": 10653,
  "posts": 80,
  "t28": {
-  "views": 256046,
+  "views": 256193,
   "accounts_engaged": 8153,
   "total_interactions": 18997,
-  "profile_views": 8213,
+  "profile_views": 8215,
   "likes": 9775,
   "comments": 603,
   "shares": 2255,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 78
+   "valor": 171
   }
  ],
  "seguidores_serie": [
@@ -287,7 +287,7 @@
    "grupo": "reels",
    "posts": 34,
    "alcance": 1077.5,
-   "views": 1375.4,
+   "views": 1375.5,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -296,8 +296,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 824.0,
-   "views": 1359.3,
+   "alcance": 824.1,
+   "views": 1359.4,
    "compart": 25.2,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -369,19 +369,19 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2312,
-   "alcance": 1655,
-   "compart": 1,
-   "formato": "carrossel",
-   "quando": "2026-11-22",
-   "link": "https://www.instagram.com/p/DgDE7mDFrOD/",
-   "titulo": "O que vocês mais perguntaram esta semana, de 15 a 21 de novembro, com a resposta e a fonte"
+   "views": 2313,
+   "alcance": 2019,
+   "compart": 9,
+   "formato": "reels",
+   "quando": "2026-12-08",
+   "link": "https://www.instagram.com/reel/DgsRp2JOyO7/",
+   "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   }
  ],
  "canais": {
-  "instagram": 928,
+  "instagram": 929,
   "comentario": 171,
-  "whatsapp": 653
+  "whatsapp": 654
  },
  "por_dia": [
   [
@@ -594,9 +594,9 @@
   ],
   [
    "2026-12-11",
-   8
+   10
   ]
  ],
  "repositorio": 71,
- "total_publico": 1752
+ "total_publico": 1754
 }
