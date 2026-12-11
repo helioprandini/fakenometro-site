@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-10T21:04:05",
- "seguidores": 10646,
+ "atualizado_em": "2026-12-10T21:36:30",
+ "seguidores": 10649,
  "posts": 80,
  "t28": {
-  "views": 266788,
-  "accounts_engaged": 8789,
-  "total_interactions": 20141,
-  "profile_views": 8534,
-  "likes": 10399,
+  "views": 266954,
+  "accounts_engaged": 8795,
+  "total_interactions": 20153,
+  "profile_views": 8540,
+  "likes": 10406,
   "comments": 629,
   "shares": 2349,
-  "saves": 1975,
+  "saves": 1977,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-10",
-   "valor": 5587
+   "valor": 5707
   }
  ],
  "seguidores_serie": [
@@ -285,9 +285,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1076.1,
-   "views": 1373.4,
-   "compart": 33.5,
+   "alcance": 1076.2,
+   "views": 1373.5,
+   "compart": 33.6,
    "salvos": 8.0,
    "seguidores": null,
    "visitas_perfil": null
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 820.6,
-   "views": 1351.4,
+   "alcance": 820.9,
+   "views": 1351.9,
    "compart": 25.2,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -341,8 +341,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2898,
-   "alcance": 2052,
+   "views": 2900,
+   "alcance": 2055,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -350,7 +350,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2527,
+   "views": 2528,
    "alcance": 1655,
    "compart": 84,
    "formato": "reels",
@@ -380,7 +380,7 @@
  "canais": {
   "instagram": 920,
   "comentario": 171,
-  "whatsapp": 650
+  "whatsapp": 651
  },
  "por_dia": [
   [
@@ -589,9 +589,9 @@
   ],
   [
    "2026-12-10",
-   26
+   27
   ]
  ],
  "repositorio": 71,
- "total_publico": 1741
+ "total_publico": 1742
 }
