@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-12T10:02:57",
- "seguidores": 10749,
+ "atualizado_em": "2026-12-12T10:50:38",
+ "seguidores": 10758,
  "posts": 80,
  "t28": {
-  "views": 255336,
-  "accounts_engaged": 7916,
-  "total_interactions": 14272,
-  "profile_views": 8127,
-  "likes": 9439,
-  "comments": 562,
+  "views": 255723,
+  "accounts_engaged": 7926,
+  "total_interactions": 14283,
+  "profile_views": 8140,
+  "likes": 9443,
+  "comments": 563,
   "shares": 2216,
-  "saves": 1813,
+  "saves": 1814,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 966
+   "valor": 1157
   }
  ],
  "seguidores_serie": [
@@ -286,8 +286,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1080.6,
-   "views": 1379.8,
+   "alcance": 1081.1,
+   "views": 1380.5,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -296,8 +296,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 829.0,
-   "views": 1369.0,
+   "alcance": 829.7,
+   "views": 1370.2,
    "compart": 25.3,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -324,8 +324,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4870,
-   "alcance": 2707,
+   "views": 4875,
+   "alcance": 2711,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -342,7 +342,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2949,
+   "views": 2951,
    "alcance": 2066,
    "compart": 15,
    "formato": "carrossel",
@@ -351,8 +351,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2546,
-   "alcance": 1664,
+   "views": 2548,
+   "alcance": 1666,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -360,8 +360,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2469,
-   "alcance": 1917,
+   "views": 2474,
+   "alcance": 1920,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -369,7 +369,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2320,
+   "views": 2321,
    "alcance": 2022,
    "compart": 9,
    "formato": "reels",
@@ -379,7 +379,7 @@
   }
  ],
  "canais": {
-  "instagram": 938,
+  "instagram": 939,
   "comentario": 171,
   "whatsapp": 659
  },
@@ -598,9 +598,9 @@
   ],
   [
    "2026-12-12",
-   6
+   7
   ]
  ],
  "repositorio": 71,
- "total_publico": 1768
+ "total_publico": 1769
 }
