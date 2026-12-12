@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-12T02:43:17",
+ "atualizado_em": "2026-12-12T03:45:55",
  "seguidores": 10704,
  "posts": 80,
  "t28": {
-  "views": 259924,
+  "views": 259941,
   "accounts_engaged": 8182,
-  "total_interactions": 14820,
-  "profile_views": 8292,
-  "likes": 9830,
+  "total_interactions": 14821,
+  "profile_views": 8293,
+  "likes": 9831,
   "comments": 604,
   "shares": 2257,
   "saves": 1876,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 2044
+   "valor": 2057
   }
  ],
  "seguidores_serie": [
@@ -286,7 +286,7 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1079.5,
+   "alcance": 1079.6,
    "views": 1378.1,
    "compart": 33.7,
    "salvos": 8.0,
@@ -297,7 +297,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 827.1,
-   "views": 1365.2,
+   "views": 1365.4,
    "compart": 25.3,
    "salvos": 4.8,
    "seguidores": 1.2,
