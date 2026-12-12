@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-11T23:02:52",
- "seguidores": 10688,
+ "atualizado_em": "2026-12-12T00:05:37",
+ "seguidores": 10695,
  "posts": 80,
  "t28": {
-  "views": 258296,
-  "accounts_engaged": 8170,
-  "total_interactions": 14782,
-  "profile_views": 8264,
-  "likes": 9800,
+  "views": 258925,
+  "accounts_engaged": 8179,
+  "total_interactions": 14796,
+  "profile_views": 8275,
+  "likes": 9812,
   "comments": 604,
   "shares": 2257,
-  "saves": 1868,
+  "saves": 1870,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 1264
+   "valor": 1558
   }
  ],
  "seguidores_serie": [
@@ -286,8 +286,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1078.4,
-   "views": 1377.1,
+   "alcance": 1078.9,
+   "views": 1377.3,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -296,12 +296,12 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 825.8,
-   "views": 1363.1,
+   "alcance": 826.3,
+   "views": 1363.7,
    "compart": 25.3,
    "salvos": 4.8,
    "seguidores": 1.2,
-   "visitas_perfil": 6.6
+   "visitas_perfil": 6.7
   }
  ],
  "top": [
@@ -324,8 +324,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4844,
-   "alcance": 2700,
+   "views": 4845,
+   "alcance": 2704,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -342,7 +342,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2933,
+   "views": 2934,
    "alcance": 2057,
    "compart": 15,
    "formato": "carrossel",
@@ -352,7 +352,7 @@
   },
   {
    "views": 2535,
-   "alcance": 1657,
+   "alcance": 1659,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -369,8 +369,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2315,
-   "alcance": 2019,
+   "views": 2316,
+   "alcance": 2022,
    "compart": 9,
    "formato": "reels",
    "quando": "2026-12-08",
