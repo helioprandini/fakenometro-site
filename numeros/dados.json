@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-12T11:46:59",
- "seguidores": 10763,
+ "atualizado_em": "2026-12-12T12:37:36",
+ "seguidores": 10775,
  "posts": 80,
  "t28": {
-  "views": 256100,
-  "accounts_engaged": 7934,
-  "total_interactions": 14298,
-  "profile_views": 8150,
-  "likes": 9454,
+  "views": 256505,
+  "accounts_engaged": 7935,
+  "total_interactions": 14340,
+  "profile_views": 8164,
+  "likes": 9465,
   "comments": 565,
-  "shares": 2216,
-  "saves": 1818,
+  "shares": 2244,
+  "saves": 1821,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -121,11 +121,11 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 2099
+   "valor": 2101
   },
   {
    "dia": "2026-12-12",
-   "valor": 1442
+   "valor": 1643
   }
  ],
  "seguidores_serie": [
@@ -287,8 +287,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1081.3,
-   "views": 1380.6,
+   "alcance": 1081.4,
+   "views": 1380.9,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -297,8 +297,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 830.4,
-   "views": 1370.8,
+   "alcance": 830.9,
+   "views": 1371.8,
    "compart": 25.3,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -325,8 +325,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4877,
-   "alcance": 2715,
+   "views": 4886,
+   "alcance": 2719,
    "compart": 292,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -343,8 +343,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2953,
-   "alcance": 2066,
+   "views": 2957,
+   "alcance": 2071,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -380,9 +380,9 @@
   }
  ],
  "canais": {
-  "instagram": 940,
+  "instagram": 941,
   "comentario": 172,
-  "whatsapp": 661
+  "whatsapp": 662
  },
  "por_dia": [
   [
@@ -599,9 +599,9 @@
   ],
   [
    "2026-12-12",
-   11
+   13
   ]
  ],
  "repositorio": 71,
- "total_publico": 1773
+ "total_publico": 1775
 }
