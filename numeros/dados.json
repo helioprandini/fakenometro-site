@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-12T04:48:33",
- "seguidores": 10709,
+ "atualizado_em": "2026-12-12T05:52:05",
+ "seguidores": 10711,
  "posts": 80,
  "t28": {
-  "views": 260031,
-  "accounts_engaged": 8182,
-  "total_interactions": 14822,
-  "profile_views": 8299,
-  "likes": 9832,
-  "comments": 604,
-  "shares": 2257,
-  "saves": 1876,
+  "views": 253645,
+  "accounts_engaged": 7893,
+  "total_interactions": 14234,
+  "profile_views": 8074,
+  "likes": 9405,
+  "comments": 562,
+  "shares": 2215,
+  "saves": 1808,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-14",
-   "valor": 4969
-  },
   {
    "dia": "2026-11-15",
    "valor": 3471
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-11",
-   "valor": 2082
+   "valor": 2099
+  },
+  {
+   "dia": "2026-12-12",
+   "valor": 34
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-14",
-   "valor": 312
-  },
   {
    "dia": "2026-11-15",
    "valor": 269
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-11",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-12",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -286,7 +286,7 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1079.9,
+   "alcance": 1080.1,
    "views": 1378.7,
    "compart": 33.7,
    "salvos": 8.0,
@@ -297,7 +297,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 827.4,
-   "views": 1365.8,
+   "views": 1365.9,
    "compart": 25.3,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -351,8 +351,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2538,
-   "alcance": 1661,
+   "views": 2540,
+   "alcance": 1664,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
