@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-12T14:56:21",
- "seguidores": 10804,
+ "atualizado_em": "2026-12-12T16:04:38",
+ "seguidores": 10823,
  "posts": 80,
  "t28": {
-  "views": 258273,
-  "accounts_engaged": 7991,
-  "total_interactions": 14401,
-  "profile_views": 8215,
-  "likes": 9510,
+  "views": 258988,
+  "accounts_engaged": 8002,
+  "total_interactions": 14424,
+  "profile_views": 8239,
+  "likes": 9529,
   "comments": 567,
   "shares": 2245,
-  "saves": 1827,
+  "saves": 1833,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 2803
+   "valor": 3245
   }
  ],
  "seguidores_serie": [
@@ -287,8 +287,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1082.6,
-   "views": 1382.1,
+   "alcance": 1083.2,
+   "views": 1382.7,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -297,8 +297,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 833.2,
-   "views": 1374.5,
+   "alcance": 834.6,
+   "views": 1375.8,
    "compart": 26.9,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -325,8 +325,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4895,
-   "alcance": 2726,
+   "views": 4899,
+   "alcance": 2734,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -343,8 +343,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2966,
-   "alcance": 2079,
+   "views": 2972,
+   "alcance": 2085,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -352,7 +352,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2554,
+   "views": 2555,
    "alcance": 1670,
    "compart": 84,
    "formato": "reels",
@@ -361,7 +361,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2474,
+   "views": 2475,
    "alcance": 1923,
    "compart": 22,
    "formato": "reels",
@@ -370,8 +370,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2326,
-   "alcance": 2025,
+   "views": 2327,
+   "alcance": 2027,
    "compart": 9,
    "formato": "reels",
    "quando": "2026-12-08",
@@ -381,7 +381,7 @@
  ],
  "canais": {
   "instagram": 942,
-  "comentario": 172,
+  "comentario": 173,
   "whatsapp": 665
  },
  "por_dia": [
@@ -599,9 +599,9 @@
   ],
   [
    "2026-12-12",
-   17
+   18
   ]
  ],
  "repositorio": 71,
- "total_publico": 1779
+ "total_publico": 1780
 }
