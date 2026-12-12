@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-12T17:57:33",
- "seguidores": 10843,
+ "atualizado_em": "2026-12-12T19:00:37",
+ "seguidores": 10847,
  "posts": 80,
  "t28": {
-  "views": 260064,
-  "accounts_engaged": 8010,
-  "total_interactions": 14470,
-  "profile_views": 8276,
-  "likes": 9558,
-  "comments": 569,
+  "views": 260184,
+  "accounts_engaged": 8015,
+  "total_interactions": 14483,
+  "profile_views": 8283,
+  "likes": 9570,
+  "comments": 570,
   "shares": 2250,
   "saves": 1841,
   "follows_and_unfollows": 0,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 3776
+   "valor": 3873
   }
  ],
  "seguidores_serie": [
@@ -287,8 +287,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1083.4,
-   "views": 1383.0,
+   "alcance": 1083.5,
+   "views": 1383.1,
    "compart": 33.7,
    "salvos": 8.0,
    "seguidores": null,
@@ -298,7 +298,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 835.2,
-   "views": 1377.1,
+   "views": 1377.5,
    "compart": 26.9,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -325,7 +325,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4904,
+   "views": 4907,
    "alcance": 2734,
    "compart": 317,
    "formato": "carrossel",
