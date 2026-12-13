@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-13T14:39:58",
- "seguidores": 11062,
+ "atualizado_em": "2026-12-13T15:43:49",
+ "seguidores": 11068,
  "posts": 80,
  "t28": {
-  "views": 265345,
-  "accounts_engaged": 8055,
-  "total_interactions": 14389,
-  "profile_views": 8331,
-  "likes": 9405,
+  "views": 265784,
+  "accounts_engaged": 8059,
+  "total_interactions": 14400,
+  "profile_views": 8339,
+  "likes": 9415,
   "comments": 554,
-  "shares": 2318,
+  "shares": 2319,
   "saves": 1858,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 3920
+   "valor": 4150
   }
  ],
  "seguidores_serie": [
@@ -288,8 +288,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1092.1,
-   "views": 1392.6,
+   "alcance": 1092.2,
+   "views": 1392.9,
    "compart": 34.1,
    "salvos": 8.2,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 847.9,
-   "views": 1398.2,
+   "alcance": 849.1,
+   "views": 1400.1,
    "compart": 27.1,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -326,8 +326,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4945,
-   "alcance": 2765,
+   "views": 4949,
+   "alcance": 2768,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -344,8 +344,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3037,
-   "alcance": 2118,
+   "views": 3042,
+   "alcance": 2121,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -383,7 +383,7 @@
  "canais": {
   "instagram": 956,
   "comentario": 175,
-  "whatsapp": 678
+  "whatsapp": 679
  },
  "por_dia": [
   [
@@ -604,9 +604,9 @@
   ],
   [
    "2026-12-13",
-   19
+   20
   ]
  ],
  "repositorio": 73,
- "total_publico": 1809
+ "total_publico": 1810
 }
