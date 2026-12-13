@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-13T08:39:26",
- "seguidores": 11013,
+ "atualizado_em": "2026-12-13T09:42:10",
+ "seguidores": 11028,
  "posts": 80,
  "t28": {
-  "views": 261217,
-  "accounts_engaged": 7987,
-  "total_interactions": 14275,
-  "profile_views": 8252,
-  "likes": 9332,
+  "views": 261793,
+  "accounts_engaged": 7994,
+  "total_interactions": 14293,
+  "profile_views": 8270,
+  "likes": 9345,
   "comments": 549,
-  "shares": 2301,
-  "saves": 1841,
+  "shares": 2302,
+  "saves": 1845,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -121,11 +121,11 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 5765
+   "valor": 5766
   },
   {
    "dia": "2026-12-13",
-   "valor": 1784
+   "valor": 2085
   }
  ],
  "seguidores_serie": [
@@ -288,8 +288,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1089.2,
-   "views": 1389.9,
+   "alcance": 1089.9,
+   "views": 1390.3,
    "compart": 33.7,
    "salvos": 8.1,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 843.7,
-   "views": 1390.8,
+   "alcance": 844.7,
+   "views": 1392.0,
    "compart": 27.1,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -344,8 +344,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3014,
-   "alcance": 2110,
+   "views": 3015,
+   "alcance": 2113,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -353,8 +353,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2571,
-   "alcance": 1686,
+   "views": 2573,
+   "alcance": 1691,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -362,8 +362,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2495,
-   "alcance": 1933,
+   "views": 2497,
+   "alcance": 1935,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -381,9 +381,9 @@
   }
  ],
  "canais": {
-  "instagram": 949,
+  "instagram": 950,
   "comentario": 173,
-  "whatsapp": 669
+  "whatsapp": 671
  },
  "por_dia": [
   [
@@ -604,9 +604,9 @@
   ],
   [
    "2026-12-13",
-   1
+   4
   ]
  ],
  "repositorio": 72,
- "total_publico": 1791
+ "total_publico": 1794
 }
