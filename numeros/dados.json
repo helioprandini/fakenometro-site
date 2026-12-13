@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-13T16:51:43",
- "seguidores": 11077,
+ "atualizado_em": "2026-12-13T17:55:08",
+ "seguidores": 11092,
  "posts": 80,
  "t28": {
-  "views": 266301,
-  "accounts_engaged": 8074,
-  "total_interactions": 14416,
-  "profile_views": 8351,
-  "likes": 9426,
-  "comments": 554,
+  "views": 267057,
+  "accounts_engaged": 8101,
+  "total_interactions": 14431,
+  "profile_views": 8367,
+  "likes": 9436,
+  "comments": 555,
   "shares": 2319,
-  "saves": 1863,
+  "saves": 1864,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 4425
+   "valor": 4913
   }
  ],
  "seguidores_serie": [
@@ -288,8 +288,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1092.3,
-   "views": 1393.0,
+   "alcance": 1092.6,
+   "views": 1393.3,
    "compart": 34.1,
    "salvos": 8.2,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 849.9,
-   "views": 1400.9,
+   "alcance": 850.6,
+   "views": 1402.6,
    "compart": 27.1,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -326,7 +326,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4949,
+   "views": 4957,
    "alcance": 2768,
    "compart": 317,
    "formato": "carrossel",
@@ -344,8 +344,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3042,
-   "alcance": 2124,
+   "views": 3049,
+   "alcance": 2127,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -363,7 +363,7 @@
   },
   {
    "views": 2500,
-   "alcance": 1938,
+   "alcance": 1941,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -382,8 +382,8 @@
  ],
  "canais": {
   "instagram": 958,
-  "comentario": 175,
-  "whatsapp": 680
+  "comentario": 176,
+  "whatsapp": 681
  },
  "por_dia": [
   [
@@ -604,9 +604,9 @@
   ],
   [
    "2026-12-13",
-   23
+   25
   ]
  ],
  "repositorio": 73,
- "total_publico": 1813
+ "total_publico": 1815
 }
