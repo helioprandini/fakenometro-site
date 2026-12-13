@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-13T12:55:03",
- "seguidores": 11052,
+ "atualizado_em": "2026-12-13T14:04:37",
+ "seguidores": 11060,
  "posts": 80,
  "t28": {
-  "views": 264554,
-  "accounts_engaged": 8037,
-  "total_interactions": 14358,
-  "profile_views": 8319,
-  "likes": 9387,
-  "comments": 552,
-  "shares": 2311,
-  "saves": 1855,
+  "views": 265152,
+  "accounts_engaged": 8055,
+  "total_interactions": 14379,
+  "profile_views": 8327,
+  "likes": 9401,
+  "comments": 554,
+  "shares": 2314,
+  "saves": 1856,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 3471
+   "valor": 3815
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 0
+   "valor": 243
   },
   {
    "dia": "2026-12-13",
@@ -282,14 +282,14 @@
   "2026-12-10": 13,
   "2026-12-11": 2,
   "2026-12-12": 3,
-  "2026-12-13": 4
+  "2026-12-13": 5
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1092.0,
-   "views": 1392.2,
+   "alcance": 1092.1,
+   "views": 1392.4,
    "compart": 34.0,
    "salvos": 8.1,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 847.6,
-   "views": 1396.6,
+   "alcance": 847.7,
+   "views": 1397.1,
    "compart": 27.1,
    "salvos": 5.1,
    "seguidores": 1.3,
@@ -326,7 +326,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4943,
+   "views": 4944,
    "alcance": 2765,
    "compart": 317,
    "formato": "carrossel",
@@ -344,7 +344,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3029,
+   "views": 3030,
    "alcance": 2118,
    "compart": 18,
    "formato": "carrossel",
@@ -371,7 +371,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2347,
+   "views": 2348,
    "alcance": 2052,
    "compart": 9,
    "formato": "reels",
@@ -383,7 +383,7 @@
  "canais": {
   "instagram": 954,
   "comentario": 173,
-  "whatsapp": 677
+  "whatsapp": 678
  },
  "por_dia": [
   [
@@ -604,9 +604,9 @@
   ],
   [
    "2026-12-13",
-   14
+   15
   ]
  ],
  "repositorio": 73,
- "total_publico": 1804
+ "total_publico": 1805
 }
