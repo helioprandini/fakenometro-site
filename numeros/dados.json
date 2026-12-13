@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-13T04:58:45",
- "seguidores": 10947,
+ "atualizado_em": "2026-12-13T06:01:44",
+ "seguidores": 10966,
  "posts": 80,
  "t28": {
-  "views": 263189,
-  "accounts_engaged": 8198,
-  "total_interactions": 14698,
-  "profile_views": 8401,
-  "likes": 9670,
-  "comments": 572,
-  "shares": 2320,
-  "saves": 1876,
+  "views": 258761,
+  "accounts_engaged": 7961,
+  "total_interactions": 14219,
+  "profile_views": 8186,
+  "likes": 9294,
+  "comments": 548,
+  "shares": 2297,
+  "saves": 1831,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-15",
-   "valor": 3471
-  },
   {
    "dia": "2026-11-16",
    "valor": 3103
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 5690
+   "valor": 5765
+  },
+  {
+   "dia": "2026-12-13",
+   "valor": 438
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-15",
-   "valor": 269
-  },
   {
    "dia": "2026-11-16",
    "valor": 98
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-12",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-13",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -288,8 +288,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1087.1,
-   "views": 1387.5,
+   "alcance": 1087.6,
+   "views": 1388.4,
    "compart": 33.7,
    "salvos": 8.1,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 840.2,
-   "views": 1385.4,
+   "alcance": 841.0,
+   "views": 1387.1,
    "compart": 27.1,
    "salvos": 5.0,
    "seguidores": 1.3,
@@ -326,7 +326,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4924,
+   "views": 4926,
    "alcance": 2745,
    "compart": 317,
    "formato": "carrossel",
@@ -344,7 +344,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2995,
+   "views": 2997,
    "alcance": 2099,
    "compart": 18,
    "formato": "carrossel",
@@ -353,8 +353,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2563,
-   "alcance": 1677,
+   "views": 2566,
+   "alcance": 1682,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -362,7 +362,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2490,
+   "views": 2491,
    "alcance": 1933,
    "compart": 22,
    "formato": "reels",
