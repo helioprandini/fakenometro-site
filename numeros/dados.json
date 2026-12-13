@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-12T20:04:03",
- "seguidores": 10853,
+ "atualizado_em": "2026-12-12T20:35:33",
+ "seguidores": 10855,
  "posts": 80,
  "t28": {
-  "views": 260318,
+  "views": 260420,
   "accounts_engaged": 8037,
-  "total_interactions": 14493,
-  "profile_views": 8290,
-  "likes": 9577,
+  "total_interactions": 14498,
+  "profile_views": 8296,
+  "likes": 9580,
   "comments": 570,
   "shares": 2251,
-  "saves": 1842,
+  "saves": 1844,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-12",
-   "valor": 4039
+   "valor": 4082
   }
  ],
  "seguidores_serie": [
@@ -287,7 +287,7 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1083.5,
+   "alcance": 1083.6,
    "views": 1383.1,
    "compart": 33.7,
    "salvos": 8.1,
@@ -297,8 +297,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 835.7,
-   "views": 1377.9,
+   "alcance": 835.8,
+   "views": 1378.1,
    "compart": 26.9,
    "salvos": 4.8,
    "seguidores": 1.2,
@@ -343,7 +343,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 2979,
+   "views": 2980,
    "alcance": 2090,
    "compart": 15,
    "formato": "carrossel",
@@ -380,7 +380,7 @@
   }
  ],
  "canais": {
-  "instagram": 942,
+  "instagram": 944,
   "comentario": 173,
   "whatsapp": 668
  },
@@ -599,9 +599,9 @@
   ],
   [
    "2026-12-12",
-   21
+   23
   ]
  ],
  "repositorio": 71,
- "total_publico": 1783
+ "total_publico": 1785
 }
