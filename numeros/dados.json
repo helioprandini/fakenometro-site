@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-13T18:42:41",
- "seguidores": 11100,
+ "atualizado_em": "2026-12-13T19:42:28",
+ "seguidores": 11102,
  "posts": 81,
  "t28": {
-  "views": 267605,
-  "accounts_engaged": 8129,
-  "total_interactions": 14464,
-  "profile_views": 8389,
-  "likes": 9464,
+  "views": 268208,
+  "accounts_engaged": 8131,
+  "total_interactions": 14476,
+  "profile_views": 8395,
+  "likes": 9474,
   "comments": 555,
-  "shares": 2321,
-  "saves": 1869,
+  "shares": 2322,
+  "saves": 1870,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 5383
+   "valor": 5543
   }
  ],
  "seguidores_serie": [
@@ -282,14 +282,14 @@
   "2026-12-10": 13,
   "2026-12-11": 2,
   "2026-12-12": 3,
-  "2026-12-13": 5
+  "2026-12-13": 6
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 33,
    "alcance": 1030.5,
-   "views": 1310.4,
+   "views": 1310.5,
    "compart": 24.6,
    "salvos": 7.4,
    "seguidores": null,
@@ -298,12 +298,12 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 806.8,
-   "views": 1331.6,
+   "alcance": 821.3,
+   "views": 1353.3,
    "compart": 25.5,
    "salvos": 4.8,
    "seguidores": 1.2,
-   "visitas_perfil": 6.4
+   "visitas_perfil": 6.6
   }
  ],
  "top": [
@@ -362,7 +362,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2350,
+   "views": 2352,
    "alcance": 2055,
    "compart": 9,
    "formato": "reels",
@@ -371,7 +371,7 @@
    "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   },
   {
-   "views": 2331,
+   "views": 2333,
    "alcance": 1892,
    "compart": 81,
    "formato": "reels",
@@ -382,8 +382,8 @@
  ],
  "canais": {
   "instagram": 959,
-  "comentario": 176,
-  "whatsapp": 681
+  "comentario": 177,
+  "whatsapp": 682
  },
  "por_dia": [
   [
@@ -604,9 +604,9 @@
   ],
   [
    "2026-12-13",
-   26
+   28
   ]
  ],
  "repositorio": 73,
- "total_publico": 1816
+ "total_publico": 1818
 }
