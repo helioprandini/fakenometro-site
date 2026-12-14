@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T07:50:29",
- "seguidores": 11196,
+ "atualizado_em": "2026-12-14T09:02:22",
+ "seguidores": 11208,
  "posts": 79,
  "t28": {
-  "views": 266661,
-  "accounts_engaged": 8140,
-  "total_interactions": 14480,
-  "profile_views": 8352,
-  "likes": 9427,
-  "comments": 542,
-  "shares": 2373,
-  "saves": 1887,
+  "views": 267848,
+  "accounts_engaged": 8154,
+  "total_interactions": 14540,
+  "profile_views": 8391,
+  "likes": 9455,
+  "comments": 546,
+  "shares": 2391,
+  "saves": 1896,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 160
+   "valor": 990
   }
  ],
  "seguidores_serie": [
@@ -289,9 +289,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1124.5,
-   "views": 1437.8,
-   "compart": 35.2,
+   "alcance": 1126.7,
+   "views": 1439.1,
+   "compart": 35.3,
    "salvos": 8.5,
    "seguidores": null,
    "visitas_perfil": null
@@ -299,11 +299,11 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 867.6,
-   "views": 1413.4,
+   "alcance": 873.1,
+   "views": 1424.2,
    "compart": 29.2,
    "salvos": 4.9,
-   "seguidores": 1.3,
+   "seguidores": 1.4,
    "visitas_perfil": 7.0
   }
  ],
@@ -327,8 +327,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4989,
-   "alcance": 2796,
+   "views": 4994,
+   "alcance": 2800,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -337,7 +337,7 @@
   },
   {
    "views": 4154,
-   "alcance": 3173,
+   "alcance": 3178,
    "compart": 348,
    "formato": "reels",
    "quando": "2026-11-05",
@@ -345,8 +345,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3083,
-   "alcance": 2152,
+   "views": 3090,
+   "alcance": 2155,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -354,8 +354,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2584,
-   "alcance": 1700,
+   "views": 2586,
+   "alcance": 1707,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -365,7 +365,7 @@
   {
    "views": 2504,
    "alcance": 1943,
-   "compart": 22,
+   "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
@@ -382,8 +382,8 @@
   }
  ],
  "canais": {
-  "instagram": 963,
-  "comentario": 179,
+  "instagram": 964,
+  "comentario": 180,
   "whatsapp": 690
  },
  "por_dia": [
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   6
+   8
   ]
  ],
  "repositorio": 74,
- "total_publico": 1832
+ "total_publico": 1834
 }
