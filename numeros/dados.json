@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T13:06:47",
- "seguidores": 11255,
+ "atualizado_em": "2026-12-14T13:42:52",
+ "seguidores": 11262,
  "posts": 79,
  "t28": {
-  "views": 270347,
-  "accounts_engaged": 8234,
-  "total_interactions": 14618,
-  "profile_views": 8450,
-  "likes": 9512,
+  "views": 270804,
+  "accounts_engaged": 8253,
+  "total_interactions": 14637,
+  "profile_views": 8462,
+  "likes": 9529,
   "comments": 547,
-  "shares": 2394,
-  "saves": 1910,
+  "shares": 2396,
+  "saves": 1914,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 2418
+   "valor": 2693
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 0
+   "valor": 229
   },
   {
    "dia": "2026-12-14",
@@ -289,8 +289,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1132.2,
-   "views": 1445.7,
+   "alcance": 1132.8,
+   "views": 1447.1,
    "compart": 35.6,
    "salvos": 8.5,
    "seguidores": null,
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 887.8,
-   "views": 1445.3,
+   "alcance": 890.1,
+   "views": 1449.9,
    "compart": 29.2,
    "salvos": 4.9,
    "seguidores": 1.4,
@@ -327,8 +327,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5003,
-   "alcance": 2819,
+   "views": 5007,
+   "alcance": 2823,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -345,8 +345,8 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3101,
-   "alcance": 2164,
+   "views": 3107,
+   "alcance": 2167,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -354,8 +354,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2598,
-   "alcance": 1711,
+   "views": 2599,
+   "alcance": 1714,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -363,7 +363,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2506,
+   "views": 2510,
    "alcance": 1946,
    "compart": 23,
    "formato": "reels",
@@ -372,7 +372,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2371,
+   "views": 2378,
    "alcance": 1920,
    "compart": 83,
    "formato": "reels",
@@ -383,7 +383,7 @@
  ],
  "canais": {
   "instagram": 966,
-  "comentario": 181,
+  "comentario": 182,
   "whatsapp": 691
  },
  "por_dia": [
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   12
+   13
   ]
  ],
  "repositorio": 74,
- "total_publico": 1838
+ "total_publico": 1839
 }
