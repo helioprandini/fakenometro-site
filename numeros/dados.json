@@ -1,133 +1,11 @@
 {
- "atualizado_em": "2026-12-14T00:48:09",
- "seguidores": 11168,
+ "atualizado_em": "2026-12-14T01:57:55",
+ "seguidores": 11169,
  "posts": 82,
  "t28": {
-  "views": 272267,
-  "accounts_engaged": 8246,
-  "total_interactions": 14701,
-  "profile_views": 8494,
-  "likes": 9584,
-  "comments": 560,
-  "shares": 2394,
-  "saves": 1905,
-  "follows_and_unfollows": 0,
-  "profile_links_taps": 0
+  "erro": "An unexpected error has occurred. Please retry your request later."
  },
- "alcance": [
-  {
-   "dia": "2026-11-16",
-   "valor": 3103
-  },
-  {
-   "dia": "2026-11-17",
-   "valor": 3941
-  },
-  {
-   "dia": "2026-11-18",
-   "valor": 2491
-  },
-  {
-   "dia": "2026-11-19",
-   "valor": 2609
-  },
-  {
-   "dia": "2026-11-20",
-   "valor": 2325
-  },
-  {
-   "dia": "2026-11-21",
-   "valor": 3642
-  },
-  {
-   "dia": "2026-11-22",
-   "valor": 1267
-  },
-  {
-   "dia": "2026-11-23",
-   "valor": 5342
-  },
-  {
-   "dia": "2026-11-24",
-   "valor": 9036
-  },
-  {
-   "dia": "2026-11-25",
-   "valor": 9936
-  },
-  {
-   "dia": "2026-11-26",
-   "valor": 10959
-  },
-  {
-   "dia": "2026-11-27",
-   "valor": 6457
-  },
-  {
-   "dia": "2026-11-28",
-   "valor": 6898
-  },
-  {
-   "dia": "2026-11-29",
-   "valor": 10841
-  },
-  {
-   "dia": "2026-11-30",
-   "valor": 8754
-  },
-  {
-   "dia": "2026-12-01",
-   "valor": 9254
-  },
-  {
-   "dia": "2026-12-02",
-   "valor": 5810
-  },
-  {
-   "dia": "2026-12-03",
-   "valor": 7620
-  },
-  {
-   "dia": "2026-12-04",
-   "valor": 6816
-  },
-  {
-   "dia": "2026-12-05",
-   "valor": 6234
-  },
-  {
-   "dia": "2026-12-06",
-   "valor": 4391
-  },
-  {
-   "dia": "2026-12-07",
-   "valor": 4626
-  },
-  {
-   "dia": "2026-12-08",
-   "valor": 8226
-  },
-  {
-   "dia": "2026-12-09",
-   "valor": 8703
-  },
-  {
-   "dia": "2026-12-10",
-   "valor": 5750
-  },
-  {
-   "dia": "2026-12-11",
-   "valor": 2101
-  },
-  {
-   "dia": "2026-12-12",
-   "valor": 5766
-  },
-  {
-   "dia": "2026-12-13",
-   "valor": 7401
-  }
- ],
+ "alcance": [],
  "seguidores_serie": [
   {
    "dia": "2026-11-16",
@@ -288,9 +166,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1015.0,
-   "views": 1290.5,
-   "compart": 23.8,
+   "alcance": 136.4,
+   "views": 99.1,
+   "compart": 7.2,
    "salvos": 7.2,
    "seguidores": null,
    "visitas_perfil": null
@@ -298,90 +176,90 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 861.8,
-   "views": 1409.4,
-   "compart": 29.2,
+   "alcance": 0.0,
+   "views": 0.0,
+   "compart": 19.3,
    "salvos": 4.8,
-   "seguidores": 1.3,
-   "visitas_perfil": 6.9
+   "seguidores": 0.0,
+   "visitas_perfil": 0.6
   }
  ],
  "top": [
   {
-   "views": 7040,
-   "alcance": 4969,
-   "compart": 292,
-   "formato": "reels",
-   "quando": "2026-11-08",
-   "link": "https://www.instagram.com/reel/DffBzJ6kRDm/",
-   "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
-  },
-  {
-   "views": 5557,
-   "alcance": 3968,
-   "compart": 47,
-   "formato": "reels",
-   "quando": "2026-11-09",
-   "link": "https://www.instagram.com/reel/DfgEggAE2g5/",
-   "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
-  },
-  {
-   "views": 4987,
-   "alcance": 2792,
-   "compart": 317,
-   "formato": "carrossel",
-   "quando": "2026-11-23",
-   "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
-   "titulo": "O que é o fakenometro?"
-  },
-  {
-   "views": 3083,
-   "alcance": 2141,
-   "compart": 18,
-   "formato": "carrossel",
-   "quando": "2026-11-30",
-   "link": "https://www.instagram.com/p/DgX0GNviYQh/",
-   "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
-  },
-  {
-   "views": 2580,
-   "alcance": 1695,
-   "compart": 84,
-   "formato": "reels",
-   "quando": "2026-12-02",
-   "link": "https://www.instagram.com/reel/Dgc9dqGOAqM/",
-   "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
-  },
-  {
-   "views": 2503,
-   "alcance": 1943,
+   "views": 2019,
+   "alcance": 0,
    "compart": 22,
    "formato": "reels",
-   "quando": "2026-12-03",
-   "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
-   "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
+   "quando": "2026-11-10",
+   "link": "https://www.instagram.com/reel/DflEOqdiqZs/",
+   "titulo": "Lula foi substituído por um clone? Calma. Alguém desliga essa xerox."
   },
   {
-   "views": 2362,
-   "alcance": 2063,
-   "compart": 9,
+   "views": 769,
+   "alcance": 0,
+   "compart": 0,
    "formato": "reels",
-   "quando": "2026-12-08",
-   "link": "https://www.instagram.com/reel/DgsRp2JOyO7/",
-   "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
+   "quando": "2026-11-15",
+   "link": "https://www.instagram.com/reel/DfvcXqkiF_H/",
+   "titulo": "Lula vai te obrigar a contratar um condenado? FAKE. Calma, que não é bem assim."
   },
   {
-   "views": 2354,
-   "alcance": 1910,
-   "compart": 81,
+   "views": 265,
+   "alcance": 0,
+   "compart": 7,
    "formato": "reels",
-   "quando": "2026-12-07",
-   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
-   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
+   "quando": "2026-12-01",
+   "link": "https://www.instagram.com/reel/Dga5SJ3ocD2/",
+   "titulo": "Pediram dinheiro no WhatsApp? Pode vir de um número novo ou até do número de verdade de qu"
+  },
+  {
+   "views": 217,
+   "alcance": 0,
+   "compart": 0,
+   "formato": "reels",
+   "quando": "2026-11-06",
+   "link": "https://www.instagram.com/reel/DfahAzwjHND/",
+   "titulo": "Sua agenda diz que vão apagar suas fotos hoje."
+  },
+  {
+   "views": 0,
+   "alcance": 0,
+   "compart": 0,
+   "formato": "reels",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
+   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
+  },
+  {
+   "views": 0,
+   "alcance": 0,
+   "compart": 3,
+   "formato": "carrossel",
+   "quando": "2026-12-13",
+   "link": "https://www.instagram.com/p/Dg51S06idbi/",
+   "titulo": "O que vocês mais perguntaram de 6 a 12 de dezembro, com o que a gente achou e a fonte. Tev"
+  },
+  {
+   "views": 0,
+   "alcance": 0,
+   "compart": 0,
+   "formato": "carrossel",
+   "quando": "2026-12-10",
+   "link": "https://www.instagram.com/p/DgxnQc4Frdj/",
+   "titulo": "Antes de repassar, manda pra gente."
+  },
+  {
+   "views": 0,
+   "alcance": 1885,
+   "compart": 0,
+   "formato": "reels",
+   "quando": "2026-12-09",
+   "link": "https://www.instagram.com/reel/DgvLIBovOQu/",
+   "titulo": "Quem nasceu entre 1940 e 1960 tem direito a R 18 mil por ano do INSS? Em parte. O benefíci"
   }
  ],
  "canais": {
-  "instagram": 961,
+  "instagram": 962,
   "comentario": 179,
   "whatsapp": 687
  },
@@ -608,9 +486,9 @@
   ],
   [
    "2026-12-14",
-   1
+   2
   ]
  ],
  "repositorio": 74,
- "total_publico": 1827
+ "total_publico": 1828
 }
