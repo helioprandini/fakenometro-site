@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T16:05:56",
- "seguidores": 11299,
+ "atualizado_em": "2026-12-14T16:44:03",
+ "seguidores": 11307,
  "posts": 80,
  "t28": {
-  "views": 272592,
-  "accounts_engaged": 8294,
-  "total_interactions": 14703,
-  "profile_views": 8521,
-  "likes": 9560,
-  "comments": 549,
-  "shares": 2402,
-  "saves": 1929,
+  "views": 272931,
+  "accounts_engaged": 8313,
+  "total_interactions": 14714,
+  "profile_views": 8530,
+  "likes": 9573,
+  "comments": 551,
+  "shares": 2403,
+  "saves": 1931,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 3802
+   "valor": 3989
   }
  ],
  "seguidores_serie": [
@@ -283,14 +283,14 @@
   "2026-12-11": 2,
   "2026-12-12": 3,
   "2026-12-13": 9,
-  "2026-12-14": 4
+  "2026-12-14": 5
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 32,
-   "alcance": 1072.1,
-   "views": 1366.4,
+   "alcance": 1072.6,
+   "views": 1367.2,
    "compart": 25.8,
    "salvos": 7.8,
    "seguidores": null,
@@ -299,12 +299,12 @@
   {
    "grupo": "carrossel",
    "posts": 18,
-   "alcance": 850.2,
-   "views": 1381.3,
+   "alcance": 853.4,
+   "views": 1387.3,
    "compart": 27.6,
    "salvos": 4.6,
    "seguidores": 1.3,
-   "visitas_perfil": 6.7
+   "visitas_perfil": 6.8
   }
  ],
  "top": [
@@ -327,7 +327,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5015,
+   "views": 5017,
    "alcance": 2827,
    "compart": 317,
    "formato": "carrossel",
@@ -336,7 +336,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3122,
+   "views": 3126,
    "alcance": 2181,
    "compart": 18,
    "formato": "carrossel",
@@ -363,7 +363,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2389,
+   "views": 2399,
    "alcance": 1933,
    "compart": 84,
    "formato": "reels",
@@ -384,7 +384,7 @@
  "canais": {
   "instagram": 968,
   "comentario": 182,
-  "whatsapp": 695
+  "whatsapp": 697
  },
  "por_dia": [
   [
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   19
+   21
   ]
  ],
  "repositorio": 76,
- "total_publico": 1845
+ "total_publico": 1847
 }
