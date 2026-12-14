@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T14:46:13",
- "seguidores": 11275,
- "posts": 79,
+ "atualizado_em": "2026-12-14T16:05:56",
+ "seguidores": 11299,
+ "posts": 80,
  "t28": {
-  "views": 271627,
-  "accounts_engaged": 8266,
-  "total_interactions": 14669,
-  "profile_views": 8489,
-  "likes": 9546,
-  "comments": 547,
-  "shares": 2399,
-  "saves": 1921,
+  "views": 272592,
+  "accounts_engaged": 8294,
+  "total_interactions": 14703,
+  "profile_views": 8521,
+  "likes": 9560,
+  "comments": 549,
+  "shares": 2402,
+  "saves": 1929,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 3164
+   "valor": 3802
   }
  ],
  "seguidores_serie": [
@@ -288,23 +288,23 @@
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 33,
-   "alcance": 1134.0,
-   "views": 1448.2,
-   "compart": 35.6,
-   "salvos": 8.5,
+   "posts": 32,
+   "alcance": 1072.1,
+   "views": 1366.4,
+   "compart": 25.8,
+   "salvos": 7.8,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 17,
-   "alcance": 894.1,
-   "views": 1453.9,
-   "compart": 29.2,
-   "salvos": 4.9,
-   "seguidores": 1.4,
-   "visitas_perfil": 7.1
+   "posts": 18,
+   "alcance": 850.2,
+   "views": 1381.3,
+   "compart": 27.6,
+   "salvos": 4.6,
+   "seguidores": 1.3,
+   "visitas_perfil": 6.7
   }
  ],
  "top": [
@@ -327,8 +327,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5008,
-   "alcance": 2823,
+   "views": 5015,
+   "alcance": 2827,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -336,17 +336,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 4154,
-   "alcance": 3178,
-   "compart": 349,
-   "formato": "reels",
-   "quando": "2026-11-05",
-   "link": "https://www.instagram.com/reel/DfYLdF9j5Ko/",
-   "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
-  },
-  {
-   "views": 3108,
-   "alcance": 2170,
+   "views": 3122,
+   "alcance": 2181,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -354,8 +345,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2603,
-   "alcance": 1714,
+   "views": 2604,
+   "alcance": 1716,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -363,8 +354,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2512,
-   "alcance": 1948,
+   "views": 2514,
+   "alcance": 1953,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -372,19 +363,28 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2378,
-   "alcance": 1925,
-   "compart": 83,
+   "views": 2389,
+   "alcance": 1933,
+   "compart": 84,
    "formato": "reels",
    "quando": "2026-12-07",
    "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
+  },
+  {
+   "views": 2371,
+   "alcance": 2071,
+   "compart": 9,
+   "formato": "reels",
+   "quando": "2026-12-08",
+   "link": "https://www.instagram.com/reel/DgsRp2JOyO7/",
+   "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   }
  ],
  "canais": {
-  "instagram": 966,
+  "instagram": 968,
   "comentario": 182,
-  "whatsapp": 694
+  "whatsapp": 695
  },
  "por_dia": [
   [
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   16
+   19
   ]
  ],
- "repositorio": 75,
- "total_publico": 1842
+ "repositorio": 76,
+ "total_publico": 1845
 }
