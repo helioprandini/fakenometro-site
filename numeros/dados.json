@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T00:03:29",
- "seguidores": 11164,
+ "atualizado_em": "2026-12-14T00:48:09",
+ "seguidores": 11168,
  "posts": 82,
  "t28": {
-  "views": 271644,
-  "accounts_engaged": 8224,
-  "total_interactions": 14670,
-  "profile_views": 8481,
-  "likes": 9568,
+  "views": 272267,
+  "accounts_engaged": 8246,
+  "total_interactions": 14701,
+  "profile_views": 8494,
+  "likes": 9584,
   "comments": 560,
-  "shares": 2386,
-  "saves": 1899,
+  "shares": 2394,
+  "saves": 1905,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-13",
-   "valor": 7075
+   "valor": 7401
   }
  ],
  "seguidores_serie": [
@@ -288,8 +288,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 1013.9,
-   "views": 1289.2,
+   "alcance": 1015.0,
+   "views": 1290.5,
    "compart": 23.8,
    "salvos": 7.2,
    "seguidores": null,
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 858.8,
-   "views": 1406.2,
+   "alcance": 861.8,
+   "views": 1409.4,
    "compart": 29.2,
    "salvos": 4.8,
    "seguidores": 1.3,
@@ -326,7 +326,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 4985,
+   "views": 4987,
    "alcance": 2792,
    "compart": 317,
    "formato": "carrossel",
@@ -335,7 +335,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3081,
+   "views": 3083,
    "alcance": 2141,
    "compart": 18,
    "formato": "carrossel",
@@ -371,7 +371,7 @@
    "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   },
   {
-   "views": 2353,
+   "views": 2354,
    "alcance": 1910,
    "compart": 81,
    "formato": "reels",
@@ -383,7 +383,7 @@
  "canais": {
   "instagram": 961,
   "comentario": 179,
-  "whatsapp": 686
+  "whatsapp": 687
  },
  "por_dia": [
   [
@@ -605,8 +605,12 @@
   [
    "2026-12-13",
    36
+  ],
+  [
+   "2026-12-14",
+   1
   ]
  ],
  "repositorio": 74,
- "total_publico": 1826
+ "total_publico": 1827
 }
