@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T18:39:05",
- "seguidores": 11330,
- "posts": 79,
+ "atualizado_em": "2026-12-14T19:42:17",
+ "seguidores": 11339,
+ "posts": 75,
  "t28": {
-  "views": 274182,
-  "accounts_engaged": 8355,
-  "total_interactions": 14781,
-  "profile_views": 8556,
-  "likes": 9608,
+  "views": 275686,
+  "accounts_engaged": 8398,
+  "total_interactions": 14867,
+  "profile_views": 8580,
+  "likes": 9632,
   "comments": 552,
-  "shares": 2429,
-  "saves": 1942,
+  "shares": 2482,
+  "saves": 1945,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 4684
+   "valor": 5310
   }
  ],
  "seguidores_serie": [
@@ -283,15 +283,15 @@
   "2026-12-11": 2,
   "2026-12-12": 3,
   "2026-12-13": 9,
-  "2026-12-14": 5
+  "2026-12-14": 6
  },
  "formatos": [
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1107.2,
-   "views": 1418.6,
-   "compart": 34.7,
+   "alcance": 1118.6,
+   "views": 1434.1,
+   "compart": 34.8,
    "salvos": 8.4,
    "seguidores": null,
    "visitas_perfil": null
@@ -299,12 +299,12 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 931.8,
-   "views": 1506.6,
+   "alcance": 962.4,
+   "views": 1544.2,
    "compart": 31.0,
    "salvos": 5.1,
-   "seguidores": 1.4,
-   "visitas_perfil": 7.1
+   "seguidores": 1.5,
+   "visitas_perfil": 7.2
   }
  ],
  "top": [
@@ -327,8 +327,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5022,
-   "alcance": 2839,
+   "views": 5023,
+   "alcance": 2847,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -345,7 +345,7 @@
    "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
   },
   {
-   "views": 3133,
+   "views": 3137,
    "alcance": 2190,
    "compart": 18,
    "formato": "carrossel",
@@ -354,7 +354,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2607,
+   "views": 2610,
    "alcance": 1716,
    "compart": 84,
    "formato": "reels",
@@ -372,8 +372,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2408,
-   "alcance": 1938,
+   "views": 2412,
+   "alcance": 1941,
    "compart": 88,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -382,7 +382,7 @@
   }
  ],
  "canais": {
-  "instagram": 971,
+  "instagram": 974,
   "comentario": 183,
   "whatsapp": 700
  },
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   28
+   31
   ]
  ],
  "repositorio": 76,
- "total_publico": 1854
+ "total_publico": 1857
 }
