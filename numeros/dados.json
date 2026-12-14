@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T18:02:40",
- "seguidores": 11321,
- "posts": 81,
+ "atualizado_em": "2026-12-14T18:39:05",
+ "seguidores": 11330,
+ "posts": 79,
  "t28": {
-  "views": 273664,
-  "accounts_engaged": 8352,
-  "total_interactions": 14767,
-  "profile_views": 8550,
-  "likes": 9593,
+  "views": 274182,
+  "accounts_engaged": 8355,
+  "total_interactions": 14781,
+  "profile_views": 8556,
+  "likes": 9608,
   "comments": 552,
-  "shares": 2427,
-  "saves": 1939,
+  "shares": 2429,
+  "saves": 1942,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 4417
+   "valor": 4684
   }
  ],
  "seguidores_serie": [
@@ -288,23 +288,23 @@
  "formatos": [
   {
    "grupo": "reels",
-   "posts": 32,
-   "alcance": 1046.1,
-   "views": 1333.5,
-   "compart": 25.1,
-   "salvos": 7.5,
+   "posts": 34,
+   "alcance": 1107.2,
+   "views": 1418.6,
+   "compart": 34.7,
+   "salvos": 8.4,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
-   "posts": 18,
-   "alcance": 863.3,
-   "views": 1402.6,
-   "compart": 27.8,
-   "salvos": 4.7,
-   "seguidores": 1.3,
-   "visitas_perfil": 6.8
+   "posts": 16,
+   "alcance": 931.8,
+   "views": 1506.6,
+   "compart": 31.0,
+   "salvos": 5.1,
+   "seguidores": 1.4,
+   "visitas_perfil": 7.1
   }
  ],
  "top": [
@@ -327,7 +327,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5020,
+   "views": 5022,
    "alcance": 2839,
    "compart": 317,
    "formato": "carrossel",
@@ -336,7 +336,16 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3131,
+   "views": 4155,
+   "alcance": 3178,
+   "compart": 349,
+   "formato": "reels",
+   "quando": "2026-11-05",
+   "link": "https://www.instagram.com/reel/DfYLdF9j5Ko/",
+   "titulo": "Chegou agora? Hoje a gente te ensina como o Fakenômetro funciona, com um exemplo que está "
+  },
+  {
+   "views": 3133,
    "alcance": 2190,
    "compart": 18,
    "formato": "carrossel",
@@ -363,28 +372,19 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2406,
-   "alcance": 1935,
+   "views": 2408,
+   "alcance": 1938,
    "compart": 88,
    "formato": "reels",
    "quando": "2026-12-07",
    "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
-  },
-  {
-   "views": 2371,
-   "alcance": 2071,
-   "compart": 9,
-   "formato": "reels",
-   "quando": "2026-12-08",
-   "link": "https://www.instagram.com/reel/DgsRp2JOyO7/",
-   "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   }
  ],
  "canais": {
-  "instagram": 969,
-  "comentario": 182,
-  "whatsapp": 697
+  "instagram": 971,
+  "comentario": 183,
+  "whatsapp": 700
  },
  "por_dia": [
   [
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   22
+   28
   ]
  ],
  "repositorio": 76,
- "total_publico": 1848
+ "total_publico": 1854
 }
