@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-14T23:06:40",
+ "atualizado_em": "2026-12-14T23:38:24",
  "seguidores": 11367,
  "posts": 76,
  "t28": {
-  "views": 278172,
-  "accounts_engaged": 8409,
-  "total_interactions": 14974,
+  "views": 278438,
+  "accounts_engaged": 8411,
+  "total_interactions": 14983,
   "profile_views": 8625,
-  "likes": 9679,
+  "likes": 9689,
   "comments": 559,
   "shares": 2512,
-  "saves": 1967,
+  "saves": 1970,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 6438
+   "valor": 6571
   }
  ],
  "seguidores_serie": [
@@ -289,8 +289,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1049.9,
-   "views": 1338.4,
+   "alcance": 1052.3,
+   "views": 1341.2,
    "compart": 24.8,
    "salvos": 7.4,
    "seguidores": null,
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1003.9,
-   "views": 1602.6,
+   "alcance": 1009.2,
+   "views": 1608.2,
    "compart": 31.4,
    "salvos": 5.1,
    "seguidores": 1.6,
@@ -363,8 +363,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2422,
-   "alcance": 1951,
+   "views": 2431,
+   "alcance": 1953,
    "compart": 88,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -382,7 +382,7 @@
   }
  ],
  "canais": {
-  "instagram": 979,
+  "instagram": 981,
   "comentario": 186,
   "whatsapp": 700
  },
@@ -609,9 +609,9 @@
   ],
   [
    "2026-12-14",
-   39
+   41
   ]
  ],
  "repositorio": 76,
- "total_publico": 1865
+ "total_publico": 1867
 }
