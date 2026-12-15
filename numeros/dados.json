@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-15T05:55:28",
+ "atualizado_em": "2026-12-15T06:58:13",
  "seguidores": 11367,
  "posts": 76,
  "t28": {
-  "views": 273824,
+  "views": 273973,
   "accounts_engaged": 8212,
-  "total_interactions": 14597,
-  "profile_views": 8378,
-  "likes": 9421,
+  "total_interactions": 14599,
+  "profile_views": 8379,
+  "likes": 9422,
   "comments": 530,
   "shares": 2470,
-  "saves": 1935,
+  "saves": 1936,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 26
+   "valor": 107
   }
  ],
  "seguidores_serie": [
@@ -289,18 +289,18 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1061.6,
-   "views": 1349.6,
+   "alcance": 1064.1,
+   "views": 1351.9,
    "compart": 24.8,
-   "salvos": 7.4,
+   "salvos": 7.5,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1022.3,
-   "views": 1625.9,
+   "alcance": 1026.6,
+   "views": 1630.3,
    "compart": 31.4,
    "salvos": 5.1,
    "seguidores": 1.6,
@@ -327,7 +327,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5029,
+   "views": 5030,
    "alcance": 2847,
    "compart": 317,
    "formato": "carrossel",
@@ -336,7 +336,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3143,
+   "views": 3145,
    "alcance": 2193,
    "compart": 18,
    "formato": "carrossel",
@@ -354,6 +354,15 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
+   "views": 2527,
+   "alcance": 2115,
+   "compart": 16,
+   "formato": "reels",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
+   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
+  },
+  {
    "views": 2516,
    "alcance": 1956,
    "compart": 23,
@@ -363,26 +372,17 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2473,
-   "alcance": 2049,
-   "compart": 16,
-   "formato": "reels",
+   "views": 2440,
+   "alcance": 1735,
+   "compart": 10,
+   "formato": "carrossel",
    "quando": "2026-12-14",
-   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
-   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
-  },
-  {
-   "views": 2434,
-   "alcance": 1959,
-   "compart": 88,
-   "formato": "reels",
-   "quando": "2026-12-07",
-   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
-   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
+   "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
+   "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   }
  ],
  "canais": {
-  "instagram": 983,
+  "instagram": 984,
   "comentario": 186,
   "whatsapp": 701
  },
@@ -613,9 +613,9 @@
   ],
   [
    "2026-12-15",
-   3
+   4
   ]
  ],
  "repositorio": 77,
- "total_publico": 1870
+ "total_publico": 1871
 }
