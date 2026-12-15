@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-15T12:44:24",
- "seguidores": 11367,
+ "atualizado_em": "2026-12-15T13:47:47",
+ "seguidores": 11368,
  "posts": 77,
  "t28": {
-  "views": 274887,
-  "accounts_engaged": 8212,
-  "total_interactions": 14622,
-  "profile_views": 8390,
-  "likes": 9437,
+  "views": 275066,
+  "accounts_engaged": 8213,
+  "total_interactions": 14624,
+  "profile_views": 8391,
+  "likes": 9439,
   "comments": 530,
   "shares": 2476,
   "saves": 1937,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 518
+   "valor": 599
   }
  ],
  "seguidores_serie": [
@@ -290,22 +290,22 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1048.4,
-   "views": 1331.9,
+   "alcance": 1050.8,
+   "views": 1334.5,
    "compart": 24.0,
-   "salvos": 7.2,
+   "salvos": 7.3,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1044.4,
-   "views": 1658.1,
+   "alcance": 1048.6,
+   "views": 1662.9,
    "compart": 31.7,
    "salvos": 5.2,
    "seguidores": 1.6,
-   "visitas_perfil": 7.9
+   "visitas_perfil": 8.0
   }
  ],
  "top": [
@@ -328,8 +328,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5031,
-   "alcance": 2851,
+   "views": 5032,
+   "alcance": 2855,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -346,8 +346,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2870,
-   "alcance": 2009,
+   "views": 2943,
+   "alcance": 2071,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -355,8 +355,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 2844,
-   "alcance": 2354,
+   "views": 2902,
+   "alcance": 2408,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -383,7 +383,7 @@
   }
  ],
  "canais": {
-  "instagram": 990,
+  "instagram": 992,
   "comentario": 186,
   "whatsapp": 705
  },
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   14
+   16
   ]
  ],
  "repositorio": 77,
- "total_publico": 1881
+ "total_publico": 1883
 }
