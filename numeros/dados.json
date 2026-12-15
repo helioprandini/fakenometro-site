@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-15T13:47:47",
+ "atualizado_em": "2026-12-15T14:53:19",
  "seguidores": 11368,
  "posts": 77,
  "t28": {
-  "views": 275066,
+  "views": 275189,
   "accounts_engaged": 8213,
-  "total_interactions": 14624,
-  "profile_views": 8391,
-  "likes": 9439,
+  "total_interactions": 14628,
+  "profile_views": 8394,
+  "likes": 9442,
   "comments": 530,
   "shares": 2476,
-  "saves": 1937,
+  "saves": 1938,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 599
+   "valor": 645
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 0
+   "valor": 198
   },
   {
    "dia": "2026-12-15",
@@ -290,8 +290,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1050.8,
-   "views": 1334.5,
+   "alcance": 1051.9,
+   "views": 1336.6,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -300,8 +300,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1048.6,
-   "views": 1662.9,
+   "alcance": 1050.1,
+   "views": 1666.2,
    "compart": 31.7,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -346,8 +346,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2943,
-   "alcance": 2071,
+   "views": 2995,
+   "alcance": 2096,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -355,8 +355,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 2902,
-   "alcance": 2408,
+   "views": 2951,
+   "alcance": 2434,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -383,9 +383,9 @@
   }
  ],
  "canais": {
-  "instagram": 992,
+  "instagram": 994,
   "comentario": 186,
-  "whatsapp": 705
+  "whatsapp": 706
  },
  "por_dia": [
   [
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   16
+   19
   ]
  ],
  "repositorio": 77,
- "total_publico": 1883
+ "total_publico": 1886
 }
