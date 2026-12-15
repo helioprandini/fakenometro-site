@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-15T16:59:46",
- "seguidores": 11369,
+ "atualizado_em": "2026-12-15T18:03:19",
+ "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275462,
-  "accounts_engaged": 8213,
-  "total_interactions": 14636,
-  "profile_views": 8395,
+  "views": 275573,
+  "accounts_engaged": 8216,
+  "total_interactions": 14637,
+  "profile_views": 8397,
   "likes": 9450,
   "comments": 530,
-  "shares": 2476,
+  "shares": 2477,
   "saves": 1938,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 757
+   "valor": 803
   }
  ],
  "seguidores_serie": [
@@ -290,18 +290,18 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1055.2,
-   "views": 1673.1,
-   "compart": 31.7,
+   "alcance": 1056.4,
+   "views": 1675.9,
+   "compart": 31.8,
    "salvos": 5.2,
-   "seguidores": 1.6,
-   "visitas_perfil": 8.0
+   "seguidores": 1.7,
+   "visitas_perfil": 8.1
   },
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1054.5,
-   "views": 1340.3,
+   "alcance": 1055.8,
+   "views": 1341.8,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -346,17 +346,17 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3100,
-   "alcance": 2175,
-   "compart": 15,
+   "views": 3140,
+   "alcance": 2193,
+   "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
    "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3030,
-   "alcance": 2487,
+   "views": 3059,
+   "alcance": 2511,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -383,9 +383,9 @@
   }
  ],
  "canais": {
-  "instagram": 996,
-  "comentario": 186,
-  "whatsapp": 707
+  "instagram": 997,
+  "comentario": 187,
+  "whatsapp": 709
  },
  "por_dia": [
   [
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   22
+   26
   ]
  ],
  "repositorio": 77,
- "total_publico": 1889
+ "total_publico": 1893
 }
