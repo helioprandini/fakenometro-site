@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-15T11:41:36",
+ "atualizado_em": "2026-12-15T12:44:24",
  "seguidores": 11367,
- "posts": 76,
+ "posts": 77,
  "t28": {
-  "views": 274790,
+  "views": 274887,
   "accounts_engaged": 8212,
-  "total_interactions": 14620,
+  "total_interactions": 14622,
   "profile_views": 8390,
-  "likes": 9435,
+  "likes": 9437,
   "comments": 530,
   "shares": 2476,
   "saves": 1937,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 475
+   "valor": 518
   }
  ],
  "seguidores_serie": [
@@ -290,18 +290,18 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1072.6,
-   "views": 1363.1,
-   "compart": 24.8,
-   "salvos": 7.5,
+   "alcance": 1048.4,
+   "views": 1331.9,
+   "compart": 24.0,
+   "salvos": 7.2,
    "seguidores": null,
    "visitas_perfil": null
   },
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1042.8,
-   "views": 1654.3,
+   "alcance": 1044.4,
+   "views": 1658.1,
    "compart": 31.7,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -346,8 +346,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 2815,
-   "alcance": 1985,
+   "views": 2870,
+   "alcance": 2009,
    "compart": 15,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -355,8 +355,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 2810,
-   "alcance": 2325,
+   "views": 2844,
+   "alcance": 2354,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -383,7 +383,7 @@
   }
  ],
  "canais": {
-  "instagram": 989,
+  "instagram": 990,
   "comentario": 186,
   "whatsapp": 705
  },
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   13
+   14
   ]
  ],
  "repositorio": 77,
- "total_publico": 1880
+ "total_publico": 1881
 }
