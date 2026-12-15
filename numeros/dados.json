@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-15T06:58:13",
- "seguidores": 11367,
+ "atualizado_em": "2026-12-15T08:00:53",
+ "seguidores": 11368,
  "posts": 76,
  "t28": {
-  "views": 273973,
+  "views": 274173,
   "accounts_engaged": 8212,
-  "total_interactions": 14599,
-  "profile_views": 8379,
-  "likes": 9422,
+  "total_interactions": 14608,
+  "profile_views": 8382,
+  "likes": 9430,
   "comments": 530,
-  "shares": 2470,
+  "shares": 2471,
   "saves": 1936,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 107
+   "valor": 183
   }
  ],
  "seguidores_serie": [
@@ -289,8 +289,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1064.1,
-   "views": 1351.9,
+   "alcance": 1065.8,
+   "views": 1355.5,
    "compart": 24.8,
    "salvos": 7.5,
    "seguidores": null,
@@ -299,12 +299,12 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1026.6,
-   "views": 1630.3,
+   "alcance": 1029.8,
+   "views": 1637.8,
    "compart": 31.4,
-   "salvos": 5.1,
+   "salvos": 5.2,
    "seguidores": 1.6,
-   "visitas_perfil": 7.7
+   "visitas_perfil": 7.8
   }
  ],
  "top": [
@@ -327,8 +327,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5030,
-   "alcance": 2847,
+   "views": 5031,
+   "alcance": 2851,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -354,13 +354,22 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2527,
-   "alcance": 2115,
+   "views": 2603,
+   "alcance": 2141,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
    "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
+  },
+  {
+   "views": 2553,
+   "alcance": 1782,
+   "compart": 10,
+   "formato": "carrossel",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
+   "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
    "views": 2516,
@@ -370,21 +379,12 @@
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
-  },
-  {
-   "views": 2440,
-   "alcance": 1735,
-   "compart": 10,
-   "formato": "carrossel",
-   "quando": "2026-12-14",
-   "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
-   "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   }
  ],
  "canais": {
   "instagram": 984,
   "comentario": 186,
-  "whatsapp": 701
+  "whatsapp": 702
  },
  "por_dia": [
   [
@@ -613,9 +613,9 @@
   ],
   [
    "2026-12-15",
-   4
+   5
   ]
  ],
  "repositorio": 77,
- "total_publico": 1871
+ "total_publico": 1872
 }
