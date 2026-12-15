@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-15T03:49:55",
+ "atualizado_em": "2026-12-15T04:52:46",
  "seguidores": 11367,
  "posts": 76,
  "t28": {
-  "views": 278996,
-  "accounts_engaged": 8411,
-  "total_interactions": 14997,
-  "profile_views": 8629,
-  "likes": 9696,
+  "views": 279043,
+  "accounts_engaged": 8414,
+  "total_interactions": 14998,
+  "profile_views": 8630,
+  "likes": 9697,
   "comments": 559,
   "shares": 2514,
   "saves": 1971,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-14",
-   "valor": 6776
+   "valor": 6802
   }
  ],
  "seguidores_serie": [
@@ -289,8 +289,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1059.9,
-   "views": 1347.6,
+   "alcance": 1060.3,
+   "views": 1348.3,
    "compart": 24.8,
    "salvos": 7.4,
    "seguidores": null,
@@ -299,12 +299,12 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1019.7,
-   "views": 1621.1,
+   "alcance": 1020.6,
+   "views": 1623.0,
    "compart": 31.4,
    "salvos": 5.1,
    "seguidores": 1.6,
-   "visitas_perfil": 7.6
+   "visitas_perfil": 7.7
   }
  ],
  "top": [
@@ -327,7 +327,7 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5028,
+   "views": 5029,
    "alcance": 2847,
    "compart": 317,
    "formato": "carrossel",
@@ -336,7 +336,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3142,
+   "views": 3143,
    "alcance": 2193,
    "compart": 18,
    "formato": "carrossel",
@@ -363,6 +363,15 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
+   "views": 2444,
+   "alcance": 2011,
+   "compart": 16,
+   "formato": "reels",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
+   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
+  },
+  {
    "views": 2434,
    "alcance": 1959,
    "compart": 88,
@@ -370,15 +379,6 @@
    "quando": "2026-12-07",
    "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
-  },
-  {
-   "views": 2427,
-   "alcance": 2003,
-   "compart": 16,
-   "formato": "reels",
-   "quando": "2026-12-14",
-   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
-   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   }
  ],
  "canais": {
