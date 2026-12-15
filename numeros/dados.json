@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-15T18:03:19",
- "seguidores": 11370,
+ "atualizado_em": "2026-12-15T19:06:11",
+ "seguidores": 11371,
  "posts": 77,
  "t28": {
-  "views": 275573,
-  "accounts_engaged": 8216,
-  "total_interactions": 14637,
+  "views": 275650,
+  "accounts_engaged": 8218,
+  "total_interactions": 14642,
   "profile_views": 8397,
-  "likes": 9450,
+  "likes": 9454,
   "comments": 530,
-  "shares": 2477,
+  "shares": 2478,
   "saves": 1938,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 803
+   "valor": 834
   }
  ],
  "seguidores_serie": [
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1056.4,
-   "views": 1675.9,
+   "alcance": 1057.2,
+   "views": 1676.5,
    "compart": 31.8,
    "salvos": 5.2,
    "seguidores": 1.7,
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1055.8,
-   "views": 1341.8,
+   "alcance": 1056.6,
+   "views": 1342.6,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -337,6 +337,15 @@
    "titulo": "O que é o fakenometro?"
   },
   {
+   "views": 3149,
+   "alcance": 2207,
+   "compart": 16,
+   "formato": "carrossel",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
+   "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
+  },
+  {
    "views": 3145,
    "alcance": 2193,
    "compart": 18,
@@ -346,17 +355,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3140,
-   "alcance": 2193,
-   "compart": 16,
-   "formato": "carrossel",
-   "quando": "2026-12-14",
-   "link": "https://www.instagram.com/p/Dg8JzFtEtyS/",
-   "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
-  },
-  {
-   "views": 3059,
-   "alcance": 2511,
+   "views": 3062,
+   "alcance": 2521,
    "compart": 16,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -383,8 +383,8 @@
   }
  ],
  "canais": {
-  "instagram": 997,
-  "comentario": 187,
+  "instagram": 998,
+  "comentario": 188,
   "whatsapp": 709
  },
  "por_dia": [
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   26
+   28
   ]
  ],
  "repositorio": 77,
- "total_publico": 1893
+ "total_publico": 1895
 }
