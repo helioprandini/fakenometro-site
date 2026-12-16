@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T17:57:47",
- "seguidores": 11408,
- "posts": 79,
+ "atualizado_em": "2026-12-16T18:39:05",
+ "seguidores": 11413,
+ "posts": 80,
  "t28": {
-  "views": 277333,
-  "accounts_engaged": 8108,
-  "total_interactions": 14471,
-  "profile_views": 8291,
-  "likes": 9392,
-  "comments": 527,
+  "views": 277598,
+  "accounts_engaged": 8113,
+  "total_interactions": 14484,
+  "profile_views": 8296,
+  "likes": 9401,
+  "comments": 528,
   "shares": 2383,
-  "saves": 1924,
+  "saves": 1926,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 1938
+   "valor": 2066
   }
  ],
  "seguidores_serie": [
@@ -285,14 +285,14 @@
   "2026-12-13": 9,
   "2026-12-14": 6,
   "2026-12-15": 2,
-  "2026-12-16": 4
+  "2026-12-16": 6
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1056.9,
-   "views": 1669.6,
+   "alcance": 1058.7,
+   "views": 1672.4,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -301,9 +301,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 913.7,
-   "views": 1142.2,
-   "compart": 15.5,
+   "alcance": 899.1,
+   "views": 1126.1,
+   "compart": 15.0,
    "salvos": 5.3,
    "seguidores": null,
    "visitas_perfil": null
@@ -329,7 +329,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3214,
+   "views": 3217,
    "alcance": 2231,
    "compart": 16,
    "formato": "carrossel",
@@ -347,7 +347,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3088,
+   "views": 3089,
    "alcance": 2535,
    "compart": 17,
    "formato": "reels",
@@ -374,7 +374,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2462,
+   "views": 2463,
    "alcance": 1980,
    "compart": 90,
    "formato": "reels",
@@ -384,9 +384,9 @@
   }
  ],
  "canais": {
-  "instagram": 1009,
+  "instagram": 1011,
   "comentario": 193,
-  "whatsapp": 722
+  "whatsapp": 728
  },
  "por_dia": [
   [
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   21
+   29
   ]
  ],
- "repositorio": 78,
- "total_publico": 1924
+ "repositorio": 80,
+ "total_publico": 1932
 }
