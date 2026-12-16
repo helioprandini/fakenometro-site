@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-15T19:38:10",
+ "atualizado_em": "2026-12-15T20:41:17",
  "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275661,
+  "views": 275688,
   "accounts_engaged": 8218,
-  "total_interactions": 14642,
-  "profile_views": 8399,
-  "likes": 9454,
+  "total_interactions": 14643,
+  "profile_views": 8400,
+  "likes": 9455,
   "comments": 530,
   "shares": 2478,
-  "saves": 1938,
+  "saves": 1937,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 841
+   "valor": 847
   }
  ],
  "seguidores_serie": [
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1057.4,
-   "views": 1676.8,
+   "alcance": 1058.3,
+   "views": 1677.3,
    "compart": 31.8,
    "salvos": 5.2,
    "seguidores": 1.7,
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1056.8,
-   "views": 1342.9,
+   "alcance": 1057.1,
+   "views": 1343.1,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -328,8 +328,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5032,
-   "alcance": 2855,
+   "views": 5033,
+   "alcance": 2859,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -337,8 +337,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3153,
-   "alcance": 2210,
+   "views": 3156,
+   "alcance": 2213,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -346,8 +346,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3145,
-   "alcance": 2193,
+   "views": 3146,
+   "alcance": 2196,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -383,9 +383,9 @@
   }
  ],
  "canais": {
-  "instagram": 998,
+  "instagram": 999,
   "comentario": 189,
-  "whatsapp": 711
+  "whatsapp": 713
  },
  "por_dia": [
   [
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   31
+   34
   ]
  ],
  "repositorio": 77,
- "total_publico": 1898
+ "total_publico": 1901
 }
