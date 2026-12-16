@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-16T04:02:50",
+ "atualizado_em": "2026-12-16T05:05:25",
  "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275799,
-  "accounts_engaged": 8218,
-  "total_interactions": 14647,
-  "profile_views": 8406,
-  "likes": 9456,
-  "comments": 531,
-  "shares": 2478,
-  "saves": 1938,
+  "views": 272754,
+  "accounts_engaged": 8046,
+  "total_interactions": 14324,
+  "profile_views": 8218,
+  "likes": 9299,
+  "comments": 520,
+  "shares": 2361,
+  "saves": 1903,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-18",
-   "valor": 2491
-  },
   {
    "dia": "2026-11-19",
    "valor": 2609
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 887
+   "valor": 890
+  },
+  {
+   "dia": "2026-12-16",
+   "valor": 0
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-18",
-   "valor": 143
-  },
   {
    "dia": "2026-11-19",
    "valor": 191
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-15",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-16",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -290,7 +290,7 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1058.6,
+   "alcance": 1058.8,
    "views": 1678.9,
    "compart": 31.8,
    "salvos": 5.2,
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1058.1,
-   "views": 1344.6,
+   "alcance": 1058.2,
+   "views": 1344.7,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -338,7 +338,7 @@
   },
   {
    "views": 3171,
-   "alcance": 2213,
+   "alcance": 2216,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
