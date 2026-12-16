@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T15:56:29",
- "seguidores": 11394,
+ "atualizado_em": "2026-12-16T16:59:35",
+ "seguidores": 11400,
  "posts": 79,
  "t28": {
-  "views": 276576,
+  "views": 276968,
   "accounts_engaged": 8088,
-  "total_interactions": 14441,
-  "profile_views": 8274,
-  "likes": 9370,
+  "total_interactions": 14455,
+  "profile_views": 8282,
+  "likes": 9382,
   "comments": 527,
-  "shares": 2379,
-  "saves": 1921,
+  "shares": 2380,
+  "saves": 1922,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 1604
+   "valor": 1796
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 0
+   "valor": 6
   },
   {
    "dia": "2026-12-16",
@@ -285,14 +285,14 @@
   "2026-12-13": 9,
   "2026-12-14": 6,
   "2026-12-15": 2,
-  "2026-12-16": 3
+  "2026-12-16": 4
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1048.8,
-   "views": 1659.1,
+   "alcance": 1053.1,
+   "views": 1665.3,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -301,8 +301,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 912.4,
-   "views": 1141.0,
+   "alcance": 912.7,
+   "views": 1141.7,
    "compart": 15.5,
    "salvos": 5.3,
    "seguidores": null,
@@ -320,8 +320,8 @@
    "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
   },
   {
-   "views": 5044,
-   "alcance": 2867,
+   "views": 5047,
+   "alcance": 2871,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -329,7 +329,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3204,
+   "views": 3211,
    "alcance": 2228,
    "compart": 16,
    "formato": "carrossel",
@@ -338,8 +338,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3160,
-   "alcance": 2202,
+   "views": 3163,
+   "alcance": 2204,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -356,7 +356,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2611,
+   "views": 2612,
    "alcance": 1718,
    "compart": 84,
    "formato": "reels",
@@ -374,7 +374,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2459,
+   "views": 2462,
    "alcance": 1980,
    "compart": 90,
    "formato": "reels",
@@ -384,7 +384,7 @@
   }
  ],
  "canais": {
-  "instagram": 1008,
+  "instagram": 1009,
   "comentario": 193,
   "whatsapp": 722
  },
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   20
+   21
   ]
  ],
  "repositorio": 78,
- "total_publico": 1923
+ "total_publico": 1924
 }
