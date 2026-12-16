@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-15T21:44:19",
+ "atualizado_em": "2026-12-15T22:47:29",
  "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275718,
+  "views": 275737,
   "accounts_engaged": 8218,
-  "total_interactions": 14643,
-  "profile_views": 8402,
+  "total_interactions": 14644,
+  "profile_views": 8403,
   "likes": 9454,
-  "comments": 530,
+  "comments": 531,
   "shares": 2478,
   "saves": 1937,
   "follows_and_unfollows": 0,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 861
+   "valor": 869
   }
  ],
  "seguidores_serie": [
@@ -290,8 +290,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1058.3,
-   "views": 1677.7,
+   "alcance": 1058.4,
+   "views": 1678.2,
    "compart": 31.8,
    "salvos": 5.2,
    "seguidores": 1.7,
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1057.3,
-   "views": 1343.6,
+   "alcance": 1057.6,
+   "views": 1344.0,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -337,7 +337,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3162,
+   "views": 3165,
    "alcance": 2213,
    "compart": 16,
    "formato": "carrossel",
@@ -355,7 +355,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3065,
+   "views": 3067,
    "alcance": 2521,
    "compart": 16,
    "formato": "reels",
@@ -373,7 +373,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2516,
+   "views": 2517,
    "alcance": 1956,
    "compart": 23,
    "formato": "reels",
