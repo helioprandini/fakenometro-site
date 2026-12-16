@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-15T20:41:17",
+ "atualizado_em": "2026-12-15T21:44:19",
  "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275688,
+  "views": 275718,
   "accounts_engaged": 8218,
   "total_interactions": 14643,
-  "profile_views": 8400,
-  "likes": 9455,
+  "profile_views": 8402,
+  "likes": 9454,
   "comments": 530,
   "shares": 2478,
   "saves": 1937,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 847
+   "valor": 861
   }
  ],
  "seguidores_serie": [
@@ -291,7 +291,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 1058.3,
-   "views": 1677.3,
+   "views": 1677.7,
    "compart": 31.8,
    "salvos": 5.2,
    "seguidores": 1.7,
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1057.1,
-   "views": 1343.1,
+   "alcance": 1057.3,
+   "views": 1343.6,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
@@ -337,7 +337,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3156,
+   "views": 3162,
    "alcance": 2213,
    "compart": 16,
    "formato": "carrossel",
@@ -355,7 +355,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3063,
+   "views": 3065,
    "alcance": 2521,
    "compart": 16,
    "formato": "reels",
@@ -383,7 +383,7 @@
   }
  ],
  "canais": {
-  "instagram": 999,
+  "instagram": 1000,
   "comentario": 189,
   "whatsapp": 713
  },
@@ -614,9 +614,9 @@
   ],
   [
    "2026-12-15",
-   34
+   35
   ]
  ],
  "repositorio": 77,
- "total_publico": 1901
+ "total_publico": 1902
 }
