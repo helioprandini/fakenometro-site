@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T11:55:08",
- "seguidores": 11375,
- "posts": 78,
+ "atualizado_em": "2026-12-16T12:58:43",
+ "seguidores": 11377,
+ "posts": 79,
  "t28": {
-  "views": 274867,
-  "accounts_engaged": 8069,
-  "total_interactions": 14393,
-  "profile_views": 8245,
-  "likes": 9336,
+  "views": 275367,
+  "accounts_engaged": 8072,
+  "total_interactions": 14403,
+  "profile_views": 8251,
+  "likes": 9344,
   "comments": 526,
   "shares": 2376,
-  "saves": 1912,
+  "saves": 1914,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 900
+   "valor": 1058
   }
  ],
  "seguidores_serie": [
@@ -289,36 +289,27 @@
  },
  "formatos": [
   {
-   "grupo": "reels",
-   "posts": 33,
-   "alcance": 1061.1,
-   "views": 1351.8,
-   "compart": 24.3,
-   "salvos": 7.1,
-   "seguidores": null,
-   "visitas_perfil": null
-  },
-  {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1031.9,
-   "views": 1634.5,
+   "alcance": 1037.7,
+   "views": 1641.6,
    "compart": 30.2,
    "salvos": 5.1,
    "seguidores": 1.6,
    "visitas_perfil": 8.1
+  },
+  {
+   "grupo": "reels",
+   "posts": 33,
+   "alcance": 910.9,
+   "views": 1139.6,
+   "compart": 15.5,
+   "salvos": 5.3,
+   "seguidores": null,
+   "visitas_perfil": null
   }
  ],
  "top": [
-  {
-   "views": 7041,
-   "alcance": 4969,
-   "compart": 292,
-   "formato": "reels",
-   "quando": "2026-11-08",
-   "link": "https://www.instagram.com/reel/DffBzJ6kRDm/",
-   "titulo": "33 países deram alerta para estocar comida? Não. É recomendação, não alerta."
-  },
   {
    "views": 5559,
    "alcance": 3968,
@@ -347,8 +338,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3155,
-   "alcance": 2199,
+   "views": 3159,
+   "alcance": 2202,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -356,7 +347,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3083,
+   "views": 3084,
    "alcance": 2531,
    "compart": 17,
    "formato": "reels",
@@ -381,12 +372,21 @@
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
+  },
+  {
+   "views": 2457,
+   "alcance": 1977,
+   "compart": 90,
+   "formato": "reels",
+   "quando": "2026-12-07",
+   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
+   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   }
  ],
  "canais": {
   "instagram": 1003,
   "comentario": 193,
-  "whatsapp": 720
+  "whatsapp": 722
  },
  "por_dia": [
   [
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   13
+   15
   ]
  ],
  "repositorio": 77,
- "total_publico": 1916
+ "total_publico": 1918
 }
