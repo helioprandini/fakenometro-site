@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T15:05:53",
- "seguidores": 11390,
+ "atualizado_em": "2026-12-16T15:56:29",
+ "seguidores": 11394,
  "posts": 79,
  "t28": {
-  "views": 276246,
-  "accounts_engaged": 8085,
-  "total_interactions": 14432,
-  "profile_views": 8269,
-  "likes": 9363,
-  "comments": 526,
-  "shares": 2378,
-  "saves": 1919,
+  "views": 276576,
+  "accounts_engaged": 8088,
+  "total_interactions": 14441,
+  "profile_views": 8274,
+  "likes": 9370,
+  "comments": 527,
+  "shares": 2379,
+  "saves": 1921,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 1406
+   "valor": 1604
   }
  ],
  "seguidores_serie": [
@@ -291,18 +291,18 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1045.5,
-   "views": 1654.2,
+   "alcance": 1048.8,
+   "views": 1659.1,
    "compart": 30.2,
-   "salvos": 5.1,
+   "salvos": 5.2,
    "seguidores": 1.6,
    "visitas_perfil": 8.2
   },
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 911.8,
-   "views": 1140.7,
+   "alcance": 912.4,
+   "views": 1141.0,
    "compart": 15.5,
    "salvos": 5.3,
    "seguidores": null,
@@ -329,7 +329,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3201,
+   "views": 3204,
    "alcance": 2228,
    "compart": 16,
    "formato": "carrossel",
@@ -347,7 +347,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3086,
+   "views": 3087,
    "alcance": 2531,
    "compart": 17,
    "formato": "reels",
@@ -365,8 +365,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2518,
-   "alcance": 1956,
+   "views": 2519,
+   "alcance": 1959,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -375,7 +375,7 @@
   },
   {
    "views": 2459,
-   "alcance": 1977,
+   "alcance": 1980,
    "compart": 90,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -384,7 +384,7 @@
   }
  ],
  "canais": {
-  "instagram": 1005,
+  "instagram": 1008,
   "comentario": 193,
   "whatsapp": 722
  },
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   17
+   20
   ]
  ],
- "repositorio": 77,
- "total_publico": 1920
+ "repositorio": 78,
+ "total_publico": 1923
 }
