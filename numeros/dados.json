@@ -1,9 +1,9 @@
 {
- "atualizado_em": "2026-12-16T00:53:57",
+ "atualizado_em": "2026-12-16T01:57:01",
  "seguidores": 11370,
  "posts": 77,
  "t28": {
-  "views": 275788,
+  "views": 275796,
   "accounts_engaged": 8218,
   "total_interactions": 14647,
   "profile_views": 8405,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-15",
-   "valor": 884
+   "valor": 886
   }
  ],
  "seguidores_serie": [
@@ -300,8 +300,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 1058.0,
-   "views": 1344.5,
+   "alcance": 1058.1,
+   "views": 1344.6,
    "compart": 24.0,
    "salvos": 7.3,
    "seguidores": null,
