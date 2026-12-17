@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-17T12:39:08",
- "seguidores": 11556,
+ "atualizado_em": "2026-12-17T13:42:44",
+ "seguidores": 11565,
  "posts": 82,
  "t28": {
-  "views": 282460,
+  "views": 282744,
   "accounts_engaged": 8100,
-  "total_interactions": 14475,
-  "profile_views": 8265,
-  "likes": 9412,
+  "total_interactions": 14483,
+  "profile_views": 8277,
+  "likes": 9417,
   "comments": 514,
-  "shares": 2375,
+  "shares": 2378,
   "saves": 1926,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 1621
+   "valor": 1782
   }
  ],
  "seguidores_serie": [
@@ -286,14 +286,14 @@
   "2026-12-14": 6,
   "2026-12-15": 2,
   "2026-12-16": 10,
-  "2026-12-17": 4
+  "2026-12-17": 6
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1091.6,
-   "views": 1718.1,
+   "alcance": 1092.0,
+   "views": 1718.4,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -302,17 +302,17 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 839.1,
-   "views": 1031.2,
+   "alcance": 843.3,
+   "views": 1036.9,
    "compart": 14.1,
-   "salvos": 4.2,
+   "salvos": 4.3,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5063,
+   "views": 5064,
    "alcance": 2880,
    "compart": 317,
    "formato": "carrossel",
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3260,
-   "alcance": 2264,
+   "views": 3263,
+   "alcance": 2270,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -330,7 +330,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3181,
+   "views": 3182,
    "alcance": 2216,
    "compart": 18,
    "formato": "carrossel",
@@ -385,9 +385,9 @@
   }
  ],
  "canais": {
-  "instagram": 1017,
+  "instagram": 1018,
   "comentario": 195,
-  "whatsapp": 747
+  "whatsapp": 748
  },
  "por_dia": [
   [
@@ -624,9 +624,9 @@
   ],
   [
    "2026-12-17",
-   16
+   18
   ]
  ],
  "repositorio": 80,
- "total_publico": 1959
+ "total_publico": 1961
 }
