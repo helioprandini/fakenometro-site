@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T01:05:01",
- "seguidores": 11499,
+ "atualizado_em": "2026-12-17T01:36:25",
+ "seguidores": 11503,
  "posts": 81,
  "t28": {
-  "views": 282055,
+  "views": 282189,
   "accounts_engaged": 8240,
-  "total_interactions": 14688,
-  "profile_views": 8392,
-  "likes": 9550,
+  "total_interactions": 14692,
+  "profile_views": 8398,
+  "likes": 9553,
   "comments": 532,
   "shares": 2398,
-  "saves": 1959,
+  "saves": 1960,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 4010
+   "valor": 4061
   }
  ],
  "seguidores_serie": [
@@ -292,8 +292,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1077.1,
-   "views": 1697.8,
+   "alcance": 1078.3,
+   "views": 1698.4,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 816.6,
-   "views": 1006.3,
+   "alcance": 817.9,
+   "views": 1007.6,
    "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
@@ -313,7 +313,7 @@
  "top": [
   {
    "views": 5056,
-   "alcance": 2875,
+   "alcance": 2880,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3238,
-   "alcance": 2246,
+   "views": 3240,
+   "alcance": 2249,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3109,
+   "views": 3110,
    "alcance": 2542,
    "compart": 18,
    "formato": "reels",
