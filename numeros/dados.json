@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T22:53:31",
- "seguidores": 11470,
+ "atualizado_em": "2026-12-17T00:01:51",
+ "seguidores": 11485,
  "posts": 81,
  "t28": {
-  "views": 280660,
-  "accounts_engaged": 8165,
-  "total_interactions": 14622,
-  "profile_views": 8357,
-  "likes": 9518,
+  "views": 281451,
+  "accounts_engaged": 8212,
+  "total_interactions": 14651,
+  "profile_views": 8374,
+  "likes": 9529,
   "comments": 528,
   "shares": 2396,
-  "saves": 1946,
+  "saves": 1949,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 3499
+   "valor": 3860
   }
  ],
  "seguidores_serie": [
@@ -285,14 +285,15 @@
   "2026-12-13": 9,
   "2026-12-14": 6,
   "2026-12-15": 2,
-  "2026-12-16": 10
+  "2026-12-16": 10,
+  "2026-12-17": 1
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1073.0,
-   "views": 1690.8,
+   "alcance": 1075.9,
+   "views": 1694.8,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -301,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 803.8,
-   "views": 991.4,
+   "alcance": 811.0,
+   "views": 999.2,
    "compart": 13.8,
    "salvos": 4.3,
    "seguidores": null,
@@ -320,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3225,
-   "alcance": 2240,
+   "views": 3232,
+   "alcance": 2243,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -330,7 +331,7 @@
   },
   {
    "views": 3169,
-   "alcance": 2213,
+   "alcance": 2216,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -338,8 +339,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3101,
-   "alcance": 2538,
+   "views": 3104,
+   "alcance": 2542,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -366,7 +367,7 @@
   },
   {
    "views": 2468,
-   "alcance": 1982,
+   "alcance": 1985,
    "compart": 90,
    "formato": "reels",
    "quando": "2026-12-07",
