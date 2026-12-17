@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T06:52:19",
- "seguidores": 11525,
+ "atualizado_em": "2026-12-17T07:55:39",
+ "seguidores": 11538,
  "posts": 81,
  "t28": {
-  "views": 280002,
-  "accounts_engaged": 8071,
-  "total_interactions": 14369,
-  "profile_views": 8222,
-  "likes": 9348,
+  "views": 280625,
+  "accounts_engaged": 8074,
+  "total_interactions": 14394,
+  "profile_views": 8231,
+  "likes": 9365,
   "comments": 511,
-  "shares": 2351,
-  "saves": 1915,
+  "shares": 2353,
+  "saves": 1918,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 429
+   "valor": 770
   }
  ],
  "seguidores_serie": [
@@ -286,14 +286,14 @@
   "2026-12-14": 6,
   "2026-12-15": 2,
   "2026-12-16": 10,
-  "2026-12-17": 3
+  "2026-12-17": 4
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1081.3,
-   "views": 1703.7,
+   "alcance": 1083.6,
+   "views": 1708.9,
    "compart": 30.3,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 824.4,
-   "views": 1015.8,
+   "alcance": 830.4,
+   "views": 1023.5,
    "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
@@ -312,7 +312,7 @@
  ],
  "top": [
   {
-   "views": 5058,
+   "views": 5059,
    "alcance": 2880,
    "compart": 317,
    "formato": "carrossel",
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3241,
-   "alcance": 2249,
+   "views": 3250,
+   "alcance": 2252,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3110,
+   "views": 3111,
    "alcance": 2542,
    "compart": 18,
    "formato": "reels",
@@ -387,7 +387,7 @@
  "canais": {
   "instagram": 1016,
   "comentario": 193,
-  "whatsapp": 738
+  "whatsapp": 740
  },
  "por_dia": [
   [
@@ -624,9 +624,9 @@
   ],
   [
    "2026-12-17",
-   4
+   6
   ]
  ],
  "repositorio": 80,
- "total_publico": 1947
+ "total_publico": 1949
 }
