@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T00:01:51",
- "seguidores": 11485,
+ "atualizado_em": "2026-12-17T01:05:01",
+ "seguidores": 11499,
  "posts": 81,
  "t28": {
-  "views": 281451,
-  "accounts_engaged": 8212,
-  "total_interactions": 14651,
-  "profile_views": 8374,
-  "likes": 9529,
-  "comments": 528,
-  "shares": 2396,
-  "saves": 1949,
+  "views": 282055,
+  "accounts_engaged": 8240,
+  "total_interactions": 14688,
+  "profile_views": 8392,
+  "likes": 9550,
+  "comments": 532,
+  "shares": 2398,
+  "saves": 1959,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 3860
+   "valor": 4010
   }
  ],
  "seguidores_serie": [
@@ -286,14 +286,14 @@
   "2026-12-14": 6,
   "2026-12-15": 2,
   "2026-12-16": 10,
-  "2026-12-17": 1
+  "2026-12-17": 2
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1075.9,
-   "views": 1694.8,
+   "alcance": 1077.1,
+   "views": 1697.8,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,9 +302,9 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 811.0,
-   "views": 999.2,
-   "compart": 13.8,
+   "alcance": 816.6,
+   "views": 1006.3,
+   "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
    "visitas_perfil": null
@@ -312,7 +312,7 @@
  ],
  "top": [
   {
-   "views": 5050,
+   "views": 5056,
    "alcance": 2875,
    "compart": 317,
    "formato": "carrossel",
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3232,
-   "alcance": 2243,
+   "views": 3238,
+   "alcance": 2246,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -330,7 +330,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3169,
+   "views": 3174,
    "alcance": 2216,
    "compart": 18,
    "formato": "carrossel",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3104,
+   "views": 3109,
    "alcance": 2542,
    "compart": 18,
    "formato": "reels",
@@ -348,8 +348,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2612,
-   "alcance": 1718,
+   "views": 2614,
+   "alcance": 1721,
    "compart": 84,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -357,7 +357,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2523,
+   "views": 2527,
    "alcance": 1961,
    "compart": 23,
    "formato": "reels",
@@ -366,7 +366,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2468,
+   "views": 2473,
    "alcance": 1985,
    "compart": 90,
    "formato": "reels",
@@ -375,7 +375,7 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2385,
+   "views": 2389,
    "alcance": 2090,
    "compart": 9,
    "formato": "reels",
@@ -387,7 +387,7 @@
  "canais": {
   "instagram": 1016,
   "comentario": 193,
-  "whatsapp": 734
+  "whatsapp": 735
  },
  "por_dia": [
   [
@@ -621,8 +621,12 @@
   [
    "2026-12-16",
    40
+  ],
+  [
+   "2026-12-17",
+   1
   ]
  ],
  "repositorio": 80,
- "total_publico": 1943
+ "total_publico": 1944
 }
