@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T10:01:16",
- "seguidores": 11547,
+ "atualizado_em": "2026-12-17T11:04:05",
+ "seguidores": 11553,
  "posts": 81,
  "t28": {
-  "views": 281392,
-  "accounts_engaged": 8076,
-  "total_interactions": 14417,
-  "profile_views": 8248,
-  "likes": 9382,
+  "views": 281924,
+  "accounts_engaged": 8085,
+  "total_interactions": 14441,
+  "profile_views": 8259,
+  "likes": 9392,
   "comments": 512,
-  "shares": 2355,
-  "saves": 1920,
+  "shares": 2367,
+  "saves": 1922,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 1134
+   "valor": 1347
   }
  ],
  "seguidores_serie": [
@@ -292,8 +292,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1085.4,
-   "views": 1710.7,
+   "alcance": 1085.6,
+   "views": 1711.2,
    "compart": 30.3,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 840.2,
-   "views": 1037.2,
+   "alcance": 852.0,
+   "views": 1051.0,
    "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
@@ -312,7 +312,7 @@
  ],
  "top": [
   {
-   "views": 5060,
+   "views": 5062,
    "alcance": 2880,
    "compart": 317,
    "formato": "carrossel",
@@ -330,7 +330,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3177,
+   "views": 3179,
    "alcance": 2216,
    "compart": 18,
    "formato": "carrossel",
