@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T20:46:59",
- "seguidores": 11434,
- "posts": 80,
+ "atualizado_em": "2026-12-16T21:50:20",
+ "seguidores": 11450,
+ "posts": 81,
  "t28": {
-  "views": 278428,
-  "accounts_engaged": 8145,
-  "total_interactions": 14527,
-  "profile_views": 8318,
-  "likes": 9432,
+  "views": 279429,
+  "accounts_engaged": 8153,
+  "total_interactions": 14569,
+  "profile_views": 8337,
+  "likes": 9465,
   "comments": 528,
-  "shares": 2387,
-  "saves": 1934,
+  "shares": 2392,
+  "saves": 1937,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 2601
+   "valor": 3063
   }
  ],
  "seguidores_serie": [
@@ -285,14 +285,14 @@
   "2026-12-13": 9,
   "2026-12-14": 6,
   "2026-12-15": 2,
-  "2026-12-16": 8
+  "2026-12-16": 9
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1064.4,
-   "views": 1678.8,
+   "alcance": 1068.4,
+   "views": 1684.5,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -301,26 +301,17 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 900.4,
-   "views": 1127.8,
-   "compart": 15.0,
-   "salvos": 5.3,
+   "alcance": 789.3,
+   "views": 977.0,
+   "compart": 13.6,
+   "salvos": 4.3,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5559,
-   "alcance": 3968,
-   "compart": 47,
-   "formato": "reels",
-   "quando": "2026-11-09",
-   "link": "https://www.instagram.com/reel/DfgEggAE2g5/",
-   "titulo": "O que é fato no pronunciamento de domingo? A gente checou cada número."
-  },
-  {
-   "views": 5048,
+   "views": 5049,
    "alcance": 2875,
    "compart": 317,
    "formato": "carrossel",
@@ -329,7 +320,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3218,
+   "views": 3219,
    "alcance": 2231,
    "compart": 16,
    "formato": "carrossel",
@@ -338,7 +329,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3166,
+   "views": 3167,
    "alcance": 2210,
    "compart": 18,
    "formato": "carrossel",
@@ -347,7 +338,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3093,
+   "views": 3099,
    "alcance": 2538,
    "compart": 18,
    "formato": "reels",
@@ -365,8 +356,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2519,
-   "alcance": 1959,
+   "views": 2523,
+   "alcance": 1961,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -374,19 +365,28 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2465,
+   "views": 2467,
    "alcance": 1982,
    "compart": 90,
    "formato": "reels",
    "quando": "2026-12-07",
    "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
+  },
+  {
+   "views": 2384,
+   "alcance": 2088,
+   "compart": 9,
+   "formato": "reels",
+   "quando": "2026-12-08",
+   "link": "https://www.instagram.com/reel/DgsRp2JOyO7/",
+   "titulo": "O carro da CET só multa na segunda passagem? Em parte. Na Zona Azul de São Paulo, o carro "
   }
  ],
  "canais": {
-  "instagram": 1011,
+  "instagram": 1013,
   "comentario": 193,
-  "whatsapp": 730
+  "whatsapp": 733
  },
  "por_dia": [
   [
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   31
+   36
   ]
  ],
  "repositorio": 80,
- "total_publico": 1934
+ "total_publico": 1939
 }
