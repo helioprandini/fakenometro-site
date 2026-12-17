@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-17T04:46:33",
- "seguidores": 11512,
+ "atualizado_em": "2026-12-17T05:49:39",
+ "seguidores": 11518,
  "posts": 81,
  "t28": {
-  "views": 282503,
-  "accounts_engaged": 8245,
-  "total_interactions": 14706,
-  "profile_views": 8406,
-  "likes": 9561,
-  "comments": 532,
-  "shares": 2400,
-  "saves": 1961,
+  "views": 279524,
+  "accounts_engaged": 8065,
+  "total_interactions": 14351,
+  "profile_views": 8215,
+  "likes": 9333,
+  "comments": 511,
+  "shares": 2350,
+  "saves": 1911,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-19",
-   "valor": 2609
-  },
   {
    "dia": "2026-11-20",
    "valor": 2325
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 4243
+   "valor": 4291
+  },
+  {
+   "dia": "2026-12-17",
+   "valor": 119
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-19",
-   "valor": 191
-  },
   {
    "dia": "2026-11-20",
    "valor": 179
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-16",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-17",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -292,8 +292,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1079.6,
-   "views": 1700.5,
+   "alcance": 1080.1,
+   "views": 1701.4,
    "compart": 30.3,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 821.0,
-   "views": 1010.9,
+   "alcance": 822.1,
+   "views": 1012.8,
    "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
@@ -321,7 +321,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3240,
+   "views": 3241,
    "alcance": 2249,
    "compart": 16,
    "formato": "carrossel",
@@ -387,7 +387,7 @@
  "canais": {
   "instagram": 1016,
   "comentario": 193,
-  "whatsapp": 736
+  "whatsapp": 737
  },
  "por_dia": [
   [
@@ -624,9 +624,9 @@
   ],
   [
    "2026-12-17",
-   2
+   3
   ]
  ],
  "repositorio": 80,
- "total_publico": 1945
+ "total_publico": 1946
 }
