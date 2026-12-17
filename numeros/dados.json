@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-17T13:42:44",
- "seguidores": 11565,
+ "atualizado_em": "2026-12-17T14:47:09",
+ "seguidores": 11577,
  "posts": 82,
  "t28": {
-  "views": 282744,
-  "accounts_engaged": 8100,
-  "total_interactions": 14483,
-  "profile_views": 8277,
-  "likes": 9417,
+  "views": 283038,
+  "accounts_engaged": 8119,
+  "total_interactions": 14504,
+  "profile_views": 8283,
+  "likes": 9430,
   "comments": 514,
-  "shares": 2378,
-  "saves": 1926,
+  "shares": 2379,
+  "saves": 1933,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 1782
+   "valor": 2025
   }
  ],
  "seguidores_serie": [
@@ -292,8 +292,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1092.0,
-   "views": 1718.4,
+   "alcance": 1092.7,
+   "views": 1718.8,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 843.3,
-   "views": 1036.9,
+   "alcance": 848.0,
+   "views": 1042.4,
    "compart": 14.1,
    "salvos": 4.3,
    "seguidores": null,
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3263,
-   "alcance": 2270,
+   "views": 3267,
+   "alcance": 2276,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -331,7 +331,7 @@
   },
   {
    "views": 3182,
-   "alcance": 2216,
+   "alcance": 2219,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3116,
+   "views": 3117,
    "alcance": 2542,
    "compart": 18,
    "formato": "reels",
@@ -387,7 +387,7 @@
  "canais": {
   "instagram": 1018,
   "comentario": 195,
-  "whatsapp": 748
+  "whatsapp": 752
  },
  "por_dia": [
   [
@@ -624,9 +624,9 @@
   ],
   [
    "2026-12-17",
-   18
+   22
   ]
  ],
  "repositorio": 80,
- "total_publico": 1961
+ "total_publico": 1965
 }
