@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-17T11:04:05",
- "seguidores": 11553,
+ "atualizado_em": "2026-12-17T11:35:37",
+ "seguidores": 11557,
  "posts": 81,
  "t28": {
-  "views": 281924,
-  "accounts_engaged": 8085,
-  "total_interactions": 14441,
-  "profile_views": 8259,
-  "likes": 9392,
+  "views": 282172,
+  "accounts_engaged": 8089,
+  "total_interactions": 14452,
+  "profile_views": 8261,
+  "likes": 9393,
   "comments": 512,
-  "shares": 2367,
+  "shares": 2374,
   "saves": 1922,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 1347
+   "valor": 1460
   }
  ],
  "seguidores_serie": [
@@ -292,8 +292,8 @@
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1085.6,
-   "views": 1711.2,
+   "alcance": 1085.9,
+   "views": 1712.4,
    "compart": 30.3,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 852.0,
-   "views": 1051.0,
+   "alcance": 857.4,
+   "views": 1056.4,
    "compart": 13.9,
    "salvos": 4.3,
    "seguidores": null,
@@ -312,7 +312,7 @@
  ],
  "top": [
   {
-   "views": 5062,
+   "views": 5063,
    "alcance": 2880,
    "compart": 317,
    "formato": "carrossel",
@@ -321,8 +321,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3253,
-   "alcance": 2258,
+   "views": 3255,
+   "alcance": 2261,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -330,7 +330,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3179,
+   "views": 3180,
    "alcance": 2216,
    "compart": 18,
    "formato": "carrossel",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3114,
+   "views": 3115,
    "alcance": 2542,
    "compart": 18,
    "formato": "reels",
@@ -357,7 +357,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2528,
+   "views": 2535,
    "alcance": 1961,
    "compart": 23,
    "formato": "reels",
@@ -366,7 +366,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2475,
+   "views": 2476,
    "alcance": 1985,
    "compart": 90,
    "formato": "reels",
@@ -375,7 +375,7 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2390,
+   "views": 2391,
    "alcance": 2090,
    "compart": 9,
    "formato": "reels",
@@ -387,7 +387,7 @@
  "canais": {
   "instagram": 1016,
   "comentario": 194,
-  "whatsapp": 743
+  "whatsapp": 747
  },
  "por_dia": [
   [
@@ -624,9 +624,9 @@
   ],
   [
    "2026-12-17",
-   10
+   14
   ]
  ],
  "repositorio": 80,
- "total_publico": 1953
+ "total_publico": 1957
 }
