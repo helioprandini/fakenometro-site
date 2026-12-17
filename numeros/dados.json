@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-16T19:42:56",
- "seguidores": 11418,
+ "atualizado_em": "2026-12-16T20:46:59",
+ "seguidores": 11434,
  "posts": 80,
  "t28": {
-  "views": 278014,
-  "accounts_engaged": 8136,
-  "total_interactions": 14507,
-  "profile_views": 8308,
-  "likes": 9418,
+  "views": 278428,
+  "accounts_engaged": 8145,
+  "total_interactions": 14527,
+  "profile_views": 8318,
+  "likes": 9432,
   "comments": 528,
-  "shares": 2383,
-  "saves": 1932,
+  "shares": 2387,
+  "saves": 1934,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-16",
-   "valor": 2294
+   "valor": 2601
   }
  ],
  "seguidores_serie": [
@@ -285,14 +285,14 @@
   "2026-12-13": 9,
   "2026-12-14": 6,
   "2026-12-15": 2,
-  "2026-12-16": 7
+  "2026-12-16": 8
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 17,
-   "alcance": 1062.1,
-   "views": 1676.3,
+   "alcance": 1064.4,
+   "views": 1678.8,
    "compart": 30.2,
    "salvos": 5.2,
    "seguidores": 1.6,
@@ -301,8 +301,8 @@
   {
    "grupo": "reels",
    "posts": 33,
-   "alcance": 899.8,
-   "views": 1126.8,
+   "alcance": 900.4,
+   "views": 1127.8,
    "compart": 15.0,
    "salvos": 5.3,
    "seguidores": null,
@@ -338,7 +338,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3165,
+   "views": 3166,
    "alcance": 2210,
    "compart": 18,
    "formato": "carrossel",
@@ -347,9 +347,9 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3089,
-   "alcance": 2535,
-   "compart": 17,
+   "views": 3093,
+   "alcance": 2538,
+   "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
    "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
@@ -374,8 +374,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2463,
-   "alcance": 1980,
+   "views": 2465,
+   "alcance": 1982,
    "compart": 90,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -386,7 +386,7 @@
  "canais": {
   "instagram": 1011,
   "comentario": 193,
-  "whatsapp": 729
+  "whatsapp": 730
  },
  "por_dia": [
   [
@@ -619,9 +619,9 @@
   ],
   [
    "2026-12-16",
-   30
+   31
   ]
  ],
  "repositorio": 80,
- "total_publico": 1933
+ "total_publico": 1934
 }
