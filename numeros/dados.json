@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T14:03:00",
- "seguidores": 11716,
+ "atualizado_em": "2026-12-18T15:06:09",
+ "seguidores": 11720,
  "posts": 84,
  "t28": {
-  "views": 286034,
-  "accounts_engaged": 8171,
-  "total_interactions": 14560,
-  "profile_views": 8294,
-  "likes": 9478,
-  "comments": 517,
+  "views": 286368,
+  "accounts_engaged": 8176,
+  "total_interactions": 14571,
+  "profile_views": 8303,
+  "likes": 9483,
+  "comments": 519,
   "shares": 2421,
-  "saves": 1899,
+  "saves": 1903,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 2264
+   "valor": 2538
   }
  ],
  "seguidores_serie": [
@@ -294,7 +294,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 1097.8,
-   "views": 1728.8,
+   "views": 1728.9,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -303,8 +303,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 829.2,
-   "views": 1012.5,
+   "alcance": 829.4,
+   "views": 1012.8,
    "compart": 13.4,
    "salvos": 4.0,
    "seguidores": null,
@@ -376,7 +376,7 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2393,
+   "views": 2394,
    "alcance": 2090,
    "compart": 9,
    "formato": "reels",
@@ -386,7 +386,7 @@
   }
  ],
  "canais": {
-  "instagram": 1024,
+  "instagram": 1025,
   "comentario": 196,
   "whatsapp": 760
  },
@@ -629,9 +629,9 @@
   ],
   [
    "2026-12-18",
-   5
+   6
   ]
  ],
  "repositorio": 80,
- "total_publico": 1980
+ "total_publico": 1981
 }
