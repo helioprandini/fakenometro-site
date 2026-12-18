@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T06:03:12",
- "seguidores": 11650,
+ "atualizado_em": "2026-12-18T07:05:57",
+ "seguidores": 11665,
  "posts": 83,
  "t28": {
-  "views": 282676,
-  "accounts_engaged": 8091,
-  "total_interactions": 14369,
-  "profile_views": 8202,
-  "likes": 9337,
-  "comments": 509,
-  "shares": 2404,
-  "saves": 1880,
+  "views": 282917,
+  "accounts_engaged": 8102,
+  "total_interactions": 14393,
+  "profile_views": 8216,
+  "likes": 9350,
+  "comments": 511,
+  "shares": 2406,
+  "saves": 1881,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 50
+   "valor": 296
   }
  ],
  "seguidores_serie": [
@@ -293,7 +293,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 1095.6,
-   "views": 1723.8,
+   "views": 1723.9,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 835.1,
-   "views": 1017.5,
+   "alcance": 835.2,
+   "views": 1017.8,
    "compart": 13.6,
    "salvos": 4.1,
    "seguidores": null,
@@ -312,7 +312,7 @@
  ],
  "top": [
   {
-   "views": 5071,
+   "views": 5072,
    "alcance": 2888,
    "compart": 317,
    "formato": "carrossel",
@@ -321,7 +321,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3294,
+   "views": 3295,
    "alcance": 2291,
    "compart": 16,
    "formato": "carrossel",
@@ -330,7 +330,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3186,
+   "views": 3187,
    "alcance": 2225,
    "compart": 18,
    "formato": "carrossel",
@@ -339,7 +339,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3119,
+   "views": 3120,
    "alcance": 2545,
    "compart": 18,
    "formato": "reels",
