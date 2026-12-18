@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-18T05:00:31",
- "seguidores": 11646,
+ "atualizado_em": "2026-12-18T06:03:12",
+ "seguidores": 11650,
  "posts": 83,
  "t28": {
-  "views": 285408,
-  "accounts_engaged": 8206,
-  "total_interactions": 14705,
-  "profile_views": 8351,
-  "likes": 9564,
-  "comments": 520,
-  "shares": 2422,
-  "saves": 1948,
+  "views": 282676,
+  "accounts_engaged": 8091,
+  "total_interactions": 14369,
+  "profile_views": 8202,
+  "likes": 9337,
+  "comments": 509,
+  "shares": 2404,
+  "saves": 1880,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-20",
-   "valor": 2325
-  },
   {
    "dia": "2026-11-21",
    "valor": 3642
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 3714
+   "valor": 3732
+  },
+  {
+   "dia": "2026-12-18",
+   "valor": 50
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-20",
-   "valor": 179
-  },
   {
    "dia": "2026-11-21",
    "valor": 220
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-17",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-18",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -293,7 +293,7 @@
    "grupo": "carrossel",
    "posts": 16,
    "alcance": 1095.6,
-   "views": 1723.6,
+   "views": 1723.8,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -303,7 +303,7 @@
    "grupo": "reels",
    "posts": 34,
    "alcance": 835.1,
-   "views": 1017.4,
+   "views": 1017.5,
    "compart": 13.6,
    "salvos": 4.1,
    "seguidores": null,
@@ -321,7 +321,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3291,
+   "views": 3294,
    "alcance": 2291,
    "compart": 16,
    "formato": "carrossel",
