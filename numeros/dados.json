@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T17:44:53",
- "seguidores": 11748,
+ "atualizado_em": "2026-12-18T18:47:58",
+ "seguidores": 11754,
  "posts": 84,
  "t28": {
-  "views": 287511,
-  "accounts_engaged": 8216,
-  "total_interactions": 14653,
-  "profile_views": 8337,
-  "likes": 9538,
-  "comments": 523,
+  "views": 287897,
+  "accounts_engaged": 8228,
+  "total_interactions": 14669,
+  "profile_views": 8347,
+  "likes": 9548,
+  "comments": 525,
   "shares": 2432,
-  "saves": 1915,
+  "saves": 1918,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 3274
+   "valor": 3471
   }
  ],
  "seguidores_serie": [
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1099.6,
-   "views": 1731.9,
+   "alcance": 1099.9,
+   "views": 1732.2,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -303,9 +303,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 832.3,
-   "views": 1016.4,
-   "compart": 13.4,
+   "alcance": 833.0,
+   "views": 1017.2,
+   "compart": 13.5,
    "salvos": 4.0,
    "seguidores": null,
    "visitas_perfil": null
@@ -322,7 +322,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3321,
+   "views": 3322,
    "alcance": 2304,
    "compart": 16,
    "formato": "carrossel",
@@ -332,7 +332,7 @@
   },
   {
    "views": 3201,
-   "alcance": 2231,
+   "alcance": 2234,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -369,14 +369,14 @@
   {
    "views": 2482,
    "alcance": 1988,
-   "compart": 90,
+   "compart": 91,
    "formato": "reels",
    "quando": "2026-12-07",
    "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2396,
+   "views": 2397,
    "alcance": 1988,
    "compart": 23,
    "formato": "reels",
