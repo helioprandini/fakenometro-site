@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-17T23:46:01",
+ "atualizado_em": "2026-12-18T00:49:17",
  "seguidores": 11636,
  "posts": 83,
  "t28": {
-  "views": 285203,
+  "views": 285268,
   "accounts_engaged": 8206,
-  "total_interactions": 14683,
-  "profile_views": 8339,
-  "likes": 9546,
+  "total_interactions": 14688,
+  "profile_views": 8340,
+  "likes": 9551,
   "comments": 520,
   "shares": 2421,
   "saves": 1945,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 3555
+   "valor": 3601
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 834.0,
-   "views": 1016.2,
+   "alcance": 834.6,
+   "views": 1017.0,
    "compart": 13.6,
    "salvos": 4.1,
    "seguidores": null,
@@ -350,7 +350,7 @@
   {
    "views": 2615,
    "alcance": 1723,
-   "compart": 84,
+   "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
    "link": "https://www.instagram.com/reel/Dgc9dqGOAqM/",
