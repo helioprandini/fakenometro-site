@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T16:41:51",
- "seguidores": 11737,
+ "atualizado_em": "2026-12-18T17:44:53",
+ "seguidores": 11748,
  "posts": 84,
  "t28": {
-  "views": 287079,
-  "accounts_engaged": 8189,
-  "total_interactions": 14616,
-  "profile_views": 8329,
-  "likes": 9512,
-  "comments": 520,
-  "shares": 2431,
-  "saves": 1908,
+  "views": 287511,
+  "accounts_engaged": 8216,
+  "total_interactions": 14653,
+  "profile_views": 8337,
+  "likes": 9538,
+  "comments": 523,
+  "shares": 2432,
+  "saves": 1915,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 3054
+   "valor": 3274
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-17",
-   "valor": 0
+   "valor": 140
   },
   {
    "dia": "2026-12-18",
@@ -287,14 +287,14 @@
   "2026-12-15": 2,
   "2026-12-16": 10,
   "2026-12-17": 9,
-  "2026-12-18": 6
+  "2026-12-18": 7
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1099.3,
-   "views": 1731.2,
+   "alcance": 1099.6,
+   "views": 1731.9,
    "compart": 29.9,
    "salvos": 4.1,
    "seguidores": 1.6,
@@ -303,8 +303,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 831.5,
-   "views": 1015.3,
+   "alcance": 832.3,
+   "views": 1016.4,
    "compart": 13.4,
    "salvos": 4.0,
    "seguidores": null,
@@ -313,7 +313,7 @@
  ],
  "top": [
   {
-   "views": 5080,
+   "views": 5081,
    "alcance": 2888,
    "compart": 317,
    "formato": "carrossel",
@@ -322,8 +322,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3320,
-   "alcance": 2301,
+   "views": 3321,
+   "alcance": 2304,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -331,7 +331,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3197,
+   "views": 3201,
    "alcance": 2231,
    "compart": 18,
    "formato": "carrossel",
@@ -376,7 +376,7 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2395,
+   "views": 2396,
    "alcance": 1988,
    "compart": 23,
    "formato": "reels",
@@ -386,9 +386,9 @@
   }
  ],
  "canais": {
-  "instagram": 1025,
+  "instagram": 1026,
   "comentario": 196,
-  "whatsapp": 766
+  "whatsapp": 768
  },
  "por_dia": [
   [
@@ -629,9 +629,9 @@
   ],
   [
    "2026-12-18",
-   12
+   15
   ]
  ],
  "repositorio": 81,
- "total_publico": 1987
+ "total_publico": 1990
 }
