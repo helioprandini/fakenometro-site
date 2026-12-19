@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T12:57:45",
- "seguidores": 11876,
+ "atualizado_em": "2026-12-19T13:56:14",
+ "seguidores": 11879,
  "posts": 85,
  "t28": {
-  "views": 290451,
+  "views": 290841,
   "accounts_engaged": 8201,
-  "total_interactions": 14355,
-  "profile_views": 8481,
-  "likes": 9417,
+  "total_interactions": 14363,
+  "profile_views": 8504,
+  "likes": 9423,
   "comments": 511,
   "shares": 2277,
-  "saves": 1899,
+  "saves": 1900,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 2884
+   "valor": 3131
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 0
+   "valor": 177
   },
   {
    "dia": "2026-12-19",
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1130.5,
-   "views": 1773.7,
+   "alcance": 1131.7,
+   "views": 1775.3,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 876.7,
-   "views": 1075.5,
+   "alcance": 880.3,
+   "views": 1079.3,
    "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
@@ -314,8 +314,8 @@
  ],
  "top": [
   {
-   "views": 5098,
-   "alcance": 2900,
+   "views": 5101,
+   "alcance": 2904,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3334,
+   "views": 3340,
    "alcance": 2313,
    "compart": 16,
    "formato": "carrossel",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3217,
-   "alcance": 2249,
+   "views": 3219,
+   "alcance": 2252,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -341,7 +341,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3141,
+   "views": 3142,
    "alcance": 2577,
    "compart": 18,
    "formato": "reels",
@@ -350,8 +350,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2717,
-   "alcance": 2077,
+   "views": 2818,
+   "alcance": 2170,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -359,8 +359,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 2621,
-   "alcance": 1728,
+   "views": 2622,
+   "alcance": 1730,
    "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -368,8 +368,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2540,
-   "alcance": 1964,
+   "views": 2541,
+   "alcance": 1967,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -377,8 +377,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2494,
-   "alcance": 1998,
+   "views": 2495,
+   "alcance": 2001,
    "compart": 91,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -387,8 +387,8 @@
   }
  ],
  "canais": {
-  "instagram": 1034,
-  "comentario": 208,
+  "instagram": 1037,
+  "comentario": 209,
   "whatsapp": 779
  },
  "por_dia": [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   24
+   28
   ]
  ],
  "repositorio": 81,
- "total_publico": 2021
+ "total_publico": 2025
 }
