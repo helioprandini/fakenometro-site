@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-19T09:54:51",
- "seguidores": 11863,
+ "atualizado_em": "2026-12-19T10:39:05",
+ "seguidores": 11869,
  "posts": 85,
  "t28": {
-  "views": 289212,
-  "accounts_engaged": 8176,
-  "total_interactions": 14332,
-  "profile_views": 8411,
-  "likes": 9398,
+  "views": 289563,
+  "accounts_engaged": 8179,
+  "total_interactions": 14340,
+  "profile_views": 8429,
+  "likes": 9406,
   "comments": 511,
   "shares": 2277,
   "saves": 1895,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 1917
+   "valor": 2172
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1129.6,
-   "views": 1773.0,
+   "alcance": 1129.9,
+   "views": 1773.1,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 864.3,
-   "views": 1060.9,
+   "alcance": 867.1,
+   "views": 1065.6,
    "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
@@ -314,7 +314,7 @@
  ],
  "top": [
   {
-   "views": 5095,
+   "views": 5096,
    "alcance": 2896,
    "compart": 317,
    "formato": "carrossel",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3215,
-   "alcance": 2243,
+   "views": 3216,
+   "alcance": 2246,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -341,7 +341,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3138,
+   "views": 3140,
    "alcance": 2573,
    "compart": 18,
    "formato": "reels",
@@ -368,7 +368,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2491,
+   "views": 2493,
    "alcance": 1995,
    "compart": 91,
    "formato": "reels",
@@ -377,7 +377,7 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2417,
+   "views": 2419,
    "alcance": 2001,
    "compart": 23,
    "formato": "reels",
@@ -387,9 +387,9 @@
   }
  ],
  "canais": {
-  "instagram": 1031,
+  "instagram": 1033,
   "comentario": 197,
-  "whatsapp": 777
+  "whatsapp": 778
  },
  "por_dia": [
   [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   8
+   11
   ]
  ],
  "repositorio": 81,
- "total_publico": 2005
+ "total_publico": 2008
 }
