@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-18T22:49:28",
- "seguidores": 11794,
+ "atualizado_em": "2026-12-18T23:51:26",
+ "seguidores": 11807,
  "posts": 85,
  "t28": {
-  "views": 289672,
-  "accounts_engaged": 8271,
-  "total_interactions": 14782,
-  "profile_views": 8418,
-  "likes": 9612,
-  "comments": 533,
-  "shares": 2450,
-  "saves": 1936,
+  "views": 290892,
+  "accounts_engaged": 8304,
+  "total_interactions": 14837,
+  "profile_views": 8455,
+  "likes": 9638,
+  "comments": 537,
+  "shares": 2466,
+  "saves": 1943,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 4478
+   "valor": 5307
   }
  ],
  "seguidores_serie": [
@@ -293,8 +293,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1126.9,
-   "views": 1769.8,
+   "alcance": 1127.3,
+   "views": 1770.3,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -303,9 +303,9 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 820.0,
-   "views": 1006.5,
-   "compart": 13.1,
+   "alcance": 831.2,
+   "views": 1021.8,
+   "compart": 13.2,
    "salvos": 3.9,
    "seguidores": null,
    "visitas_perfil": null
@@ -322,7 +322,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3326,
+   "views": 3327,
    "alcance": 2304,
    "compart": 16,
    "formato": "carrossel",
@@ -331,8 +331,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3206,
-   "alcance": 2234,
+   "views": 3207,
+   "alcance": 2237,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -340,8 +340,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3132,
-   "alcance": 2563,
+   "views": 3133,
+   "alcance": 2566,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -358,7 +358,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2539,
+   "views": 2540,
    "alcance": 1961,
    "compart": 23,
    "formato": "reels",
@@ -376,8 +376,8 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2401,
-   "alcance": 1988,
+   "views": 2408,
+   "alcance": 1990,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -387,7 +387,7 @@
  ],
  "canais": {
   "instagram": 1028,
-  "comentario": 196,
+  "comentario": 197,
   "whatsapp": 772
  },
  "por_dia": [
@@ -629,9 +629,9 @@
   ],
   [
    "2026-12-18",
-   21
+   22
   ]
  ],
  "repositorio": 81,
- "total_publico": 1996
+ "total_publico": 1997
 }
