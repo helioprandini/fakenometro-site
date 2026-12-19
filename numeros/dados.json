@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T18:38:11",
- "seguidores": 11888,
+ "atualizado_em": "2026-12-19T19:41:09",
+ "seguidores": 11889,
  "posts": 86,
  "t28": {
-  "views": 292384,
+  "views": 292801,
   "accounts_engaged": 8207,
-  "total_interactions": 14388,
-  "profile_views": 8589,
-  "likes": 9439,
-  "comments": 511,
+  "total_interactions": 14399,
+  "profile_views": 8602,
+  "likes": 9446,
+  "comments": 512,
   "shares": 2278,
-  "saves": 1905,
+  "saves": 1907,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 4315
+   "valor": 4541
   }
  ],
  "seguidores_serie": [
@@ -295,7 +295,7 @@
    "grupo": "carrossel",
    "posts": 15,
    "alcance": 1133.7,
-   "views": 1778.2,
+   "views": 1778.3,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,23 +304,32 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 872.3,
-   "views": 1074.5,
+   "alcance": 877.3,
+   "views": 1080.4,
    "compart": 13.3,
-   "salvos": 4.0,
+   "salvos": 4.1,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5112,
+   "views": 5113,
    "alcance": 2912,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
    "link": "https://www.instagram.com/p/DgFt5AwlqNp/",
    "titulo": "O que é o fakenometro?"
+  },
+  {
+   "views": 3402,
+   "alcance": 2573,
+   "compart": 3,
+   "formato": "reels",
+   "quando": "2026-12-19",
+   "link": "https://www.instagram.com/reel/DhG_edohtG5/",
+   "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
    "views": 3342,
@@ -332,16 +341,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3296,
-   "alcance": 2497,
-   "compart": 3,
-   "formato": "reels",
-   "quando": "2026-12-19",
-   "link": "https://www.instagram.com/reel/DhG_edohtG5/",
-   "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
-  },
-  {
-   "views": 3223,
+   "views": 3224,
    "alcance": 2261,
    "compart": 18,
    "formato": "carrossel",
@@ -377,7 +377,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2496,
+   "views": 2497,
    "alcance": 2001,
    "compart": 91,
    "formato": "reels",
