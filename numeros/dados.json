@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T05:36:54",
- "seguidores": 11824,
+ "atualizado_em": "2026-12-19T06:39:35",
+ "seguidores": 11833,
  "posts": 85,
  "t28": {
-  "views": 286841,
-  "accounts_engaged": 8159,
-  "total_interactions": 14276,
-  "profile_views": 8281,
-  "likes": 9357,
-  "comments": 508,
+  "views": 287309,
+  "accounts_engaged": 8160,
+  "total_interactions": 14290,
+  "profile_views": 8321,
+  "likes": 9367,
+  "comments": 509,
   "shares": 2273,
-  "saves": 1887,
+  "saves": 1889,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 47
+   "valor": 402
   }
  ],
  "seguidores_serie": [
@@ -288,14 +288,14 @@
   "2026-12-16": 10,
   "2026-12-17": 9,
   "2026-12-18": 8,
-  "2026-12-19": 2
+  "2026-12-19": 4
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1127.6,
-   "views": 1770.8,
+   "alcance": 1128.0,
+   "views": 1772.0,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 845.9,
-   "views": 1036.3,
+   "alcance": 848.2,
+   "views": 1039.9,
    "compart": 13.2,
    "salvos": 4.0,
    "seguidores": null,
@@ -314,7 +314,7 @@
  ],
  "top": [
   {
-   "views": 5089,
+   "views": 5093,
    "alcance": 2892,
    "compart": 317,
    "formato": "carrossel",
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3328,
+   "views": 3330,
    "alcance": 2307,
    "compart": 16,
    "formato": "carrossel",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3209,
-   "alcance": 2237,
+   "views": 3213,
+   "alcance": 2240,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -341,8 +341,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3134,
-   "alcance": 2566,
+   "views": 3136,
+   "alcance": 2570,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -368,7 +368,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2489,
+   "views": 2491,
    "alcance": 1995,
    "compart": 91,
    "formato": "reels",
@@ -377,8 +377,8 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2413,
-   "alcance": 1995,
+   "views": 2414,
+   "alcance": 1998,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -389,7 +389,7 @@
  "canais": {
   "instagram": 1028,
   "comentario": 197,
-  "whatsapp": 773
+  "whatsapp": 775
  },
  "por_dia": [
   [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   1
+   3
   ]
  ],
  "repositorio": 81,
- "total_publico": 1998
+ "total_publico": 2000
 }
