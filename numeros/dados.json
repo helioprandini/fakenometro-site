@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-19T04:02:43",
- "seguidores": 11816,
+ "atualizado_em": "2026-12-19T05:05:33",
+ "seguidores": 11822,
  "posts": 85,
  "t28": {
-  "views": 292551,
-  "accounts_engaged": 8339,
-  "total_interactions": 14895,
-  "profile_views": 8526,
-  "likes": 9675,
-  "comments": 539,
-  "shares": 2469,
-  "saves": 1957,
+  "views": 286746,
+  "accounts_engaged": 8148,
+  "total_interactions": 14269,
+  "profile_views": 8277,
+  "likes": 9353,
+  "comments": 508,
+  "shares": 2273,
+  "saves": 1885,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-21",
-   "valor": 3642
-  },
   {
    "dia": "2026-11-22",
    "valor": 1267
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-18",
-   "valor": 6203
+   "valor": 6323
+  },
+  {
+   "dia": "2026-12-19",
+   "valor": 0
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-21",
-   "valor": 220
-  },
   {
    "dia": "2026-11-22",
    "valor": 24
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-18",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-19",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -287,14 +287,15 @@
   "2026-12-15": 2,
   "2026-12-16": 10,
   "2026-12-17": 9,
-  "2026-12-18": 8
+  "2026-12-18": 8,
+  "2026-12-19": 1
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 15,
    "alcance": 1127.6,
-   "views": 1770.7,
+   "views": 1770.8,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -303,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 844.5,
-   "views": 1034.3,
+   "alcance": 845.4,
+   "views": 1035.6,
    "compart": 13.2,
    "salvos": 4.0,
    "seguidores": null,
@@ -367,7 +368,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2488,
+   "views": 2489,
    "alcance": 1995,
    "compart": 91,
    "formato": "reels",
