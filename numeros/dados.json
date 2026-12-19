@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T06:39:35",
- "seguidores": 11833,
+ "atualizado_em": "2026-12-19T07:42:27",
+ "seguidores": 11847,
  "posts": 85,
  "t28": {
-  "views": 287309,
-  "accounts_engaged": 8160,
-  "total_interactions": 14290,
-  "profile_views": 8321,
-  "likes": 9367,
-  "comments": 509,
-  "shares": 2273,
-  "saves": 1889,
+  "views": 287950,
+  "accounts_engaged": 8171,
+  "total_interactions": 14316,
+  "profile_views": 8351,
+  "likes": 9386,
+  "comments": 511,
+  "shares": 2276,
+  "saves": 1892,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 402
+   "valor": 996
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1128.0,
-   "views": 1772.0,
+   "alcance": 1129.5,
+   "views": 1772.6,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,9 +304,9 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 848.2,
-   "views": 1039.9,
-   "compart": 13.2,
+   "alcance": 852.3,
+   "views": 1044.5,
+   "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
    "visitas_perfil": null
@@ -314,8 +314,8 @@
  ],
  "top": [
   {
-   "views": 5093,
-   "alcance": 2892,
+   "views": 5095,
+   "alcance": 2896,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -323,8 +323,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3330,
-   "alcance": 2307,
+   "views": 3331,
+   "alcance": 2313,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3213,
-   "alcance": 2240,
+   "views": 3215,
+   "alcance": 2243,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -341,8 +341,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3136,
-   "alcance": 2570,
+   "views": 3138,
+   "alcance": 2573,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -377,8 +377,8 @@
    "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   },
   {
-   "views": 2414,
-   "alcance": 1998,
+   "views": 2416,
+   "alcance": 2001,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-16",
