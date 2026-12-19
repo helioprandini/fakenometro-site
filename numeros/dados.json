@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T13:56:14",
- "seguidores": 11879,
+ "atualizado_em": "2026-12-19T14:56:41",
+ "seguidores": 11880,
  "posts": 85,
  "t28": {
-  "views": 290841,
-  "accounts_engaged": 8201,
-  "total_interactions": 14363,
-  "profile_views": 8504,
-  "likes": 9423,
+  "views": 291234,
+  "accounts_engaged": 8203,
+  "total_interactions": 14369,
+  "profile_views": 8531,
+  "likes": 9426,
   "comments": 511,
   "shares": 2277,
-  "saves": 1900,
+  "saves": 1901,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 3131
+   "valor": 3412
   }
  ],
  "seguidores_serie": [
@@ -294,18 +294,18 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1131.7,
-   "views": 1775.3,
+   "alcance": 1132.6,
+   "views": 1776.7,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
-   "visitas_perfil": 8.4
+   "visitas_perfil": 8.5
   },
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 880.3,
-   "views": 1079.3,
+   "alcance": 883.0,
+   "views": 1082.9,
    "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
@@ -314,8 +314,8 @@
  ],
  "top": [
   {
-   "views": 5101,
-   "alcance": 2904,
+   "views": 5104,
+   "alcance": 2908,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3219,
-   "alcance": 2252,
+   "views": 3221,
+   "alcance": 2255,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -341,8 +341,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3142,
-   "alcance": 2577,
+   "views": 3143,
+   "alcance": 2580,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -350,8 +350,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2818,
-   "alcance": 2170,
+   "views": 2910,
+   "alcance": 2237,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -359,7 +359,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 2622,
+   "views": 2623,
    "alcance": 1730,
    "compart": 85,
    "formato": "reels",
@@ -368,7 +368,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2541,
+   "views": 2542,
    "alcance": 1967,
    "compart": 23,
    "formato": "reels",
@@ -377,7 +377,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2495,
+   "views": 2496,
    "alcance": 2001,
    "compart": 91,
    "formato": "reels",
@@ -387,8 +387,8 @@
   }
  ],
  "canais": {
-  "instagram": 1037,
-  "comentario": 209,
+  "instagram": 1038,
+  "comentario": 210,
   "whatsapp": 779
  },
  "por_dia": [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   28
+   30
   ]
  ],
  "repositorio": 81,
- "total_publico": 2025
+ "total_publico": 2027
 }
