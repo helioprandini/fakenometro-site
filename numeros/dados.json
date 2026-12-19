@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T18:06:32",
- "seguidores": 11887,
+ "atualizado_em": "2026-12-19T18:38:11",
+ "seguidores": 11888,
  "posts": 86,
  "t28": {
-  "views": 292243,
+  "views": 292384,
   "accounts_engaged": 8207,
-  "total_interactions": 14384,
-  "profile_views": 8584,
-  "likes": 9438,
+  "total_interactions": 14388,
+  "profile_views": 8589,
+  "likes": 9439,
   "comments": 511,
-  "shares": 2277,
-  "saves": 1903,
+  "shares": 2278,
+  "saves": 1905,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 4211
+   "valor": 4315
   }
  ],
  "seguidores_serie": [
@@ -295,7 +295,7 @@
    "grupo": "carrossel",
    "posts": 15,
    "alcance": 1133.7,
-   "views": 1778.1,
+   "views": 1778.2,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 871.2,
-   "views": 1071.6,
+   "alcance": 872.3,
+   "views": 1074.5,
    "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3340,
+   "views": 3342,
    "alcance": 2313,
    "compart": 16,
    "formato": "carrossel",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3248,
-   "alcance": 2474,
+   "views": 3296,
+   "alcance": 2497,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -389,7 +389,7 @@
  "canais": {
   "instagram": 1039,
   "comentario": 210,
-  "whatsapp": 782
+  "whatsapp": 784
  },
  "por_dia": [
   [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   34
+   36
   ]
  ],
  "repositorio": 81,
- "total_publico": 2031
+ "total_publico": 2033
 }
