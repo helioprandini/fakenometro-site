@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T11:54:41",
- "seguidores": 11874,
+ "atualizado_em": "2026-12-19T12:57:45",
+ "seguidores": 11876,
  "posts": 85,
  "t28": {
-  "views": 290074,
-  "accounts_engaged": 8196,
-  "total_interactions": 14347,
-  "profile_views": 8459,
-  "likes": 9412,
+  "views": 290451,
+  "accounts_engaged": 8201,
+  "total_interactions": 14355,
+  "profile_views": 8481,
+  "likes": 9417,
   "comments": 511,
   "shares": 2277,
-  "saves": 1896,
+  "saves": 1899,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 2584
+   "valor": 2884
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1130.0,
-   "views": 1773.5,
+   "alcance": 1130.5,
+   "views": 1773.7,
    "compart": 31.7,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 873.1,
-   "views": 1071.5,
+   "alcance": 876.7,
+   "views": 1075.5,
    "compart": 13.3,
    "salvos": 4.0,
    "seguidores": null,
@@ -314,8 +314,8 @@
  ],
  "top": [
   {
-   "views": 5096,
-   "alcance": 2896,
+   "views": 5098,
+   "alcance": 2900,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -332,8 +332,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3216,
-   "alcance": 2246,
+   "views": 3217,
+   "alcance": 2249,
    "compart": 18,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -350,6 +350,15 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
+   "views": 2717,
+   "alcance": 2077,
+   "compart": 3,
+   "formato": "reels",
+   "quando": "2026-12-19",
+   "link": "https://www.instagram.com/reel/DhG_edohtG5/",
+   "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
+  },
+  {
    "views": 2621,
    "alcance": 1728,
    "compart": 85,
@@ -357,15 +366,6 @@
    "quando": "2026-12-02",
    "link": "https://www.instagram.com/reel/Dgc9dqGOAqM/",
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
-  },
-  {
-   "views": 2587,
-   "alcance": 1956,
-   "compart": 3,
-   "formato": "reels",
-   "quando": "2026-12-19",
-   "link": "https://www.instagram.com/reel/DhG_edohtG5/",
-   "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
    "views": 2540,
@@ -387,9 +387,9 @@
   }
  ],
  "canais": {
-  "instagram": 1033,
-  "comentario": 197,
-  "whatsapp": 778
+  "instagram": 1034,
+  "comentario": 208,
+  "whatsapp": 779
  },
  "por_dia": [
   [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   11
+   24
   ]
  ],
  "repositorio": 81,
- "total_publico": 2008
+ "total_publico": 2021
 }
