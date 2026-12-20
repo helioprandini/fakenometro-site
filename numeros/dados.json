@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-20T07:44:42",
- "seguidores": 11917,
+ "atualizado_em": "2026-12-20T08:48:43",
+ "seguidores": 11922,
  "posts": 86,
  "t28": {
-  "views": 292028,
+  "views": 292273,
   "accounts_engaged": 8223,
-  "total_interactions": 14312,
-  "profile_views": 8681,
-  "likes": 9372,
-  "comments": 512,
+  "total_interactions": 14319,
+  "profile_views": 8705,
+  "likes": 9376,
+  "comments": 513,
   "shares": 2256,
-  "saves": 1919,
+  "saves": 1921,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 309
+   "valor": 512
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1135.9,
-   "views": 1781.4,
+   "alcance": 1136.3,
+   "views": 1781.6,
    "compart": 31.9,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 887.9,
-   "views": 1093.5,
+   "alcance": 888.5,
+   "views": 1094.5,
    "compart": 13.3,
    "salvos": 4.1,
    "seguidores": null,
@@ -314,8 +314,8 @@
  ],
  "top": [
   {
-   "views": 5117,
-   "alcance": 2917,
+   "views": 5118,
+   "alcance": 2921,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -323,8 +323,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3645,
-   "alcance": 2772,
+   "views": 3651,
+   "alcance": 2776,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -350,8 +350,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3151,
-   "alcance": 2584,
+   "views": 3152,
+   "alcance": 2587,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -377,7 +377,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2499,
+   "views": 2501,
    "alcance": 2006,
    "compart": 91,
    "formato": "reels",
@@ -387,9 +387,9 @@
   }
  ],
  "canais": {
-  "instagram": 1042,
+  "instagram": 1043,
   "comentario": 211,
-  "whatsapp": 788
+  "whatsapp": 790
  },
  "por_dia": [
   [
@@ -638,9 +638,9 @@
   ],
   [
    "2026-12-20",
-   1
+   4
   ]
  ],
  "repositorio": 84,
- "total_publico": 2041
+ "total_publico": 2044
 }
