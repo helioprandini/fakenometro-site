@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-20T09:51:35",
- "seguidores": 11927,
+ "atualizado_em": "2026-12-20T10:54:29",
+ "seguidores": 11929,
  "posts": 86,
  "t28": {
-  "views": 292552,
+  "views": 292829,
   "accounts_engaged": 8229,
-  "total_interactions": 14335,
-  "profile_views": 8722,
-  "likes": 9387,
+  "total_interactions": 14342,
+  "profile_views": 8737,
+  "likes": 9393,
   "comments": 515,
   "shares": 2256,
-  "saves": 1924,
+  "saves": 1925,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 709
+   "valor": 940
   }
  ],
  "seguidores_serie": [
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 889.2,
-   "views": 1095.2,
+   "alcance": 889.4,
+   "views": 1095.8,
    "compart": 13.3,
    "salvos": 4.1,
    "seguidores": null,
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3660,
+   "views": 3664,
    "alcance": 2776,
    "compart": 3,
    "formato": "reels",
@@ -332,7 +332,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3352,
+   "views": 3353,
    "alcance": 2316,
    "compart": 16,
    "formato": "carrossel",
@@ -350,7 +350,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3152,
+   "views": 3153,
    "alcance": 2587,
    "compart": 18,
    "formato": "reels",
@@ -377,8 +377,8 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2501,
-   "alcance": 2009,
+   "views": 2502,
+   "alcance": 2011,
    "compart": 91,
    "formato": "reels",
    "quando": "2026-12-07",
@@ -389,7 +389,7 @@
  "canais": {
   "instagram": 1043,
   "comentario": 211,
-  "whatsapp": 791
+  "whatsapp": 793
  },
  "por_dia": [
   [
@@ -638,9 +638,9 @@
   ],
   [
    "2026-12-20",
-   5
+   7
   ]
  ],
  "repositorio": 84,
- "total_publico": 2045
+ "total_publico": 2047
 }
