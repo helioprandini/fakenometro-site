@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-20T14:35:58",
- "seguidores": 11936,
+ "atualizado_em": "2026-12-20T15:39:06",
+ "seguidores": 11937,
  "posts": 87,
  "t28": {
-  "views": 294367,
-  "accounts_engaged": 8251,
-  "total_interactions": 14371,
-  "profile_views": 8796,
-  "likes": 9406,
+  "views": 294902,
+  "accounts_engaged": 8269,
+  "total_interactions": 14383,
+  "profile_views": 8812,
+  "likes": 9416,
   "comments": 517,
   "shares": 2261,
-  "saves": 1934,
+  "saves": 1937,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 1941
+   "valor": 2240
   }
  ],
  "seguidores_serie": [
@@ -294,9 +294,9 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1080.3,
-   "views": 1708.9,
-   "compart": 29.9,
+   "alcance": 1090.8,
+   "views": 1733.2,
+   "compart": 30.1,
    "salvos": 3.8,
    "seguidores": 1.6,
    "visitas_perfil": 8.1
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 857.8,
-   "views": 1062.9,
+   "alcance": 858.3,
+   "views": 1063.3,
    "compart": 13.6,
    "salvos": 4.2,
    "seguidores": null,
@@ -314,7 +314,7 @@
  ],
  "top": [
   {
-   "views": 5124,
+   "views": 5125,
    "alcance": 2925,
    "compart": 317,
    "formato": "carrossel",
@@ -323,8 +323,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3675,
-   "alcance": 2784,
+   "views": 3682,
+   "alcance": 2792,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -341,7 +341,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3232,
+   "views": 3233,
    "alcance": 2267,
    "compart": 22,
    "formato": "carrossel",
@@ -389,7 +389,7 @@
  "canais": {
   "instagram": 1047,
   "comentario": 211,
-  "whatsapp": 794
+  "whatsapp": 795
  },
  "por_dia": [
   [
@@ -638,9 +638,9 @@
   ],
   [
    "2026-12-20",
-   12
+   13
   ]
  ],
  "repositorio": 84,
- "total_publico": 2052
+ "total_publico": 2053
 }
