@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-19T22:51:11",
- "seguidores": 11901,
+ "atualizado_em": "2026-12-19T23:54:04",
+ "seguidores": 11906,
  "posts": 86,
  "t28": {
-  "views": 294040,
-  "accounts_engaged": 8232,
-  "total_interactions": 14441,
-  "profile_views": 8660,
-  "likes": 9466,
+  "views": 294239,
+  "accounts_engaged": 8249,
+  "total_interactions": 14448,
+  "profile_views": 8672,
+  "likes": 9469,
   "comments": 515,
   "shares": 2282,
-  "saves": 1922,
+  "saves": 1926,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-19",
-   "valor": 5684
+   "valor": 5860
   }
  ],
  "seguidores_serie": [
@@ -295,7 +295,7 @@
    "grupo": "carrossel",
    "posts": 15,
    "alcance": 1134.3,
-   "views": 1779.6,
+   "views": 1779.9,
    "compart": 31.9,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 885.9,
-   "views": 1090.0,
+   "alcance": 886.2,
+   "views": 1090.8,
    "compart": 13.3,
    "salvos": 4.1,
    "seguidores": null,
@@ -314,7 +314,7 @@
  ],
  "top": [
   {
-   "views": 5115,
+   "views": 5116,
    "alcance": 2912,
    "compart": 317,
    "formato": "carrossel",
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3611,
+   "views": 3621,
    "alcance": 2765,
    "compart": 3,
    "formato": "reels",
@@ -332,7 +332,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3346,
+   "views": 3349,
    "alcance": 2313,
    "compart": 16,
    "formato": "carrossel",
@@ -341,7 +341,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3225,
+   "views": 3226,
    "alcance": 2261,
    "compart": 22,
    "formato": "carrossel",
@@ -389,7 +389,7 @@
  "canais": {
   "instagram": 1042,
   "comentario": 211,
-  "whatsapp": 786
+  "whatsapp": 787
  },
  "por_dia": [
   [
@@ -634,9 +634,9 @@
   ],
   [
    "2026-12-19",
-   42
+   43
   ]
  ],
- "repositorio": 83,
- "total_publico": 2039
+ "repositorio": 84,
+ "total_publico": 2040
 }
