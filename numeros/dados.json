@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-20T17:50:09",
- "seguidores": 11943,
- "posts": 87,
+ "atualizado_em": "2026-12-20T18:44:40",
+ "seguidores": 11946,
+ "posts": 88,
  "t28": {
-  "views": 295948,
+  "views": 296441,
   "accounts_engaged": 8274,
-  "total_interactions": 14398,
-  "profile_views": 8837,
-  "likes": 9424,
+  "total_interactions": 14403,
+  "profile_views": 8848,
+  "likes": 9429,
   "comments": 517,
   "shares": 2262,
   "saves": 1941,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 2835
+   "valor": 3081
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1105.2,
-   "views": 1769.3,
+   "alcance": 1112.4,
+   "views": 1783.4,
    "compart": 30.1,
    "salvos": 3.9,
    "seguidores": 1.6,
@@ -304,9 +304,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 859.4,
-   "views": 1064.9,
-   "compart": 13.6,
+   "alcance": 849.6,
+   "views": 1053.3,
+   "compart": 13.1,
    "salvos": 4.2,
    "seguidores": null,
    "visitas_perfil": null
@@ -314,7 +314,7 @@
  ],
  "top": [
   {
-   "views": 5131,
+   "views": 5132,
    "alcance": 2929,
    "compart": 317,
    "formato": "carrossel",
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3689,
+   "views": 3695,
    "alcance": 2796,
    "compart": 3,
    "formato": "reels",
@@ -333,7 +333,7 @@
   },
   {
    "views": 3361,
-   "alcance": 2319,
+   "alcance": 2322,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -342,7 +342,7 @@
   },
   {
    "views": 3241,
-   "alcance": 2270,
+   "alcance": 2273,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -351,7 +351,7 @@
   },
   {
    "views": 3154,
-   "alcance": 2587,
+   "alcance": 2591,
    "compart": 18,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -387,8 +387,8 @@
   }
  ],
  "canais": {
-  "instagram": 1048,
-  "comentario": 211,
+  "instagram": 1049,
+  "comentario": 212,
   "whatsapp": 796
  },
  "por_dia": [
@@ -638,9 +638,9 @@
   ],
   [
    "2026-12-20",
-   15
+   17
   ]
  ],
  "repositorio": 84,
- "total_publico": 2055
+ "total_publico": 2057
 }
