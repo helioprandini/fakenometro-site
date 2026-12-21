@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T19:05:26",
- "seguidores": 12143,
+ "atualizado_em": "2026-12-21T19:37:01",
+ "seguidores": 12155,
  "posts": 90,
  "t28": {
-  "views": 298217,
-  "accounts_engaged": 8343,
-  "total_interactions": 14281,
-  "profile_views": 9076,
-  "likes": 9470,
+  "views": 298315,
+  "accounts_engaged": 8348,
+  "total_interactions": 14295,
+  "profile_views": 9080,
+  "likes": 9483,
   "comments": 523,
   "shares": 2056,
-  "saves": 1974,
+  "saves": 1975,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 5340
+   "valor": 5387
   }
  ],
  "seguidores_serie": [
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1184.4,
-   "views": 1928.5,
+   "alcance": 1184.8,
+   "views": 1928.8,
    "compart": 31.8,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -305,8 +305,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 821.5,
-   "views": 1020.5,
+   "alcance": 822.0,
+   "views": 1020.9,
    "compart": 12.6,
    "salvos": 4.0,
    "seguidores": null,
@@ -315,7 +315,7 @@
  ],
  "top": [
   {
-   "views": 5162,
+   "views": 5164,
    "alcance": 2950,
    "compart": 317,
    "formato": "carrossel",
@@ -343,7 +343,7 @@
   },
   {
    "views": 3419,
-   "alcance": 2360,
+   "alcance": 2363,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -351,8 +351,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3278,
-   "alcance": 2298,
+   "views": 3280,
+   "alcance": 2301,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -388,9 +388,9 @@
   }
  ],
  "canais": {
-  "instagram": 1067,
+  "instagram": 1068,
   "comentario": 212,
-  "whatsapp": 809
+  "whatsapp": 811
  },
  "por_dia": [
   [
@@ -643,9 +643,9 @@
   ],
   [
    "2026-12-21",
-   30
+   33
   ]
  ],
  "repositorio": 85,
- "total_publico": 2088
+ "total_publico": 2091
 }
