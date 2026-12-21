@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T13:52:33",
- "seguidores": 12062,
+ "atualizado_em": "2026-12-21T14:55:39",
+ "seguidores": 12087,
  "posts": 89,
  "t28": {
-  "views": 294786,
-  "accounts_engaged": 8252,
-  "total_interactions": 14134,
-  "profile_views": 8961,
-  "likes": 9362,
-  "comments": 516,
+  "views": 295794,
+  "accounts_engaged": 8284,
+  "total_interactions": 14180,
+  "profile_views": 8990,
+  "likes": 9396,
+  "comments": 520,
   "shares": 2056,
-  "saves": 1948,
+  "saves": 1954,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 3230
+   "valor": 3751
   }
  ],
  "seguidores_serie": [
@@ -289,14 +289,14 @@
   "2026-12-17": 9,
   "2026-12-18": 8,
   "2026-12-19": 4,
-  "2026-12-21": 2
+  "2026-12-21": 3
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1159.0,
-   "views": 1896.7,
+   "alcance": 1160.9,
+   "views": 1898.4,
    "compart": 30.4,
    "salvos": 4.1,
    "seguidores": 1.8,
@@ -305,8 +305,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 840.9,
-   "views": 1044.3,
+   "alcance": 842.1,
+   "views": 1046.2,
    "compart": 13.0,
    "salvos": 4.1,
    "seguidores": null,
@@ -315,7 +315,7 @@
  ],
  "top": [
   {
-   "views": 5157,
+   "views": 5158,
    "alcance": 2946,
    "compart": 317,
    "formato": "carrossel",
@@ -324,7 +324,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3769,
+   "views": 3777,
    "alcance": 2811,
    "compart": 3,
    "formato": "reels",
@@ -333,8 +333,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3445,
-   "alcance": 1404,
+   "views": 3454,
+   "alcance": 1420,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -342,8 +342,8 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3386,
-   "alcance": 2328,
+   "views": 3393,
+   "alcance": 2335,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -352,7 +352,7 @@
   },
   {
    "views": 3271,
-   "alcance": 2285,
+   "alcance": 2288,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -360,7 +360,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3167,
+   "views": 3168,
    "alcance": 2594,
    "compart": 19,
    "formato": "reels",
@@ -369,7 +369,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2627,
+   "views": 2628,
    "alcance": 1735,
    "compart": 85,
    "formato": "reels",
