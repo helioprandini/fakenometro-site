@@ -619,6 +619,7 @@ function cartaoCom(c){
     ${blocoAmao(c.etapa === "respondida" ? "O que o robô respondeu" : "Resposta preparada", c.resposta)}
     ${blocoAmao("Resposta que o Instagram recusou", c.recusada)}
     ${c.etapa === "respondida" && !c.resposta ? '<div class="sub" style="margin-top:8px">Texto da resposta não guardado (anterior a este registro).</div>' : ""}
+    ${c.link_comentario ? `<div class="acoes" style="margin-top:10px"><a class="b-feito" style="display:block;text-align:center;text-decoration:none;padding:10px 12px;border-radius:10px" href="${esc(c.link_comentario)}" target="_blank" rel="noopener">Abrir no comentário</a></div>` : ""}
     ${c.post ? `<div class="sub" style="margin-top:8px"><a href="${esc(c.post)}" target="_blank" rel="noopener">Abrir o post</a></div>` : ""}
     ${c.voto ? `<div class="sub" style="margin-top:8px;font-weight:700">${esc(c.voto.por)} marcou: ${esc(c.voto.voto)}${c.voto.tipo ? " (" + esc(c.voto.tipo) + ")" : ""}</div>` : ""}
     ${votar}</div>`;
