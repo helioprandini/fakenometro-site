@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-20T21:53:32",
- "seguidores": 11951,
+ "atualizado_em": "2026-12-20T22:57:09",
+ "seguidores": 11953,
  "posts": 88,
  "t28": {
-  "views": 297730,
+  "views": 298259,
   "accounts_engaged": 8277,
-  "total_interactions": 14429,
-  "profile_views": 8908,
-  "likes": 9448,
+  "total_interactions": 14437,
+  "profile_views": 8935,
+  "likes": 9453,
   "comments": 517,
-  "shares": 2265,
-  "saves": 1945,
+  "shares": 2267,
+  "saves": 1946,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 3808
+   "valor": 4157
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1127.4,
-   "views": 1822.2,
+   "alcance": 1131.8,
+   "views": 1834.6,
    "compart": 30.2,
    "salvos": 3.9,
    "seguidores": 1.6,
@@ -304,8 +304,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 851.6,
-   "views": 1055.9,
+   "alcance": 852.0,
+   "views": 1057.1,
    "compart": 13.1,
    "salvos": 4.2,
    "seguidores": null,
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3705,
+   "views": 3723,
    "alcance": 2800,
    "compart": 3,
    "formato": "reels",
@@ -368,6 +368,15 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
+   "views": 2562,
+   "alcance": 1021,
+   "compart": 4,
+   "formato": "carrossel",
+   "quando": "2026-12-20",
+   "link": "https://www.instagram.com/p/DhLMb1BFpx9/",
+   "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
+  },
+  {
    "views": 2544,
    "alcance": 1967,
    "compart": 23,
@@ -375,15 +384,6 @@
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
-  },
-  {
-   "views": 2504,
-   "alcance": 2014,
-   "compart": 91,
-   "formato": "reels",
-   "quando": "2026-12-07",
-   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
-   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   }
  ],
  "canais": {
