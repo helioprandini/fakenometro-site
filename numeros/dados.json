@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-21T01:02:39",
+ "atualizado_em": "2026-12-21T02:05:57",
  "seguidores": 11955,
  "posts": 88,
  "t28": {
-  "views": 299010,
+  "views": 299127,
   "accounts_engaged": 8277,
-  "total_interactions": 14454,
-  "profile_views": 8974,
-  "likes": 9466,
-  "comments": 518,
+  "total_interactions": 14457,
+  "profile_views": 8982,
+  "likes": 9468,
+  "comments": 519,
   "shares": 2268,
   "saves": 1948,
   "follows_and_unfollows": 0,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-20",
-   "valor": 4655
+   "valor": 4694
   }
  ],
  "seguidores_serie": [
@@ -294,8 +294,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1140.1,
-   "views": 1850.6,
+   "alcance": 1140.8,
+   "views": 1852.9,
    "compart": 30.2,
    "salvos": 3.9,
    "seguidores": 1.6,
@@ -304,9 +304,9 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 853.0,
-   "views": 1058.4,
-   "compart": 13.1,
+   "alcance": 853.1,
+   "views": 1058.8,
+   "compart": 13.2,
    "salvos": 4.2,
    "seguidores": null,
    "visitas_perfil": null
@@ -323,7 +323,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3730,
+   "views": 3733,
    "alcance": 2800,
    "compart": 3,
    "formato": "reels",
@@ -359,8 +359,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2814,
-   "alcance": 1143,
+   "views": 2848,
+   "alcance": 1154,
    "compart": 4,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -387,7 +387,7 @@
   }
  ],
  "canais": {
-  "instagram": 1050,
+  "instagram": 1051,
   "comentario": 212,
   "whatsapp": 796
  },
@@ -639,8 +639,12 @@
   [
    "2026-12-20",
    18
+  ],
+  [
+   "2026-12-21",
+   1
   ]
  ],
  "repositorio": 84,
- "total_publico": 2058
+ "total_publico": 2059
 }
