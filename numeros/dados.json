@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T10:54:06",
- "seguidores": 12009,
+ "atualizado_em": "2026-12-21T11:57:54",
+ "seguidores": 12023,
  "posts": 88,
  "t28": {
-  "views": 291842,
-  "accounts_engaged": 8190,
-  "total_interactions": 14048,
-  "profile_views": 8876,
-  "likes": 9306,
-  "comments": 514,
-  "shares": 2043,
-  "saves": 1935,
+  "views": 292321,
+  "accounts_engaged": 8201,
+  "total_interactions": 14077,
+  "profile_views": 8899,
+  "likes": 9320,
+  "comments": 515,
+  "shares": 2054,
+  "saves": 1938,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 1595
+   "valor": 1828
   }
  ],
  "seguidores_serie": [
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1153.8,
-   "views": 1884.8,
+   "alcance": 1155.6,
+   "views": 1889.2,
    "compart": 30.4,
    "salvos": 3.9,
    "seguidores": 1.8,
@@ -305,8 +305,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 855.9,
-   "views": 1062.9,
+   "alcance": 857.3,
+   "views": 1064.8,
    "compart": 13.2,
    "salvos": 4.3,
    "seguidores": null,
@@ -315,8 +315,8 @@
  ],
  "top": [
   {
-   "views": 5144,
-   "alcance": 2942,
+   "views": 5147,
+   "alcance": 2946,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -324,7 +324,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3755,
+   "views": 3759,
    "alcance": 2807,
    "compart": 3,
    "formato": "reels",
@@ -333,7 +333,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3376,
+   "views": 3379,
    "alcance": 2328,
    "compart": 16,
    "formato": "carrossel",
@@ -342,8 +342,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3316,
-   "alcance": 1341,
+   "views": 3358,
+   "alcance": 1355,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -351,7 +351,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3254,
+   "views": 3259,
    "alcance": 2282,
    "compart": 22,
    "formato": "carrossel",
@@ -360,7 +360,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3162,
+   "views": 3165,
    "alcance": 2591,
    "compart": 19,
    "formato": "reels",
@@ -369,8 +369,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2626,
-   "alcance": 1732,
+   "views": 2627,
+   "alcance": 1735,
    "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -378,7 +378,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2544,
+   "views": 2545,
    "alcance": 1967,
    "compart": 23,
    "formato": "reels",
@@ -388,9 +388,9 @@
   }
  ],
  "canais": {
-  "instagram": 1057,
+  "instagram": 1058,
   "comentario": 212,
-  "whatsapp": 798
+  "whatsapp": 800
  },
  "por_dia": [
   [
@@ -643,9 +643,9 @@
   ],
   [
    "2026-12-21",
-   9
+   12
   ]
  ],
  "repositorio": 85,
- "total_publico": 2067
+ "total_publico": 2070
 }
