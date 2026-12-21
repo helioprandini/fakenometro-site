@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T08:39:35",
- "seguidores": 11990,
+ "atualizado_em": "2026-12-21T09:42:19",
+ "seguidores": 12000,
  "posts": 88,
  "t28": {
-  "views": 290717,
-  "accounts_engaged": 8136,
-  "total_interactions": 14009,
-  "profile_views": 8836,
-  "likes": 9279,
+  "views": 291529,
+  "accounts_engaged": 8163,
+  "total_interactions": 14031,
+  "profile_views": 8860,
+  "likes": 9297,
   "comments": 514,
-  "shares": 2036,
-  "saves": 1931,
+  "shares": 2037,
+  "saves": 1934,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 977
+   "valor": 1414
   }
  ],
  "seguidores_serie": [
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1150.2,
-   "views": 1877.2,
+   "alcance": 1152.2,
+   "views": 1881.3,
    "compart": 30.4,
    "salvos": 3.9,
    "seguidores": 1.8,
@@ -305,8 +305,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 854.9,
-   "views": 1061.3,
+   "alcance": 855.4,
+   "views": 1061.7,
    "compart": 13.2,
    "salvos": 4.3,
    "seguidores": null,
@@ -324,8 +324,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3750,
-   "alcance": 2803,
+   "views": 3751,
+   "alcance": 2807,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -333,7 +333,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3370,
+   "views": 3373,
    "alcance": 2328,
    "compart": 16,
    "formato": "carrossel",
@@ -342,22 +342,22 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3250,
+   "views": 3269,
+   "alcance": 1316,
+   "compart": 8,
+   "formato": "carrossel",
+   "quando": "2026-12-20",
+   "link": "https://www.instagram.com/p/DhLMb1BFpx9/",
+   "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
+  },
+  {
+   "views": 3251,
    "alcance": 2282,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
    "link": "https://www.instagram.com/p/DgX0GNviYQh/",
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
-  },
-  {
-   "views": 3207,
-   "alcance": 1286,
-   "compart": 8,
-   "formato": "carrossel",
-   "quando": "2026-12-20",
-   "link": "https://www.instagram.com/p/DhLMb1BFpx9/",
-   "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
    "views": 3160,
@@ -388,9 +388,9 @@
   }
  ],
  "canais": {
-  "instagram": 1056,
+  "instagram": 1057,
   "comentario": 212,
-  "whatsapp": 797
+  "whatsapp": 798
  },
  "por_dia": [
   [
@@ -643,9 +643,9 @@
   ],
   [
    "2026-12-21",
-   7
+   9
   ]
  ],
- "repositorio": 84,
- "total_publico": 2065
+ "repositorio": 85,
+ "total_publico": 2067
 }
