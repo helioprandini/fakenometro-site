@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T07:50:22",
- "seguidores": 11972,
+ "atualizado_em": "2026-12-21T08:39:35",
+ "seguidores": 11990,
  "posts": 88,
  "t28": {
-  "views": 289718,
-  "accounts_engaged": 8117,
-  "total_interactions": 13988,
-  "profile_views": 8809,
-  "likes": 9264,
-  "comments": 513,
-  "shares": 2034,
-  "saves": 1929,
+  "views": 290717,
+  "accounts_engaged": 8136,
+  "total_interactions": 14009,
+  "profile_views": 8836,
+  "likes": 9279,
+  "comments": 514,
+  "shares": 2036,
+  "saves": 1931,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 346
+   "valor": 977
   }
  ],
  "seguidores_serie": [
@@ -288,14 +288,15 @@
   "2026-12-16": 10,
   "2026-12-17": 9,
   "2026-12-18": 8,
-  "2026-12-19": 4
+  "2026-12-19": 4,
+  "2026-12-21": 1
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 16,
-   "alcance": 1146.2,
-   "views": 1868.8,
+   "alcance": 1150.2,
+   "views": 1877.2,
    "compart": 30.4,
    "salvos": 3.9,
    "seguidores": 1.8,
@@ -304,8 +305,8 @@
   {
    "grupo": "reels",
    "posts": 34,
-   "alcance": 853.9,
-   "views": 1060.1,
+   "alcance": 854.9,
+   "views": 1061.3,
    "compart": 13.2,
    "salvos": 4.3,
    "seguidores": null,
@@ -314,8 +315,8 @@
  ],
  "top": [
   {
-   "views": 5139,
-   "alcance": 2933,
+   "views": 5143,
+   "alcance": 2942,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -323,8 +324,8 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3743,
-   "alcance": 2800,
+   "views": 3750,
+   "alcance": 2803,
    "compart": 3,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -332,8 +333,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3362,
-   "alcance": 2325,
+   "views": 3370,
+   "alcance": 2328,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -341,8 +342,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3247,
-   "alcance": 2279,
+   "views": 3250,
+   "alcance": 2282,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -350,22 +351,22 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3157,
-   "alcance": 2591,
-   "compart": 18,
-   "formato": "reels",
-   "quando": "2026-12-14",
-   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
-   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
-  },
-  {
-   "views": 3093,
-   "alcance": 1240,
+   "views": 3207,
+   "alcance": 1286,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-12-20",
    "link": "https://www.instagram.com/p/DhLMb1BFpx9/",
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
+  },
+  {
+   "views": 3160,
+   "alcance": 2591,
+   "compart": 19,
+   "formato": "reels",
+   "quando": "2026-12-14",
+   "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
+   "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
    "views": 2626,
@@ -387,9 +388,9 @@
   }
  ],
  "canais": {
-  "instagram": 1052,
+  "instagram": 1056,
   "comentario": 212,
-  "whatsapp": 796
+  "whatsapp": 797
  },
  "por_dia": [
   [
@@ -642,9 +643,9 @@
   ],
   [
    "2026-12-21",
-   2
+   7
   ]
  ],
  "repositorio": 84,
- "total_publico": 2060
+ "total_publico": 2065
 }
