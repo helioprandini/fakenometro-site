@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-22T16:40:09",
- "seguidores": 12491,
- "posts": 92,
+ "atualizado_em": "2026-12-22T18:04:51",
+ "seguidores": 12509,
+ "posts": 93,
  "t28": {
-  "views": 301000,
-  "accounts_engaged": 8384,
-  "total_interactions": 14536,
-  "profile_views": 8972,
-  "likes": 9664,
-  "comments": 543,
-  "shares": 2042,
-  "saves": 2011,
+  "views": 303461,
+  "accounts_engaged": 8411,
+  "total_interactions": 14623,
+  "profile_views": 9037,
+  "likes": 9718,
+  "comments": 550,
+  "shares": 2051,
+  "saves": 2025,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-22",
-   "valor": 5503
+   "valor": 6688
   }
  ],
  "seguidores_serie": [
@@ -296,28 +296,28 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1194.8,
-   "views": 1973.6,
-   "compart": 32.5,
-   "salvos": 4.3,
+   "alcance": 1237.1,
+   "views": 2033.3,
+   "compart": 33.0,
+   "salvos": 4.7,
    "seguidores": 1.7,
-   "visitas_perfil": 8.4
+   "visitas_perfil": 8.7
   },
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 853.0,
-   "views": 1052.9,
-   "compart": 12.8,
-   "salvos": 3.6,
+   "alcance": 832.4,
+   "views": 1026.5,
+   "compart": 12.5,
+   "salvos": 3.5,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5221,
-   "alcance": 2984,
+   "views": 5225,
+   "alcance": 2993,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -325,7 +325,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3842,
+   "views": 3846,
    "alcance": 2867,
    "compart": 4,
    "formato": "reels",
@@ -343,7 +343,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3475,
+   "views": 3476,
    "alcance": 2408,
    "compart": 16,
    "formato": "carrossel",
@@ -352,8 +352,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3329,
-   "alcance": 2354,
+   "views": 3332,
+   "alcance": 2360,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -389,9 +389,9 @@
   }
  ],
  "canais": {
-  "instagram": 1095,
+  "instagram": 1097,
   "comentario": 229,
-  "whatsapp": 835
+  "whatsapp": 837
  },
  "por_dia": [
   [
@@ -648,9 +648,9 @@
   ],
   [
    "2026-12-22",
-   44
+   48
   ]
  ],
- "repositorio": 90,
- "total_publico": 2159
+ "repositorio": 91,
+ "total_publico": 2163
 }
