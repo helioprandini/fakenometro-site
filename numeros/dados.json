@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-22T18:57:55",
- "seguidores": 12512,
+ "atualizado_em": "2026-12-22T20:01:33",
+ "seguidores": 12521,
  "posts": 93,
  "t28": {
-  "views": 304255,
-  "accounts_engaged": 8415,
-  "total_interactions": 14667,
-  "profile_views": 9044,
-  "likes": 9742,
-  "comments": 551,
-  "shares": 2062,
-  "saves": 2027,
+  "views": 305140,
+  "accounts_engaged": 8437,
+  "total_interactions": 14703,
+  "profile_views": 9053,
+  "likes": 9764,
+  "comments": 553,
+  "shares": 2067,
+  "saves": 2034,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-22",
-   "valor": 7067
+   "valor": 7501
   }
  ],
  "seguidores_serie": [
@@ -296,18 +296,18 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1259.0,
-   "views": 2077.5,
-   "compart": 33.0,
-   "salvos": 4.7,
-   "seguidores": 1.7,
-   "visitas_perfil": 8.7
+   "alcance": 1284.2,
+   "views": 2109.7,
+   "compart": 34.1,
+   "salvos": 5.1,
+   "seguidores": 1.9,
+   "visitas_perfil": 8.8
   },
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 835.4,
-   "views": 1031.6,
+   "alcance": 839.4,
+   "views": 1035.6,
    "compart": 12.6,
    "salvos": 3.5,
    "seguidores": null,
@@ -334,6 +334,15 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
+   "views": 3636,
+   "alcance": 2085,
+   "compart": 46,
+   "formato": "carrossel",
+   "quando": "2026-12-22",
+   "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
+   "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
+  },
+  {
    "views": 3567,
    "alcance": 1472,
    "compart": 8,
@@ -343,7 +352,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3476,
+   "views": 3478,
    "alcance": 2408,
    "compart": 16,
    "formato": "carrossel",
@@ -352,7 +361,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3333,
+   "views": 3334,
    "alcance": 2360,
    "compart": 22,
    "formato": "carrossel",
@@ -370,15 +379,6 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3156,
-   "alcance": 1707,
-   "compart": 30,
-   "formato": "carrossel",
-   "quando": "2026-12-22",
-   "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
-   "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
-  },
-  {
    "views": 2632,
    "alcance": 1739,
    "compart": 85,
@@ -389,7 +389,7 @@
   }
  ],
  "canais": {
-  "instagram": 1097,
+  "instagram": 1098,
   "comentario": 230,
   "whatsapp": 837
  },
@@ -648,9 +648,9 @@
   ],
   [
    "2026-12-22",
-   49
+   50
   ]
  ],
  "repositorio": 91,
- "total_publico": 2164
+ "total_publico": 2165
 }
