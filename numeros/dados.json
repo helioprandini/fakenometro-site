@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-21T19:37:01",
- "seguidores": 12155,
- "posts": 90,
+ "atualizado_em": "2026-12-21T20:49:32",
+ "seguidores": 12176,
+ "posts": 91,
  "t28": {
-  "views": 298315,
-  "accounts_engaged": 8348,
-  "total_interactions": 14295,
-  "profile_views": 9080,
-  "likes": 9483,
-  "comments": 523,
-  "shares": 2056,
-  "saves": 1975,
+  "views": 299698,
+  "accounts_engaged": 8377,
+  "total_interactions": 14358,
+  "profile_views": 9116,
+  "likes": 9521,
+  "comments": 524,
+  "shares": 2059,
+  "saves": 1983,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 5387
+   "valor": 6142
   }
  ],
  "seguidores_serie": [
@@ -295,8 +295,8 @@
   {
    "grupo": "carrossel",
    "posts": 15,
-   "alcance": 1184.8,
-   "views": 1928.8,
+   "alcance": 1185.7,
+   "views": 1929.4,
    "compart": 31.8,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -305,18 +305,18 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 822.0,
-   "views": 1020.9,
-   "compart": 12.6,
-   "salvos": 4.0,
+   "alcance": 797.8,
+   "views": 987.4,
+   "compart": 12.5,
+   "salvos": 3.5,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5164,
-   "alcance": 2950,
+   "views": 5166,
+   "alcance": 2954,
    "compart": 317,
    "formato": "carrossel",
    "quando": "2026-11-23",
@@ -324,7 +324,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3785,
+   "views": 3788,
    "alcance": 2823,
    "compart": 3,
    "formato": "reels",
@@ -333,8 +333,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3480,
-   "alcance": 1430,
+   "views": 3481,
+   "alcance": 1432,
    "compart": 8,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -342,7 +342,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3419,
+   "views": 3420,
    "alcance": 2363,
    "compart": 16,
    "formato": "carrossel",
@@ -351,8 +351,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3280,
-   "alcance": 2301,
+   "views": 3284,
+   "alcance": 2307,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -360,7 +360,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3177,
+   "views": 3178,
    "alcance": 2601,
    "compart": 19,
    "formato": "reels",
@@ -388,9 +388,9 @@
   }
  ],
  "canais": {
-  "instagram": 1068,
-  "comentario": 212,
-  "whatsapp": 811
+  "instagram": 1070,
+  "comentario": 213,
+  "whatsapp": 812
  },
  "por_dia": [
   [
@@ -643,9 +643,9 @@
   ],
   [
    "2026-12-21",
-   33
+   37
   ]
  ],
  "repositorio": 85,
- "total_publico": 2091
+ "total_publico": 2095
 }
