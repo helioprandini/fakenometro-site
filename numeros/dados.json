@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-22T01:05:05",
- "seguidores": 12278,
+ "atualizado_em": "2026-12-22T01:36:36",
+ "seguidores": 12282,
  "posts": 91,
  "t28": {
-  "views": 304513,
+  "views": 304747,
   "accounts_engaged": 8481,
-  "total_interactions": 14573,
-  "profile_views": 9258,
-  "likes": 9680,
-  "comments": 536,
+  "total_interactions": 14584,
+  "profile_views": 9264,
+  "likes": 9685,
+  "comments": 538,
   "shares": 2074,
-  "saves": 2016,
+  "saves": 2020,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-21",
-   "valor": 9143
+   "valor": 9296
   }
  ],
  "seguidores_serie": [
@@ -297,7 +297,7 @@
    "grupo": "carrossel",
    "posts": 15,
    "alcance": 1189.7,
-   "views": 1933.8,
+   "views": 1934.3,
    "compart": 31.8,
    "salvos": 4.1,
    "seguidores": 1.7,
@@ -306,8 +306,8 @@
   {
    "grupo": "reels",
    "posts": 35,
-   "alcance": 825.3,
-   "views": 1019.5,
+   "alcance": 826.1,
+   "views": 1020.9,
    "compart": 12.6,
    "salvos": 3.6,
    "seguidores": null,
@@ -316,7 +316,7 @@
  ],
  "top": [
   {
-   "views": 5183,
+   "views": 5186,
    "alcance": 2967,
    "compart": 317,
    "formato": "carrossel",
@@ -325,7 +325,7 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3804,
+   "views": 3807,
    "alcance": 2835,
    "compart": 4,
    "formato": "reels",
@@ -334,7 +334,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3496,
+   "views": 3498,
    "alcance": 1442,
    "compart": 8,
    "formato": "carrossel",
@@ -352,7 +352,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3301,
+   "views": 3303,
    "alcance": 2325,
    "compart": 22,
    "formato": "carrossel",
@@ -370,8 +370,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2628,
-   "alcance": 1735,
+   "views": 2629,
+   "alcance": 1737,
    "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -391,7 +391,7 @@
  "canais": {
   "instagram": 1074,
   "comentario": 224,
-  "whatsapp": 818
+  "whatsapp": 819
  },
  "por_dia": [
   [
@@ -648,9 +648,9 @@
   ],
   [
    "2026-12-22",
-   1
+   2
   ]
  ],
  "repositorio": 85,
- "total_publico": 2116
+ "total_publico": 2117
 }
