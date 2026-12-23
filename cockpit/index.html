@@ -90,7 +90,7 @@ nav.abas button.ativa{background:var(--linha);color:var(--texto)}
 .fotos .n span{position:absolute;bottom:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:800;border-radius:8px;padding:2px 7px}
 .acoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .acoes button,.acoes a{border:0;border-radius:12px;padding:12px 8px;font-size:14px;font-weight:800;text-align:center;text-decoration:none}
-.b-salvar{background:var(--amarelo);color:#111}.b-copiar{background:var(--azul);color:#fff}
+.canal{display:inline-block;background:#f0f0f5;color:#111;border-radius:20px;padding:2px 10px;font-size:11px;font-weight:800}.b-salvar{background:var(--amarelo);color:#111}.b-copiar{background:var(--azul);color:#fff}
 .b-insta{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af);color:#fff}
 .b-feito{background:var(--verde);color:#08130c}.b-desc{background:var(--linha);color:var(--texto)}
 pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:var(--fundo);border-radius:10px;padding:10px;margin:10px 0 0;max-height:220px;overflow:auto}
@@ -680,7 +680,43 @@ function desenharResp(){
   </div>`).join("") : '<div class="vazio">Nada registrado neste canal, neste dia.</div>');
 }
 let amao = [];
-const CANAIS = {whatsapp: "WhatsApp", direct: "Direct", comentario: "Comentário"};
+const CANAIS = {whatsapp: "WhatsApp", direct: "Direct", comentario: "Comentário", threads: "Threads", x: "X", facebook: "Facebook"};
+// Selo do canal em todo cartão (Roberta, 22/12: Threads, e o mesmo para Direct, WhatsApp, X e Facebook).
+const SELO_CANAL = {threads: "THREADS", direct: "DIRECT", comentario: "COMENTÁRIO", whatsapp: "WHATSAPP", x: "X", facebook: "FACEBOOK"};
+function seloCanal(c){ const s = SELO_CANAL[c]; return s ? `<span class="canal">${s}</span>` : ""; }
+function ondeAbre(u){ const d = [["threads.", "Threads"], ["instagram.com", "Instagram"], ["tiktok.com", "TikTok"], ["facebook.com", "Facebook"], ["youtu", "YouTube"], ["//x.com", "X"], ["twitter.com", "X"]].find(([k]) => String(u).includes(k)); return d ? " no " + d[1] : ""; }
+function botaoAbre(u, texto, largo){ return `<a class="b-insta" href="${esc(u)}" target="_blank" rel="noopener"${largo ? ' style="grid-column:1/-1"' : ""}>${texto}${ondeAbre(u)}</a>`; }
+function contaTh(i){ const n = $(`amao-t-${i}`).value.length; $(`amao-n-${i}`).textContent = n + " de 500 letras"; $(`amao-n-${i}`).style.color = n > 500 ? "var(--vermelho)" : ""; const b = $(`amao-p-${i}`); b.disabled = n > 500 || !n; b.style.opacity = b.disabled ? .45 : 1; }
+function cartaoThreads(m, i){
+  const titulo = String(m.veredito || "").replace(/^Threads:\s*/, "").replace(/^./, c => c.toUpperCase()) || "Menção";
+  const post = m.post_link || "", marca = m.permalink || "";
+  return `<div class="cartao" id="caso-${esc(m.comentario)}" style="margin-bottom:12px${m.revisao ? ";opacity:.55" : ""}">
+    ${seloCanal("threads")}
+    <div style="font-weight:800;margin-top:6px">${esc(titulo)}</div>
+    <div class="sub">${esc(String(m.autor).replace(/^Threads\s*/, ""))} · ${esc((m.em || "").slice(8, 10) + "/" + (m.em || "").slice(5, 7) + ", " + (m.em || "").slice(11, 16))}</div>
+    ${m.revisao ? `<div class="sub" style="margin-top:8px;font-weight:700">Marcado. Na sessão do Theo, escreva: revisar os marcados.</div>` : ""}
+    ${blocoAmao("O que a pessoa escreveu", m.pergunta)}
+    ${blocoAmao("Post checado" + (m.post_autor ? ", de " + m.post_autor : ""), m.post_texto)}
+    ${blocoAmao("Sobre a checagem", m.checagem)}
+    ${blocoAmao("Resultado que demos", nomeRotulo(m.resultado || "") === "—" ? "" : nomeRotulo(m.resultado))}
+    ${m.resposta ? `<div class="sub" style="margin-top:10px;font-weight:700">Resposta proposta (pode editar) · <span id="amao-n-${i}">${m.resposta.length} de 500 letras</span></div>
+      <textarea id="amao-t-${i}" rows="9" oninput="contaTh(${i})" style="width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit">${esc(m.resposta)}</textarea>`
+      : (m.post_texto ? "" : blocoAmao("O que temos", m.texto))}
+    <div class="acoes">${post || marca ? botaoAbre(post || marca, post ? "Abrir o post" : "Abrir a marcação", true) : ""}
+      ${post && marca && post !== marca ? botaoAbre(marca, "Abrir a marcação", true) : ""}
+      ${m.resposta ? `<button id="amao-p-${i}" class="b-feito" style="grid-column:1/-1" onclick="publicarTh(${i})">Aprovar e publicar no Threads</button>` : ""}
+      <button class="${m.revisao ? "b-feito" : "b-copiar"}" onclick="revisarAmao('${esc(m.comentario)}')">${m.revisao ? "Marcado para revisão ✓" : "Revisar com o Theo"}</button>
+      <button class="b-desc" onclick="encerrarAmao('${esc(m.comentario)}')">Encerrar sem responder</button></div></div>`;
+}
+let publicando = false;
+async function publicarTh(i){
+  const m = amao[i], texto = $(`amao-t-${i}`).value.trim();
+  if (publicando || !texto || !confirm(`Publicar esta resposta no Threads, em público, para ${String(m.autor).replace(/^Threads\s*/, "")}?`)) return;
+  publicando = true; const b = $(`amao-p-${i}`); b.disabled = true; b.textContent = "Publicando...";
+  try{ const d = await pedirAmao(m.comentario, "enviar", new URLSearchParams({texto})); toast(d.mensagem); }
+  catch(e){ toast("Não consegui confirmar: confira no Threads antes de tentar de novo"); b.disabled = false; b.textContent = "Aprovar e publicar no Threads"; }
+  publicando = false;
+}
 function janelaAmao(m){
   if (m.canal === "comentario") return "";
   const resta = 24 - (Date.now() - new Date(m.em).getTime()) / 36e5;
@@ -689,24 +725,26 @@ function janelaAmao(m){
 function blocoAmao(titulo, texto){ return texto ? `<div class="sub" style="margin-top:10px;font-weight:700">${titulo}</div><div style="white-space:pre-wrap">${esc(texto)}</div>` : ""; }
 function sistemaAmao(m){ return String(m.comentario || "").startsWith("sistema_") ? 1 : 0; }
 function cartaoAmao(m, i){
+  if (m.canal === "threads") return cartaoThreads(m, i);
   const sistema = sistemaAmao(m);
   const titulo = sistema ? String(m.veredito || "Falha do robô") : String(m.veredito || "").startsWith("CONTESTAÇÃO") ? "Contestação" : nomeRotulo(m.veredito);
   const sobre = m.checagem || (String(m.veredito || "").startsWith("CONTESTAÇÃO:") ? m.veredito.slice(12).trim() : "");
   let acoes;
   if (sistema) acoes = `<button class="b-copiar" onclick="revisarAmao('${esc(m.comentario)}')">Revisar com o Theo</button>
       <button class="b-desc" onclick="feitoAmao('${esc(m.comentario)}')">Resolvido</button>`;
-  else if (m.canal === "comentario") acoes = `${(m.link_comentario || m.permalink) ? `<a class="b-insta" href="${esc(m.link_comentario || m.permalink)}" target="_blank" rel="noopener">${m.link_comentario ? "Abrir o comentário" : "Abrir o post"}</a>` : ""}
+  else if (m.canal === "comentario") acoes = `${(m.link_comentario || m.permalink) ? `<a class="b-insta" href="${esc(m.link_comentario || m.permalink)}" target="_blank" rel="noopener">${(m.link_comentario ? "Abrir o comentário" : "Abrir o post") + ondeAbre(m.link_comentario || m.permalink)}</a>` : ""}
       ${m.resposta ? `<button class="b-copiar" onclick="copiarAmao(${i})">Copiar resposta</button>
       <button class="b-feito" onclick="feitoAmao('${esc(m.comentario)}')" style="grid-column:1/-1">Já respondi</button>` : `<button class="b-copiar" onclick="revisarAmao('${esc(m.comentario)}')">Revisar com o Theo</button>
       <button class="b-desc" onclick="feitoAmao('${esc(m.comentario)}')" style="grid-column:1/-1">Encerrar sem responder</button>`}`;
-  else acoes = `${m.link_post ? `<a class="b-insta" href="${esc(m.link_post)}" target="_blank" rel="noopener" ${m.link_conversa ? "" : 'style="grid-column:1/-1"'}>Abrir o post consultado${m.link_post_pela_hora ? " (pela hora)" : ""}</a>` : ""}
-      ${m.link_conversa ? `<a class="b-insta" href="${esc(m.link_conversa)}" target="_blank" rel="noopener" ${m.link_post ? "" : 'style="grid-column:1/-1"'}>Abrir a conversa</a>` : ""}
+  else acoes = `${m.link_post ? `<a class="b-insta" href="${esc(m.link_post)}" target="_blank" rel="noopener" ${m.link_conversa ? "" : 'style="grid-column:1/-1"'}>Abrir o post consultado${m.canal === "whatsapp" ? "" : ondeAbre(m.link_post)}${m.link_post_pela_hora ? " (pela hora)" : ""}</a>` : ""}
+      ${m.link_conversa ? `<a class="b-insta" href="${esc(m.link_conversa)}" target="_blank" rel="noopener" ${m.link_post ? "" : 'style="grid-column:1/-1"'}>Abrir a conversa no Direct</a>` : ""}
       ${m.pode_enviar ? `<button class="b-feito" onclick="enviarAmao(${i})">Enviar para a pessoa</button>` : ""}
       <button class="${m.revisao ? "b-feito" : "b-copiar"}" onclick="revisarAmao('${esc(m.comentario)}')" ${m.pode_enviar ? "" : 'style="grid-column:1/-1"'}>${m.revisao ? "Marcado para revisão ✓" : "Revisar com o Theo"}</button>
       <button class="b-desc" onclick="encerrarAmao('${esc(m.comentario)}')" style="grid-column:1/-1">Encerrar sem responder</button>`;
   return `<div class="cartao" id="caso-${esc(m.comentario)}" style="margin-bottom:12px${sistema ? ";border:2px solid #c0392b" : ""}${m.revisao ? ";opacity:.55" : ""}">
-    <div style="font-weight:800">${esc(titulo)}</div>
-    <div class="sub">${m.canal === "whatsapp" ? "" : esc(CANAIS[m.canal]) + " · "}${esc(m.autor)} · ${esc((m.em || "").slice(8, 10) + "/" + (m.em || "").slice(5, 7) + ", " + (m.em || "").slice(11, 16))}${janelaAmao(m)}</div>
+    ${sistema ? "" : seloCanal(m.canal)}
+    <div style="font-weight:800${sistema ? "" : ";margin-top:6px"}">${esc(titulo)}</div>
+    <div class="sub">${m.canal === "whatsapp" || !sistema ? "" : esc(CANAIS[m.canal]) + " · "}${esc(m.autor)} · ${esc((m.em || "").slice(8, 10) + "/" + (m.em || "").slice(5, 7) + ", " + (m.em || "").slice(11, 16))}${janelaAmao(m)}</div>
     ${linhaSelo(m)}
     ${m.revisao ? `<div class="sub" style="margin-top:8px;font-weight:700">${m.revisao.consultas ? "Marcada a consulta " + m.revisao.consultas.join(" e ") + "." : "Marcado."} Na sessão do Theo, escreva: revisar os marcados.</div>` : ""}
     ${blocoAmao("O que a pessoa disse", m.pergunta)}
