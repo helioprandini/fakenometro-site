@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-22T20:01:33",
- "seguidores": 12521,
- "posts": 93,
+ "atualizado_em": "2026-12-22T21:04:48",
+ "seguidores": 12532,
+ "posts": 94,
  "t28": {
-  "views": 305140,
-  "accounts_engaged": 8437,
-  "total_interactions": 14703,
-  "profile_views": 9053,
-  "likes": 9764,
-  "comments": 553,
-  "shares": 2067,
-  "saves": 2034,
+  "views": 305846,
+  "accounts_engaged": 8443,
+  "total_interactions": 14797,
+  "profile_views": 9058,
+  "likes": 9792,
+  "comments": 557,
+  "shares": 2106,
+  "saves": 2036,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-22",
-   "valor": 7501
+   "valor": 7823
   }
  ],
  "seguidores_serie": [
@@ -295,28 +295,28 @@
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 15,
-   "alcance": 1284.2,
-   "views": 2109.7,
-   "compart": 34.1,
-   "salvos": 5.1,
+   "posts": 14,
+   "alcance": 1280.8,
+   "views": 2123.9,
+   "compart": 36.4,
+   "salvos": 5.4,
    "seguidores": 1.9,
-   "visitas_perfil": 8.8
+   "visitas_perfil": 8.9
   },
   {
    "grupo": "reels",
-   "posts": 35,
-   "alcance": 839.4,
-   "views": 1035.6,
-   "compart": 12.6,
-   "salvos": 3.5,
+   "posts": 36,
+   "alcance": 820.0,
+   "views": 1010.7,
+   "compart": 12.2,
+   "salvos": 3.4,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 5225,
+   "views": 5226,
    "alcance": 2993,
    "compart": 317,
    "formato": "carrossel",
@@ -325,22 +325,22 @@
    "titulo": "O que é o fakenometro?"
   },
   {
-   "views": 3849,
+   "views": 4050,
+   "alcance": 2421,
+   "compart": 46,
+   "formato": "carrossel",
+   "quando": "2026-12-22",
+   "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
+   "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
+  },
+  {
+   "views": 3850,
    "alcance": 2867,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
    "link": "https://www.instagram.com/reel/DhG_edohtG5/",
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
-  },
-  {
-   "views": 3636,
-   "alcance": 2085,
-   "compart": 46,
-   "formato": "carrossel",
-   "quando": "2026-12-22",
-   "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
-   "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
    "views": 3567,
@@ -361,7 +361,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3334,
+   "views": 3335,
    "alcance": 2360,
    "compart": 22,
    "formato": "carrossel",
@@ -370,7 +370,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3199,
+   "views": 3201,
    "alcance": 2634,
    "compart": 20,
    "formato": "reels",
@@ -389,9 +389,9 @@
   }
  ],
  "canais": {
-  "instagram": 1098,
+  "instagram": 1099,
   "comentario": 230,
-  "whatsapp": 837
+  "whatsapp": 841
  },
  "por_dia": [
   [
@@ -648,9 +648,9 @@
   ],
   [
    "2026-12-22",
-   50
+   55
   ]
  ],
  "repositorio": 91,
- "total_publico": 2165
+ "total_publico": 2170
 }
