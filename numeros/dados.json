@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T16:57:20",
- "seguidores": 12961,
+ "atualizado_em": "2026-12-23T17:39:57",
+ "seguidores": 12975,
  "posts": 95,
  "t28": {
-  "views": 311002,
-  "accounts_engaged": 8545,
-  "total_interactions": 15000,
-  "profile_views": 9058,
-  "likes": 9937,
+  "views": 311612,
+  "accounts_engaged": 8596,
+  "total_interactions": 15040,
+  "profile_views": 9070,
+  "likes": 9971,
   "comments": 567,
-  "shares": 2109,
-  "saves": 2094,
+  "shares": 2110,
+  "saves": 2099,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-23",
-   "valor": 8584
+   "valor": 8865
   }
  ],
  "seguidores_serie": [
@@ -297,8 +297,8 @@
   {
    "grupo": "carrossel",
    "posts": 13,
-   "alcance": 1329.5,
-   "views": 2165.0,
+   "alcance": 1333.3,
+   "views": 2169.8,
    "compart": 18.8,
    "salvos": 5.9,
    "seguidores": 1.9,
@@ -307,8 +307,8 @@
   {
    "grupo": "reels",
    "posts": 37,
-   "alcance": 858.0,
-   "views": 1053.6,
+   "alcance": 860.4,
+   "views": 1056.8,
    "compart": 13.2,
    "salvos": 3.4,
    "seguidores": null,
@@ -317,8 +317,8 @@
  ],
  "top": [
   {
-   "views": 7459,
-   "alcance": 4616,
+   "views": 7517,
+   "alcance": 4664,
    "compart": 93,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -335,8 +335,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3642,
-   "alcance": 1520,
+   "views": 3643,
+   "alcance": 1522,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -344,7 +344,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3519,
+   "views": 3520,
    "alcance": 2424,
    "compart": 16,
    "formato": "carrossel",
@@ -390,9 +390,9 @@
   }
  ],
  "canais": {
-  "instagram": 1127,
+  "instagram": 1128,
   "comentario": 237,
-  "whatsapp": 877
+  "whatsapp": 878
  },
  "por_dia": [
   [
@@ -653,9 +653,9 @@
   ],
   [
    "2026-12-23",
-   58
+   60
   ]
  ],
  "repositorio": 97,
- "total_publico": 2241
+ "total_publico": 2243
 }
