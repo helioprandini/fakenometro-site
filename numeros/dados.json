@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T13:56:37",
- "seguidores": 12889,
+ "atualizado_em": "2026-12-23T14:59:58",
+ "seguidores": 12904,
  "posts": 95,
  "t28": {
-  "views": 307008,
-  "accounts_engaged": 8455,
-  "total_interactions": 14842,
-  "profile_views": 8952,
-  "likes": 9808,
+  "views": 307806,
+  "accounts_engaged": 8476,
+  "total_interactions": 14880,
+  "profile_views": 8977,
+  "likes": 9837,
   "comments": 563,
-  "shares": 2103,
-  "saves": 2078,
+  "shares": 2104,
+  "saves": 2083,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-23",
-   "valor": 6022
+   "valor": 6590
   }
  ],
  "seguidores_serie": [
@@ -291,24 +291,24 @@
   "2026-12-19": 4,
   "2026-12-21": 11,
   "2026-12-22": 19,
-  "2026-12-23": 9
+  "2026-12-23": 13
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 13,
-   "alcance": 1298.1,
-   "views": 2123.2,
+   "alcance": 1310.5,
+   "views": 2138.5,
    "compart": 18.7,
    "salvos": 5.9,
    "seguidores": 1.7,
-   "visitas_perfil": 8.9
+   "visitas_perfil": 9.0
   },
   {
    "grupo": "reels",
    "posts": 37,
-   "alcance": 844.0,
-   "views": 1038.1,
+   "alcance": 849.1,
+   "views": 1042.7,
    "compart": 13.2,
    "salvos": 3.4,
    "seguidores": null,
@@ -317,8 +317,8 @@
  ],
  "top": [
   {
-   "views": 6944,
-   "alcance": 4235,
+   "views": 7135,
+   "alcance": 4391,
    "compart": 91,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -326,7 +326,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3914,
+   "views": 3915,
    "alcance": 2912,
    "compart": 4,
    "formato": "reels",
@@ -335,7 +335,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3636,
+   "views": 3637,
    "alcance": 1514,
    "compart": 9,
    "formato": "carrossel",
@@ -344,8 +344,8 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3510,
-   "alcance": 2418,
+   "views": 3516,
+   "alcance": 2421,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -362,8 +362,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3227,
-   "alcance": 2652,
+   "views": 3229,
+   "alcance": 2656,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -390,9 +390,9 @@
   }
  ],
  "canais": {
-  "instagram": 1125,
+  "instagram": 1126,
   "comentario": 232,
-  "whatsapp": 872
+  "whatsapp": 874
  },
  "por_dia": [
   [
@@ -653,9 +653,9 @@
   ],
   [
    "2026-12-23",
-   46
+   49
   ]
  ],
- "repositorio": 96,
- "total_publico": 2229
+ "repositorio": 97,
+ "total_publico": 2232
 }
