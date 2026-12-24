@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-24T16:43:07",
- "seguidores": 13314,
+ "atualizado_em": "2026-12-24T17:52:48",
+ "seguidores": 13324,
  "posts": 98,
  "t28": {
-  "views": 307733,
-  "accounts_engaged": 8585,
-  "total_interactions": 14992,
-  "profile_views": 8937,
-  "likes": 9859,
+  "views": 307986,
+  "accounts_engaged": 8597,
+  "total_interactions": 15010,
+  "profile_views": 8943,
+  "likes": 9875,
   "comments": 586,
   "shares": 2117,
   "saves": 2134,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 3197
+   "valor": 3376
   }
  ],
  "seguidores_serie": [
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 12,
-   "alcance": 1480.8,
-   "views": 2389.8,
+   "alcance": 1483.0,
+   "views": 2392.4,
    "compart": 20.7,
    "salvos": 7.1,
    "seguidores": 2.3,
@@ -308,8 +308,8 @@
   {
    "grupo": "reels",
    "posts": 38,
-   "alcance": 834.5,
-   "views": 1027.3,
+   "alcance": 835.4,
+   "views": 1028.5,
    "compart": 9.6,
    "salvos": 2.9,
    "seguidores": null,
@@ -318,8 +318,8 @@
  ],
  "top": [
   {
-   "views": 8393,
-   "alcance": 5398,
+   "views": 8416,
+   "alcance": 5421,
    "compart": 108,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -327,7 +327,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3970,
+   "views": 3971,
    "alcance": 2942,
    "compart": 4,
    "formato": "reels",
@@ -336,8 +336,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3689,
-   "alcance": 1554,
+   "views": 3691,
+   "alcance": 1558,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3571,
+   "views": 3574,
    "alcance": 2460,
    "compart": 16,
    "formato": "carrossel",
@@ -363,7 +363,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3259,
+   "views": 3260,
    "alcance": 2685,
    "compart": 22,
    "formato": "reels",
@@ -381,8 +381,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2554,
-   "alcance": 1980,
+   "views": 2555,
+   "alcance": 1982,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -391,7 +391,7 @@
   }
  ],
  "canais": {
-  "instagram": 1154,
+  "instagram": 1155,
   "comentario": 239,
   "whatsapp": 902
  },
@@ -658,9 +658,9 @@
   ],
   [
    "2026-12-24",
-   36
+   37
   ]
  ],
  "repositorio": 97,
- "total_publico": 2295
+ "total_publico": 2296
 }
