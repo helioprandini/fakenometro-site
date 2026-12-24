@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T10:55:19",
- "seguidores": 13263,
+ "atualizado_em": "2026-12-24T11:58:28",
+ "seguidores": 13264,
  "posts": 97,
  "t28": {
-  "views": 306018,
-  "accounts_engaged": 8442,
-  "total_interactions": 14830,
-  "profile_views": 8853,
-  "likes": 9738,
-  "comments": 580,
+  "views": 306243,
+  "accounts_engaged": 8461,
+  "total_interactions": 14849,
+  "profile_views": 8862,
+  "likes": 9751,
+  "comments": 582,
   "shares": 2103,
-  "saves": 2118,
+  "saves": 2121,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 1980
+   "valor": 2164
   }
  ],
  "seguidores_serie": [
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 12,
-   "alcance": 1473.9,
-   "views": 2375.3,
+   "alcance": 1474.3,
+   "views": 2377.8,
    "compart": 20.0,
    "salvos": 7.0,
    "seguidores": 2.3,
@@ -308,18 +308,18 @@
   {
    "grupo": "reels",
    "posts": 38,
-   "alcance": 859.1,
-   "views": 1055.2,
+   "alcance": 860.0,
+   "views": 1056.3,
    "compart": 13.2,
-   "salvos": 3.4,
+   "salvos": 3.5,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 8243,
-   "alcance": 5334,
+   "views": 8271,
+   "alcance": 5339,
    "compart": 100,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -327,7 +327,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3957,
+   "views": 3961,
    "alcance": 2942,
    "compart": 4,
    "formato": "reels",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3565,
+   "views": 3566,
    "alcance": 2454,
    "compart": 16,
    "formato": "carrossel",
@@ -391,9 +391,9 @@
   }
  ],
  "canais": {
-  "instagram": 1147,
+  "instagram": 1149,
   "comentario": 239,
-  "whatsapp": 894
+  "whatsapp": 896
  },
  "por_dia": [
   [
@@ -658,9 +658,9 @@
   ],
   [
    "2026-12-24",
-   21
+   25
   ]
  ],
  "repositorio": 97,
- "total_publico": 2280
+ "total_publico": 2284
 }
