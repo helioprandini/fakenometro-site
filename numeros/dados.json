@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-24T17:52:48",
- "seguidores": 13324,
- "posts": 98,
+ "atualizado_em": "2026-12-24T18:56:09",
+ "seguidores": 13331,
+ "posts": 99,
  "t28": {
-  "views": 307986,
+  "views": 308189,
   "accounts_engaged": 8597,
-  "total_interactions": 15010,
-  "profile_views": 8943,
-  "likes": 9875,
+  "total_interactions": 15023,
+  "profile_views": 8949,
+  "likes": 9887,
   "comments": 586,
-  "shares": 2117,
+  "shares": 2118,
   "saves": 2134,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 3376
+   "valor": 3488
   }
  ],
  "seguidores_serie": [
@@ -297,29 +297,29 @@
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 12,
-   "alcance": 1483.0,
-   "views": 2392.4,
-   "compart": 20.7,
-   "salvos": 7.1,
-   "seguidores": 2.3,
-   "visitas_perfil": 10.6
+   "posts": 11,
+   "alcance": 1587.5,
+   "views": 2565.1,
+   "compart": 22.4,
+   "salvos": 7.8,
+   "seguidores": 2.4,
+   "visitas_perfil": 11.5
   },
   {
    "grupo": "reels",
-   "posts": 38,
-   "alcance": 835.4,
-   "views": 1028.5,
-   "compart": 9.6,
-   "salvos": 2.9,
+   "posts": 39,
+   "alcance": 815.8,
+   "views": 1003.8,
+   "compart": 9.4,
+   "salvos": 2.8,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 8416,
-   "alcance": 5421,
+   "views": 8435,
+   "alcance": 5426,
    "compart": 108,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -327,7 +327,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3971,
+   "views": 3972,
    "alcance": 2942,
    "compart": 4,
    "formato": "reels",
@@ -336,7 +336,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3691,
+   "views": 3694,
    "alcance": 1558,
    "compart": 9,
    "formato": "carrossel",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3574,
+   "views": 3575,
    "alcance": 2460,
    "compart": 16,
    "formato": "carrossel",
@@ -363,8 +363,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3260,
-   "alcance": 2685,
+   "views": 3263,
+   "alcance": 2689,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -372,7 +372,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2639,
+   "views": 2640,
    "alcance": 1744,
    "compart": 85,
    "formato": "reels",
@@ -381,7 +381,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2555,
+   "views": 2556,
    "alcance": 1982,
    "compart": 23,
    "formato": "reels",
@@ -391,7 +391,7 @@
   }
  ],
  "canais": {
-  "instagram": 1155,
+  "instagram": 1156,
   "comentario": 239,
   "whatsapp": 902
  },
@@ -658,9 +658,9 @@
   ],
   [
    "2026-12-24",
-   37
+   38
   ]
  ],
  "repositorio": 97,
- "total_publico": 2296
+ "total_publico": 2297
 }
