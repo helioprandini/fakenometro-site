@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T18:56:09",
- "seguidores": 13331,
+ "atualizado_em": "2026-12-24T19:59:24",
+ "seguidores": 13333,
  "posts": 99,
  "t28": {
-  "views": 308189,
+  "views": 308296,
   "accounts_engaged": 8597,
-  "total_interactions": 15023,
-  "profile_views": 8949,
-  "likes": 9887,
+  "total_interactions": 15037,
+  "profile_views": 8954,
+  "likes": 9897,
   "comments": 586,
   "shares": 2118,
-  "saves": 2134,
+  "saves": 2137,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 3488
+   "valor": 3572
   }
  ],
  "seguidores_serie": [
@@ -298,9 +298,9 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1587.5,
-   "views": 2565.1,
-   "compart": 22.4,
+   "alcance": 1587.6,
+   "views": 2565.5,
+   "compart": 22.5,
    "salvos": 7.8,
    "seguidores": 2.4,
    "visitas_perfil": 11.5
@@ -308,8 +308,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 815.8,
-   "views": 1003.8,
+   "alcance": 816.2,
+   "views": 1004.3,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -318,9 +318,9 @@
  ],
  "top": [
   {
-   "views": 8435,
-   "alcance": 5426,
-   "compart": 108,
+   "views": 8439,
+   "alcance": 5428,
+   "compart": 109,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
