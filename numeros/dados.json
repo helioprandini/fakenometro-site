@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-24T04:43:37",
- "seguidores": 13168,
+ "atualizado_em": "2026-12-24T05:46:41",
+ "seguidores": 13182,
  "posts": 97,
  "t28": {
-  "views": 318929,
-  "accounts_engaged": 8927,
-  "total_interactions": 15511,
-  "profile_views": 9331,
-  "likes": 10332,
-  "comments": 585,
-  "shares": 2146,
-  "saves": 2147,
+  "views": 303248,
+  "accounts_engaged": 8346,
+  "total_interactions": 14653,
+  "profile_views": 8716,
+  "likes": 9614,
+  "comments": 569,
+  "shares": 2088,
+  "saves": 2094,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-26",
-   "valor": 10959
-  },
   {
    "dia": "2026-11-27",
    "valor": 6457
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-23",
-   "valor": 13537
+   "valor": 13619
+  },
+  {
+   "dia": "2026-12-24",
+   "valor": 101
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-26",
-   "valor": 687
-  },
   {
    "dia": "2026-11-27",
    "valor": 265
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-23",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-24",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -292,14 +292,14 @@
   "2026-12-21": 11,
   "2026-12-22": 19,
   "2026-12-23": 23,
-  "2026-12-24": 2
+  "2026-12-24": 5
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 12,
-   "alcance": 1456.2,
-   "views": 2351.4,
+   "alcance": 1456.3,
+   "views": 2352.8,
    "compart": 19.9,
    "salvos": 6.8,
    "seguidores": 2.3,
@@ -308,8 +308,8 @@
   {
    "grupo": "reels",
    "posts": 38,
-   "alcance": 851.5,
-   "views": 1046.7,
+   "alcance": 851.8,
+   "views": 1047.1,
    "compart": 13.2,
    "salvos": 3.4,
    "seguidores": null,
@@ -318,7 +318,7 @@
  ],
  "top": [
   {
-   "views": 8005,
+   "views": 8016,
    "alcance": 5165,
    "compart": 99,
    "formato": "carrossel",
@@ -336,8 +336,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3670,
-   "alcance": 1541,
+   "views": 3673,
+   "alcance": 1543,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3552,
+   "views": 3553,
    "alcance": 2444,
    "compart": 16,
    "formato": "carrossel",
@@ -363,7 +363,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3251,
+   "views": 3252,
    "alcance": 2670,
    "compart": 22,
    "formato": "reels",
