@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T14:37:38",
- "seguidores": 13286,
+ "atualizado_em": "2026-12-24T15:40:54",
+ "seguidores": 13303,
  "posts": 98,
  "t28": {
-  "views": 306926,
-  "accounts_engaged": 8530,
-  "total_interactions": 14917,
-  "profile_views": 8896,
-  "likes": 9800,
-  "comments": 583,
-  "shares": 2113,
-  "saves": 2127,
+  "views": 307388,
+  "accounts_engaged": 8547,
+  "total_interactions": 14953,
+  "profile_views": 8925,
+  "likes": 9826,
+  "comments": 586,
+  "shares": 2114,
+  "saves": 2130,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 2704
+   "valor": 2963
   }
  ],
  "seguidores_serie": [
@@ -292,14 +292,14 @@
   "2026-12-21": 11,
   "2026-12-22": 19,
   "2026-12-23": 23,
-  "2026-12-24": 49
+  "2026-12-24": 52
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 12,
-   "alcance": 1478.3,
-   "views": 2385.7,
+   "alcance": 1479.9,
+   "views": 2387.6,
    "compart": 20.7,
    "salvos": 7.1,
    "seguidores": 2.3,
@@ -308,8 +308,8 @@
   {
    "grupo": "reels",
    "posts": 38,
-   "alcance": 832.5,
-   "views": 1024.7,
+   "alcance": 833.4,
+   "views": 1026.2,
    "compart": 9.6,
    "salvos": 2.9,
    "seguidores": null,
@@ -318,8 +318,8 @@
  ],
  "top": [
   {
-   "views": 8351,
-   "alcance": 5376,
+   "views": 8372,
+   "alcance": 5393,
    "compart": 108,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -327,7 +327,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3967,
+   "views": 3968,
    "alcance": 2942,
    "compart": 4,
    "formato": "reels",
@@ -336,7 +336,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3686,
+   "views": 3687,
    "alcance": 1554,
    "compart": 9,
    "formato": "carrossel",
@@ -363,7 +363,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3255,
+   "views": 3257,
    "alcance": 2681,
    "compart": 22,
    "formato": "reels",
