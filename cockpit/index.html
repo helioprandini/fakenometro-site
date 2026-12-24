@@ -791,8 +791,25 @@ function linhaTempo(m){
   return `<div class="sub" style="margin-top:12px;padding-top:8px;border-top:1px solid var(--linha);font-size:12px">` +
     L.map((x, n) => `<div style="display:flex;justify-content:space-between;gap:8px;white-space:nowrap;margin-top:${n ? 4 : 0}px"><span>${L.length > 1 ? n + 1 + "ª · " : ""}Tempo: <b style="color:var(--texto)">${tempo(x.total_s)}</b></span><span>Custo do Claude: <b style="color:var(--texto)">${custo(x.custo_usd)}</b></span></div>`).join("") + `</div>`;
 }
+// Pergunta livre sem fonte, em português simples (#575, 24/12). A pessoa já recebeu o aviso: o botão é "Dar baixa".
+function cartaoLivre(m){
+  const quando = (m.em || "").slice(8, 10) + "/" + (m.em || "").slice(5, 7) + ", " + (m.em || "").slice(11, 16);
+  return `<div class="cartao" id="caso-${esc(m.comentario)}" style="margin-bottom:12px${m.revisao ? ";opacity:.55" : ""}">
+    ${seloCanal(m.canal)}
+    <div style="font-weight:800;margin-top:6px">Pergunta sem resposta: faltou fonte</div>
+    <div class="sub">${esc(m.autor || "Não achei quem perguntou")} · ${esc(quando)}${m.canal && m.canal !== "comentario" ? janelaAmao(m) : ""}</div>
+    ${blocoAmao("O que a pessoa perguntou", m.pergunta)}
+    ${blocoAmao("O que o robô respondeu (já enviado)", m.enviado)}
+    ${blocoAmao("Por que não respondeu", m.motivo)}
+    ${m.revisao ? `<div class="sub" style="margin-top:8px;font-weight:700">Marcado. Na sessão do Theo, escreva: revisar os marcados.</div>` : ""}
+    ${linhaTempo(m)}
+    <div class="acoes">${m.link_conversa ? `<a class="b-insta" href="${esc(m.link_conversa)}" target="_blank" rel="noopener" style="grid-column:1/-1">Abrir a conversa no Direct</a>` : ""}
+      <button class="${m.revisao ? "b-feito" : "b-copiar"}" onclick="revisarAmao('${esc(m.comentario)}')">${m.revisao ? "Marcado para revisão ✓" : "Revisar com o Theo"}</button>
+      <button class="b-desc" onclick="feitoAmao('${esc(m.comentario)}')">Dar baixa</button></div></div>`;
+}
 function cartaoAmao(m, i){
   if (m.canal === "threads") return cartaoThreads(m, i);
+  if (m.livre) return cartaoLivre(m);
   const sistema = sistemaAmao(m);
   const titulo = sistema ? String(m.veredito || "Falha do robô") : String(m.veredito || "").startsWith("CONTESTAÇÃO") ? "Contestação" : nomeRotulo(m.veredito);
   const sobre = m.checagem || (String(m.veredito || "").startsWith("CONTESTAÇÃO:") ? m.veredito.slice(12).trim() : "");
