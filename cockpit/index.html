@@ -96,7 +96,8 @@ nav.abas button.ativa{background:var(--linha);color:var(--texto)}
 pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:var(--fundo);border-radius:10px;padding:10px;margin:10px 0 0;max-height:220px;overflow:auto}
 .aviso{font-size:12px;color:var(--apagado);margin-top:8px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#fff;color:#111;font-weight:700;padding:10px 16px;border-radius:24px;box-shadow:0 6px 24px rgba(0,0,0,.4);z-index:9;display:none}
-#cur-view .filtros{gap:4px}#cur-view .filtros button{padding:7px 9px;font-size:12.5px}.tiras{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px}.mini{position:relative;flex:0 0 auto;width:96px}.mini img{width:96px;height:120px;object-fit:cover;border-radius:8px;background:#222;display:block}.mini span{position:absolute;left:5px;bottom:5px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.mini.vid,.mini.vid img{width:120px}.mini.vid img{height:213px}.mini .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;text-shadow:0 1px 8px #000}.cartao.tema{margin-bottom:8px;padding:12px}.tema-t{font-size:15px;line-height:1.4;margin-top:4px}.tema-c{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.tema-b{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}.tema-b button{border:0;border-radius:10px;padding:10px 2px;font-size:12.5px;font-weight:800;min-width:0}.tema-b button:disabled{opacity:.35}</style>
+#cur-view .filtros{gap:4px}#cur-view .filtros button{padding:7px 9px;font-size:12.5px}.tiras{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px}.mini{position:relative;flex:0 0 auto;width:96px}.mini img{width:96px;height:120px;object-fit:cover;border-radius:8px;background:#222;display:block}.mini span{position:absolute;left:5px;bottom:5px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.mini.vid,.mini.vid img{width:120px}.mini.vid img{height:213px}.mini .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;text-shadow:0 1px 8px #000}.cartao.tema{margin-bottom:8px;padding:12px}.tema-t{font-size:15px;line-height:1.4;margin-top:4px}.tema-c{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.tema-b{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}.tema-b button{border:0;border-radius:10px;padding:10px 2px;font-size:12.5px;font-weight:800;min-width:0}.tema-b button:disabled{opacity:.35}.b-canal-on{background:#F6BD27;color:#111}
+</style>
 </head>
 <body>
 <main>
@@ -422,8 +423,65 @@ function situacaoBib(c){ const e = c.estado || ""; const data = c.agendada_para;
 function desenharBiblioteca(){
   const d = bibDados, T = ["Stories", "Reels", "Carrossel"], todas = d.itens || [], L = todas.filter(c => tipoPeca(c) === bibTipo).map((c, i) => [c, i]).sort((x, y) => (x[0].ordem || 1000 + x[1]) - (y[0].ordem || 1000 + y[1])).map(x => x[0]);
   $("biblioteca").innerHTML = `<div class="filtros" style="margin:10px 0;justify-content:center">` + T.map(t => `<button class="${bibTipo === t ? "ativa" : ""}" onclick="trocarBib('${t}')">${t} (${todas.filter(c => tipoPeca(c) === t).length})</button>`).join("") + `</div>` +
-    (L.length ? L.map((c, i) => `<div class="cartao" style="margin-bottom:8px"><div style="font-weight:800">${i + 1}. ${esc(nomeBib(c))}</div><div class="sub">${esc(situacaoBib(c))}</div>${c.id && c.n_imagens ? `<div class="tiras">${Array.from({length: c.n_imagens}, (_, k) => `<div class="mini${c.video ? " vid" : ""}" onclick="${c.video ? `videoBib('${c.id}','${c.video === "varios" ? "v" + (k + 1) : "v"}')` : `ampliarBib('${c.id}',${k + 1})`}"><img id="bib-${c.id}-${k + 1}" alt="">${c.video ? '<b class="play">▶</b>' : `<span>${k + 1}</span>`}</div>`).join("")}</div>` : ""}${c.pedido_para ? `<div style="margin-top:8px;font-weight:800">${c.formato.startsWith("Stories") ? `Pedido anotado para ${fmtPend(c.pedido_para)}. Stories ainda não entram sozinhos na grade.` : c.motivo ? `Não entrou no calendário em ${fmtPend(c.pedido_para)}: ${esc(c.motivo)}. Depois do conserto, toque em Mudar data.` : `Pedido para ${fmtPend(c.pedido_para)}. Em alguns minutos a peça entra na Curadoria, ou o motivo aparece aqui.`}</div>` : ""}<div class="acoes" style="margin-top:8px">${c.agendada_para ? "" : `<button class="b-feito" onclick="agendarBib('${c.chave}')">${c.pedido_para ? "Mudar data" : "Agendar para…"}</button>`}<button class="b-copiar" onclick="tirarBib('${c.chave}')">Tirar da biblioteca</button></div><div id="ag-${c.chave}" hidden style="margin-top:8px;gap:8px;flex-wrap:wrap;align-items:center"><input type="date" id="agd-${c.chave}" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit"><input type="time" id="agh-${c.chave}" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit"><button class="b-feito" style="border:0;border-radius:10px;padding:9px 16px;font-weight:800" onclick="enviarAgenda('${c.chave}')">Confirmar</button></div></div>`).join("") : '<div class="vazio">Nada aqui ainda.</div>');
+    (L.length ? L.map((c, i) => c.canais ? cartaoCanais(c, i) : `<div class="cartao" style="margin-bottom:8px"><div style="font-weight:800">${i + 1}. ${esc(nomeBib(c))}</div><div class="sub">${esc(situacaoBib(c))}</div>${c.id && c.n_imagens ? `<div class="tiras">${Array.from({length: c.n_imagens}, (_, k) => `<div class="mini${c.video ? " vid" : ""}" onclick="${c.video ? `videoBib('${c.id}','${c.video === "varios" ? "v" + (k + 1) : "v"}')` : `ampliarBib('${c.id}',${k + 1})`}"><img id="bib-${c.id}-${k + 1}" alt="">${c.video ? '<b class="play">▶</b>' : `<span>${k + 1}</span>`}</div>`).join("")}</div>` : ""}${c.pedido_para ? `<div style="margin-top:8px;font-weight:800">${c.formato.startsWith("Stories") ? `Pedido anotado para ${fmtPend(c.pedido_para)}. Stories ainda não entram sozinhos na grade.` : c.motivo ? `Não entrou no calendário em ${fmtPend(c.pedido_para)}: ${esc(c.motivo)}. Depois do conserto, toque em Mudar data.` : `Pedido para ${fmtPend(c.pedido_para)}. Em alguns minutos a peça entra na Curadoria, ou o motivo aparece aqui.`}</div>` : ""}<div class="acoes" style="margin-top:8px">${c.agendada_para ? "" : `<button class="b-feito" onclick="agendarBib('${c.chave}')">${c.pedido_para ? "Mudar data" : "Agendar para…"}</button>`}<button class="b-copiar" onclick="tirarBib('${c.chave}')">Tirar da biblioteca</button></div><div id="ag-${c.chave}" hidden style="margin-top:8px;gap:8px;flex-wrap:wrap;align-items:center"><input type="date" id="agd-${c.chave}" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit"><input type="time" id="agh-${c.chave}" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit"><button class="b-feito" style="border:0;border-radius:10px;padding:9px 16px;font-weight:800" onclick="enviarAgenda('${c.chave}')">Confirmar</button></div></div>`).join("") : '<div class="vazio">Nada aqui ainda.</div>');
   L.filter(c => c.id && c.n_imagens).forEach(c => { for (let k = 1; k <= c.n_imagens; k++) bibImg(c.id, "t" + k).then(b => { const e = $(`bib-${c.id}-${k}`); if (e) e.src = URL.createObjectURL(b); }).catch(() => {}); });
+}
+// Reels com um botão por canal (#552; Roberta, 23/12).
+let bibAberto = {};
+function quandoCurto(q){ return !q ? "" : ` ${q.slice(8, 10)}/${q.slice(5, 7)}${q.length > 10 ? " às " + q.slice(11, 16) : ""}`; }
+function nomeEstado(k){ return ({falta: "falta", pedido: "pedido" + quandoCurto(k.quando), agendado: "agendado" + quandoCurto(k.quando), publicando: "publicando", publicado: "publicado", falhou: "não saiu"})[k.estado] || k.estado; }
+function cartaoCanais(c, i){
+  const k = c.canais, aberto = bibAberto[c.chave] || "", campo = "font:inherit;width:100%;box-sizing:border-box;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit";
+  const botao = (canal, nome) => `<button class="${aberto === canal ? "b-canal-on" : "b-feito"}" style="border:0;border-radius:10px;padding:10px 0;font-weight:800;flex:1" onclick="abrirCanal('${c.chave}','${canal}')">${nome}</button>`;
+  const agendarCampos = fn => `<div id="qd-${c.chave}" style="display:none;gap:8px;flex-wrap:wrap;margin-top:8px"><input type="date" id="agd-${c.chave}" style="${campo};width:auto"><input type="time" id="agh-${c.chave}" style="${campo};width:auto"><button class="b-feito" style="border:0;border-radius:10px;padding:9px 16px;font-weight:800" onclick="${fn}">Confirmar</button></div>`;
+  let painel = "";
+  if (aberto === "instagram"){
+    const s = k.instagram;
+    painel = `<div style="font-weight:800">Reels no Instagram</div><div class="sub">${s.estado === "falta" || s.estado === "falhou" ? "Legenda aprovada" : "Situação: " + nomeEstado(s)}</div>` +
+      (s.motivo ? `<div style="margin-top:6px;font-weight:800">Não entrou: ${esc(s.motivo)}.</div>` : "") +
+      `<textarea readonly rows="7" style="${campo};margin-top:6px">${esc(k.legenda)}</textarea>` +
+      (s.estado === "falta" || s.estado === "falhou" ? `<div class="acoes" style="margin-top:8px"><button class="b-feito" onclick="igAgora('${c.chave}')">Publicar agora</button><button class="b-copiar" onclick="mostrarQuando('${c.chave}')">Agendar para…</button></div>${agendarCampos(`enviarAgenda('${c.chave}')`)}` : "");
+  } else if (aberto === "threads"){
+    const s = k.threads, livre = s.estado === "falta" || s.estado === "falhou";
+    painel = `<div style="font-weight:800">Vídeo no Threads</div><div class="sub">${livre ? "Texto curto, até 500 letras. Você pode mudar." : "Situação: " + nomeEstado(s)}</div>` +
+      (s.motivo ? `<div style="margin-top:6px;font-weight:800">Não saiu: ${esc(s.motivo)}.</div>` : "") +
+      `<textarea id="th-${c.chave}" maxlength="500" rows="9" ${livre ? "" : "readonly"} style="${campo};margin-top:6px">${esc(k.threads_texto)}</textarea>` +
+      (livre ? `<div class="acoes" style="margin-top:8px"><button class="b-feito" onclick="threadsAgora('${c.chave}')">Publicar agora</button><button class="b-copiar" onclick="mostrarQuando('${c.chave}')">Agendar para…</button></div>${agendarCampos(`threadsAgendar('${c.chave}')`)}` :
+        s.estado === "agendado" ? `<div class="acoes" style="margin-top:8px"><button class="b-copiar" onclick="acaoCanal('${c.chave}','threads','cancelar')">Cancelar</button></div>` : s.link ? `<div style="margin-top:8px"><a href="${esc(s.link)}" target="_blank" rel="noopener">Abrir no Threads</a></div>` : "");
+  } else if (aberto === "tiktok"){
+    painel = `<div style="font-weight:800">TikTok: você termina no aplicativo</div>` + (k.tiktok.estado === "publicado" ? `<div class="sub">Situação: publicado</div>` :
+      `<div class="sub">Toque no botão: a legenda é copiada e o celular abre o compartilhar. Escolha o TikTok, cole a legenda e publique.</div><textarea id="tk-${c.chave}" rows="7" style="${campo};margin-top:6px">${esc(k.legenda)}</textarea><div class="acoes" style="margin-top:8px"><button class="b-feito" onclick="tiktokEnviar('${c.chave}','${c.id}')">Copiar legenda e enviar vídeo</button><button class="b-copiar" onclick="if (confirm('Marcar como postado no TikTok?')) acaoCanal('${c.chave}','tiktok','postei')">Já postei</button></div>`);
+  }
+  return `<div class="cartao" style="margin-bottom:8px"><div style="font-weight:800">${i + 1}. ${esc(nomeBib(c))}</div><div class="sub">${/^(APROVAD|AGENDAD)/i.test(c.estado || "") ? "APROVADA" : "PENDENTE"} · Instagram: ${nomeEstado(k.instagram)} · Threads: ${nomeEstado(k.threads)} · TikTok: ${nomeEstado(k.tiktok)}</div>` +
+    (c.n_imagens ? `<div class="tiras"><div class="mini vid" onclick="videoBib('${c.id}','v')"><img id="bib-${c.id}-1" alt=""><b class="play">▶</b></div></div>` : "") +
+    `<div style="display:flex;gap:8px;margin-top:8px">${botao("instagram", "Instagram")}${botao("threads", "Threads")}${botao("tiktok", "TikTok")}</div>` +
+    (painel ? `<div style="margin-top:8px;border:1px solid var(--linha);border-radius:12px;padding:10px">${painel}</div>` : "") +
+    `<div style="text-align:center;margin-top:8px"><a href="#" class="sub" style="text-decoration:underline" onclick="tirarBib('${c.chave}');return false">Tirar da biblioteca</a></div></div>`;
+}
+const tkVideos = {};
+function abrirCanal(chave, canal){
+  bibAberto = {[chave]: bibAberto[chave] === canal ? "" : canal}; desenharBiblioteca();
+  if (canal === "tiktok"){ const c = bibDados.itens.find(x => x.chave === chave); bibImg(c.id, "v.mp4").then(b => { tkVideos[c.id] = new File([b], "fakenometro.mp4", {type: "video/mp4"}); }).catch(() => {}); }
+}
+function mostrarQuando(k){ const e = $("qd-" + k); e.style.display = e.style.display === "none" ? "flex" : "none"; }
+async function acaoCanal(chave, canal, acao, corpo){
+  try{ const r = await fetch(`${BASE}/cockpit/biblioteca/${chave}/canal/${canal}/${acao}`, {method: "POST", headers: H(), body: corpo}); if (!r.ok) throw new Error(r.status);
+       bibDados = await r.json(); desenharBiblioteca(); toast(acao === "publicar" ? "Sai em poucos minutos" : "Anotado"); }
+  catch(e){ toast("Não consegui. Tente de novo"); }
+}
+function threadsAgora(k){ const texto = $("th-" + k).value.trim(); if (confirm("Publicar este vídeo no Threads agora?")) acaoCanal(k, "threads", "publicar", new URLSearchParams({texto})); }
+function threadsAgendar(k){
+  const d = $("agd-" + k).value, h = $("agh-" + k).value;
+  if (!d || !h){ toast("Escolha o dia e a hora"); return; }
+  acaoCanal(k, "threads", "agendar", new URLSearchParams({texto: $("th-" + k).value.trim(), quando: d + "T" + h}));
+}
+function igAgora(k){ if (confirm("Publicar este Reels no Instagram agora?")) acaoBib(k, "agendar", new URLSearchParams({agora: "1"})); }
+async function tiktokEnviar(chave, id){
+  const f = tkVideos[id];
+  if (!f){ toast("O vídeo ainda está carregando. Toque de novo em instantes"); return; }
+  try{ await navigator.clipboard.writeText($("tk-" + chave).value); }catch(e){}
+  if (navigator.canShare && navigator.canShare({files: [f]})){ try{ await navigator.share({files: [f]}); }catch(e){} }
+  else toast("Este aparelho não abre o compartilhar. A legenda foi copiada");
 }
 const bibImgs = {};
 async function bibImg(id, arq){
