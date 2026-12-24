@@ -782,6 +782,15 @@ function janelaAmao(m){
 }
 function blocoAmao(titulo, texto){ return texto ? `<div class="sub" style="margin-top:10px;font-weight:700">${titulo}</div><div style="white-space:pre-wrap">${esc(texto)}</div>` : ""; }
 function sistemaAmao(m){ return String(m.comentario || "").startsWith("sistema_") ? 1 : 0; }
+// Tempo e custo no rodapé, lado a lado (Roberta, 24/12). Cartão sem medida (anterior ao registro) não mostra nada.
+function linhaTempo(m){
+  const L = m.medidas || [];
+  if (!L.length) return "";
+  const tempo = s => s == null ? "não medido" : s < 60 ? `${Math.round(s)} s` : `${Math.floor(Math.round(s) / 60)} min ${Math.round(s) % 60} s`;
+  const custo = u => u == null ? "não medido" : u > 0 && u < 0.005 ? "menos de US$ 0,01" : "US$ " + u.toFixed(2).replace(".", ",");
+  return `<div class="sub" style="margin-top:12px;padding-top:8px;border-top:1px solid var(--linha);font-size:12px">` +
+    L.map((x, n) => `<div style="display:flex;justify-content:space-between;gap:8px;white-space:nowrap;margin-top:${n ? 4 : 0}px"><span>${L.length > 1 ? n + 1 + "ª · " : ""}Tempo: <b style="color:var(--texto)">${tempo(x.total_s)}</b></span><span>Custo do Claude: <b style="color:var(--texto)">${custo(x.custo_usd)}</b></span></div>`).join("") + `</div>`;
+}
 function cartaoAmao(m, i){
   if (m.canal === "threads") return cartaoThreads(m, i);
   const sistema = sistemaAmao(m);
@@ -813,6 +822,7 @@ function cartaoAmao(m, i){
     ${m.resposta ? `<div class="sub" style="margin-top:10px;font-weight:700">Resposta proposta (pode editar)</div>
       <textarea id="amao-t-${i}" rows="9" style="width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit">${esc(m.resposta)}</textarea>`
       : (consultasAmao(m) || blocoAmao("O que temos", m.capa_falha ? String(m.texto || "").replace(/^CAPA GUARDADA:.*\n?/m, "") : m.texto))}
+    ${linhaTempo(m)}
     <div class="acoes">${acoes}</div></div>`;
 }
 // Um botão por consulta no cartão agrupado (Roberta, 12/11: "Pode manter grupado, mas me coloca um botão de revisão por
