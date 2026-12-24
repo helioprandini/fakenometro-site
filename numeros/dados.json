@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-23T19:46:16",
- "seguidores": 12999,
- "posts": 96,
+ "atualizado_em": "2026-12-23T20:49:27",
+ "seguidores": 13027,
+ "posts": 97,
  "t28": {
-  "views": 312499,
-  "accounts_engaged": 8673,
-  "total_interactions": 15112,
-  "profile_views": 9107,
-  "likes": 10023,
-  "comments": 571,
-  "shares": 2121,
-  "saves": 2103,
+  "views": 313361,
+  "accounts_engaged": 8721,
+  "total_interactions": 15173,
+  "profile_views": 9132,
+  "likes": 10062,
+  "comments": 573,
+  "shares": 2136,
+  "saves": 2106,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-23",
-   "valor": 9402
+   "valor": 9874
   }
  ],
  "seguidores_serie": [
@@ -296,29 +296,29 @@
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 13,
-   "alcance": 1338.0,
-   "views": 2178.5,
-   "compart": 19.0,
-   "salvos": 6.0,
-   "seguidores": 1.9,
-   "visitas_perfil": 9.2
+   "posts": 12,
+   "alcance": 1417.0,
+   "views": 2316.6,
+   "compart": 19.6,
+   "salvos": 6.4,
+   "seguidores": 2.1,
+   "visitas_perfil": 9.8
   },
   {
    "grupo": "reels",
-   "posts": 37,
-   "alcance": 852.3,
-   "views": 1048.6,
-   "compart": 13.2,
-   "salvos": 3.4,
+   "posts": 38,
+   "alcance": 833.4,
+   "views": 1025.2,
+   "compart": 13.1,
+   "salvos": 3.3,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 7617,
-   "alcance": 4714,
+   "views": 7694,
+   "alcance": 4744,
    "compart": 95,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -326,7 +326,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3925,
+   "views": 3929,
    "alcance": 2917,
    "compart": 4,
    "formato": "reels",
@@ -344,8 +344,8 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3526,
-   "alcance": 2424,
+   "views": 3529,
+   "alcance": 2427,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -353,8 +353,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3349,
-   "alcance": 2376,
+   "views": 3350,
+   "alcance": 2379,
    "compart": 22,
    "formato": "carrossel",
    "quando": "2026-11-30",
@@ -362,8 +362,8 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3239,
-   "alcance": 2663,
+   "views": 3240,
+   "alcance": 2667,
    "compart": 22,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -371,8 +371,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2635,
-   "alcance": 1739,
+   "views": 2636,
+   "alcance": 1742,
    "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -380,8 +380,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2551,
-   "alcance": 1974,
+   "views": 2553,
+   "alcance": 1977,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
@@ -390,9 +390,9 @@
   }
  ],
  "canais": {
-  "instagram": 1129,
+  "instagram": 1130,
   "comentario": 237,
-  "whatsapp": 879
+  "whatsapp": 881
  },
  "por_dia": [
   [
@@ -653,9 +653,9 @@
   ],
   [
    "2026-12-23",
-   62
+   65
   ]
  ],
  "repositorio": 97,
- "total_publico": 2245
+ "total_publico": 2248
 }
