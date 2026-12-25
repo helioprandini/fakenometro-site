@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T03:54:43",
- "seguidores": 13396,
+ "atualizado_em": "2026-12-25T04:58:54",
+ "seguidores": 13398,
  "posts": 99,
  "t28": {
-  "views": 309901,
+  "views": 309961,
   "accounts_engaged": 8649,
-  "total_interactions": 15174,
-  "profile_views": 9027,
-  "likes": 10006,
+  "total_interactions": 15177,
+  "profile_views": 9031,
+  "likes": 10009,
   "comments": 589,
   "shares": 2131,
-  "saves": 2149,
+  "saves": 2150,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 4785
+   "valor": 4837
   }
  ],
  "seguidores_serie": [
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1594.7,
-   "views": 2578.9,
+   "alcance": 1595.6,
+   "views": 2579.7,
    "compart": 22.5,
    "salvos": 7.9,
    "seguidores": 2.4,
@@ -310,7 +310,7 @@
    "grupo": "reels",
    "posts": 39,
    "alcance": 822.6,
-   "views": 1011.4,
+   "views": 1012.2,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8558,
-   "alcance": 5493,
+   "views": 8566,
+   "alcance": 5503,
    "compart": 110,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -328,7 +328,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3980,
+   "views": 3981,
    "alcance": 2946,
    "compart": 4,
    "formato": "reels",
@@ -337,7 +337,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3700,
+   "views": 3701,
    "alcance": 1560,
    "compart": 9,
    "formato": "carrossel",
