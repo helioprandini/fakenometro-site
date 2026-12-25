@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T02:51:22",
- "seguidores": 13392,
+ "atualizado_em": "2026-12-25T03:54:43",
+ "seguidores": 13396,
  "posts": 99,
  "t28": {
-  "views": 309740,
-  "accounts_engaged": 8640,
-  "total_interactions": 15140,
-  "profile_views": 9009,
-  "likes": 9974,
+  "views": 309901,
+  "accounts_engaged": 8649,
+  "total_interactions": 15174,
+  "profile_views": 9027,
+  "likes": 10006,
   "comments": 589,
   "shares": 2131,
-  "saves": 2146,
+  "saves": 2149,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 4704
+   "valor": 4785
   }
  ],
  "seguidores_serie": [
@@ -293,14 +293,14 @@
   "2026-12-22": 19,
   "2026-12-23": 23,
   "2026-12-24": 52,
-  "2026-12-25": 1
+  "2026-12-25": 2
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1593.5,
-   "views": 2577.7,
+   "alcance": 1594.7,
+   "views": 2578.9,
    "compart": 22.5,
    "salvos": 7.9,
    "seguidores": 2.4,
@@ -309,8 +309,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 821.8,
-   "views": 1010.4,
+   "alcance": 822.6,
+   "views": 1011.4,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8552,
-   "alcance": 5480,
+   "views": 8558,
+   "alcance": 5493,
    "compart": 110,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -346,7 +346,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3581,
+   "views": 3584,
    "alcance": 2464,
    "compart": 16,
    "formato": "carrossel",
@@ -355,7 +355,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3350,
+   "views": 3351,
    "alcance": 2379,
    "compart": 22,
    "formato": "carrossel",
@@ -364,7 +364,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3267,
+   "views": 3269,
    "alcance": 2693,
    "compart": 22,
    "formato": "reels",
