@@ -870,7 +870,9 @@ async function consultaAmao(c, n, acao){
 // que seriam as amostras diárias… Um botão para as falhas… E um para Revisar em 24h").
 // Revisar em 24 h junta o que o robô já enviou: os cartões novos e os "Já enviada: conferir".
 let valSub = ler("valSub") || "amostra";
-function enviadoAmao(m){ const v = String(m.veredito || ""); return v.startsWith("Revisar em 24 h") || v.startsWith("Já enviada"); }
+// Pergunta livre sem fonte aparece em Falhas: o que foi enviado não responde a pessoa (Roberta, 25/12).
+function enviadoAmao(m){ if (String(m.comentario || "").startsWith("livre_sem_fonte_")) return false;
+  const v = String(m.veredito || ""); return v.startsWith("Revisar em 24 h") || v.startsWith("Já enviada"); }
 function amostraAbertas(){ return amostra && amostra.itens ? amostra.itens.filter(m => !m.voto).length : 0; }
 function desenharValBotoes(){
   const falhas = amao.filter(m => !enviadoAmao(m)).length, revisar = amao.filter(enviadoAmao).length;
