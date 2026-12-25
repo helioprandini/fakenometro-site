@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T15:52:10",
- "seguidores": 13521,
+ "atualizado_em": "2026-12-25T16:55:43",
+ "seguidores": 13532,
  "posts": 99,
  "t28": {
-  "views": 303836,
+  "views": 304099,
   "accounts_engaged": 8506,
-  "total_interactions": 14979,
-  "profile_views": 8970,
-  "likes": 9832,
+  "total_interactions": 14991,
+  "profile_views": 8987,
+  "likes": 9842,
   "comments": 588,
   "shares": 2108,
-  "saves": 2158,
+  "saves": 2160,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 2477
+   "valor": 2674
   }
  ],
  "seguidores_serie": [
@@ -300,17 +300,17 @@
    "grupo": "carrossel",
    "posts": 11,
    "alcance": 1608.3,
-   "views": 2603.6,
+   "views": 2606.2,
    "compart": 22.9,
-   "salvos": 8.1,
+   "salvos": 8.2,
    "seguidores": 2.4,
    "visitas_perfil": 11.7
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 832.7,
-   "views": 1023.0,
+   "alcance": 833.3,
+   "views": 1023.9,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,7 +319,7 @@
  ],
  "top": [
   {
-   "views": 8778,
+   "views": 8796,
    "alcance": 5616,
    "compart": 114,
    "formato": "carrossel",
@@ -328,7 +328,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3997,
+   "views": 3999,
    "alcance": 2967,
    "compart": 4,
    "formato": "reels",
@@ -337,7 +337,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3715,
+   "views": 3716,
    "alcance": 1571,
    "compart": 9,
    "formato": "carrossel",
@@ -346,7 +346,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3599,
+   "views": 3607,
    "alcance": 2470,
    "compart": 16,
    "formato": "carrossel",
@@ -382,7 +382,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2568,
+   "views": 2571,
    "alcance": 2082,
    "compart": 24,
    "formato": "reels",
@@ -393,8 +393,8 @@
  ],
  "canais": {
   "instagram": 1169,
-  "comentario": 241,
-  "whatsapp": 920
+  "comentario": 242,
+  "whatsapp": 922
  },
  "por_dia": [
   [
@@ -663,9 +663,9 @@
   ],
   [
    "2026-12-25",
-   32
+   35
   ]
  ],
  "repositorio": 97,
- "total_publico": 2330
+ "total_publico": 2333
 }
