@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T06:03:03",
- "seguidores": 13401,
+ "atualizado_em": "2026-12-25T07:06:15",
+ "seguidores": 13416,
  "posts": 99,
  "t28": {
-  "views": 300718,
-  "accounts_engaged": 8430,
-  "total_interactions": 14797,
-  "profile_views": 8786,
-  "likes": 9687,
-  "comments": 579,
+  "views": 301125,
+  "accounts_engaged": 8446,
+  "total_interactions": 14833,
+  "profile_views": 8805,
+  "likes": 9711,
+  "comments": 581,
   "shares": 2102,
-  "saves": 2142,
+  "saves": 2145,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 60
+   "valor": 411
   }
  ],
  "seguidores_serie": [
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1595.8,
-   "views": 2579.9,
+   "alcance": 1596.2,
+   "views": 2581.7,
    "compart": 22.5,
    "salvos": 7.9,
    "seguidores": 2.4,
@@ -309,8 +309,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 823.3,
-   "views": 1012.3,
+   "alcance": 824.4,
+   "views": 1013.9,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8568,
-   "alcance": 5503,
+   "views": 8584,
+   "alcance": 5504,
    "compart": 110,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -337,8 +337,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3701,
-   "alcance": 1562,
+   "views": 3705,
+   "alcance": 1565,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -364,7 +364,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3269,
+   "views": 3270,
    "alcance": 2693,
    "compart": 22,
    "formato": "reels",
@@ -373,8 +373,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2641,
-   "alcance": 1746,
+   "views": 2645,
+   "alcance": 1749,
    "compart": 85,
    "formato": "reels",
    "quando": "2026-12-02",
@@ -383,7 +383,7 @@
   },
   {
    "views": 2557,
-   "alcance": 2074,
+   "alcance": 2077,
    "compart": 24,
    "formato": "reels",
    "quando": "2026-12-16",
