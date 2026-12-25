@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T21:02:41",
- "seguidores": 13350,
+ "atualizado_em": "2026-12-24T22:06:14",
+ "seguidores": 13357,
  "posts": 99,
  "t28": {
-  "views": 308667,
+  "views": 308843,
   "accounts_engaged": 8622,
-  "total_interactions": 15055,
-  "profile_views": 8964,
-  "likes": 9918,
+  "total_interactions": 15070,
+  "profile_views": 8975,
+  "likes": 9924,
   "comments": 588,
   "shares": 2118,
-  "saves": 2140,
+  "saves": 2141,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 3783
+   "valor": 3941
   }
  ],
  "seguidores_serie": [
@@ -298,8 +298,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1589.2,
-   "views": 2569.0,
+   "alcance": 1589.9,
+   "views": 2571.0,
    "compart": 22.5,
    "salvos": 7.8,
    "seguidores": 2.4,
@@ -308,8 +308,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 818.9,
-   "views": 1007.2,
+   "alcance": 819.6,
+   "views": 1007.8,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -318,8 +318,8 @@
  ],
  "top": [
   {
-   "views": 8463,
-   "alcance": 5433,
+   "views": 8482,
+   "alcance": 5441,
    "compart": 109,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -336,7 +336,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3699,
+   "views": 3700,
    "alcance": 1560,
    "compart": 9,
    "formato": "carrossel",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3577,
+   "views": 3579,
    "alcance": 2464,
    "compart": 16,
    "formato": "carrossel",
