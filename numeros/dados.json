@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T16:55:43",
- "seguidores": 13532,
+ "atualizado_em": "2026-12-25T17:59:28",
+ "seguidores": 13538,
  "posts": 99,
  "t28": {
-  "views": 304099,
-  "accounts_engaged": 8506,
-  "total_interactions": 14991,
-  "profile_views": 8987,
-  "likes": 9842,
+  "views": 304254,
+  "accounts_engaged": 8530,
+  "total_interactions": 15008,
+  "profile_views": 8993,
+  "likes": 9854,
   "comments": 588,
   "shares": 2108,
-  "saves": 2160,
+  "saves": 2165,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 2674
+   "valor": 2780
   }
  ],
  "seguidores_serie": [
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1608.3,
-   "views": 2606.2,
+   "alcance": 1610.2,
+   "views": 2609.4,
    "compart": 22.9,
    "salvos": 8.2,
    "seguidores": 2.4,
@@ -309,8 +309,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 833.3,
-   "views": 1023.9,
+   "alcance": 834.1,
+   "views": 1024.6,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8796,
-   "alcance": 5616,
+   "views": 8827,
+   "alcance": 5637,
    "compart": 114,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -328,7 +328,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 3999,
+   "views": 4001,
    "alcance": 2967,
    "compart": 4,
    "formato": "reels",
@@ -337,7 +337,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3716,
+   "views": 3720,
    "alcance": 1571,
    "compart": 9,
    "formato": "carrossel",
@@ -364,7 +364,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3280,
+   "views": 3281,
    "alcance": 2696,
    "compart": 22,
    "formato": "reels",
@@ -383,7 +383,7 @@
   },
   {
    "views": 2571,
-   "alcance": 2082,
+   "alcance": 2085,
    "compart": 24,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -392,9 +392,9 @@
   }
  ],
  "canais": {
-  "instagram": 1169,
+  "instagram": 1171,
   "comentario": 242,
-  "whatsapp": 922
+  "whatsapp": 923
  },
  "por_dia": [
   [
@@ -663,9 +663,9 @@
   ],
   [
    "2026-12-25",
-   35
+   38
   ]
  ],
  "repositorio": 97,
- "total_publico": 2333
+ "total_publico": 2336
 }
