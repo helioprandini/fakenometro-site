@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-24T22:38:21",
- "seguidores": 13361,
+ "atualizado_em": "2026-12-24T23:41:35",
+ "seguidores": 13372,
  "posts": 99,
  "t28": {
-  "views": 308936,
-  "accounts_engaged": 8622,
-  "total_interactions": 15078,
-  "profile_views": 8977,
-  "likes": 9931,
-  "comments": 588,
-  "shares": 2118,
-  "saves": 2142,
+  "views": 309206,
+  "accounts_engaged": 8634,
+  "total_interactions": 15096,
+  "profile_views": 8984,
+  "likes": 9944,
+  "comments": 589,
+  "shares": 2119,
+  "saves": 2145,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-24",
-   "valor": 4039
+   "valor": 4349
   }
  ],
  "seguidores_serie": [
@@ -298,18 +298,18 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1590.3,
-   "views": 2571.7,
+   "alcance": 1590.5,
+   "views": 2573.6,
    "compart": 22.5,
    "salvos": 7.8,
    "seguidores": 2.4,
-   "visitas_perfil": 11.5
+   "visitas_perfil": 11.6
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 819.9,
-   "views": 1008.1,
+   "alcance": 820.3,
+   "views": 1008.7,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -318,8 +318,8 @@
  ],
  "top": [
   {
-   "views": 8489,
-   "alcance": 5445,
+   "views": 8508,
+   "alcance": 5447,
    "compart": 109,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -345,7 +345,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3579,
+   "views": 3580,
    "alcance": 2464,
    "compart": 16,
    "formato": "carrossel",
