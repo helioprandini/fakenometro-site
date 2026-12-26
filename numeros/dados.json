@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-26T06:40:39",
+ "atualizado_em": "2026-12-26T07:44:07",
  "seguidores": 13568,
  "posts": 99,
  "t28": {
-  "views": 294560,
+  "views": 294633,
   "accounts_engaged": 8238,
-  "total_interactions": 14618,
-  "profile_views": 8679,
-  "likes": 9535,
+  "total_interactions": 14621,
+  "profile_views": 8680,
+  "likes": 9538,
   "comments": 582,
   "shares": 2098,
   "saves": 2115,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 20
+   "valor": 55
   }
  ],
  "seguidores_serie": [
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1626.2,
-   "views": 2635.0,
+   "alcance": 1626.8,
+   "views": 2637.5,
    "compart": 23.5,
    "salvos": 8.5,
    "seguidores": 2.4,
@@ -309,8 +309,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 838.0,
-   "views": 1030.9,
+   "alcance": 838.5,
+   "views": 1031.5,
    "compart": 9.5,
    "salvos": 2.9,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 9080,
-   "alcance": 5804,
+   "views": 9106,
+   "alcance": 5809,
    "compart": 120,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -337,8 +337,8 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3725,
-   "alcance": 1571,
+   "views": 3726,
+   "alcance": 1573,
    "compart": 9,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -382,8 +382,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2578,
-   "alcance": 2088,
+   "views": 2579,
+   "alcance": 2090,
    "compart": 27,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -392,9 +392,9 @@
   }
  ],
  "canais": {
-  "instagram": 1174,
+  "instagram": 1175,
   "comentario": 244,
-  "whatsapp": 942
+  "whatsapp": 943
  },
  "por_dia": [
   [
@@ -667,9 +667,9 @@
   ],
   [
    "2026-12-26",
-   3
+   5
   ]
  ],
  "repositorio": 98,
- "total_publico": 2360
+ "total_publico": 2362
 }
