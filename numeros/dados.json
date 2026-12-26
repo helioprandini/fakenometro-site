@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T00:53:00",
+ "atualizado_em": "2026-12-26T01:56:35",
  "seguidores": 13569,
  "posts": 99,
  "t28": {
-  "views": 305573,
+  "views": 305616,
   "accounts_engaged": 8557,
-  "total_interactions": 15106,
-  "profile_views": 9046,
-  "likes": 9920,
+  "total_interactions": 15110,
+  "profile_views": 9047,
+  "likes": 9922,
   "comments": 594,
   "shares": 2118,
-  "saves": 2177,
+  "saves": 2179,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 3549
+   "valor": 3560
   }
  ],
  "seguidores_serie": [
@@ -299,18 +299,18 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1623.0,
-   "views": 2627.5,
+   "alcance": 1623.1,
+   "views": 2628.7,
    "compart": 23.5,
    "salvos": 8.5,
    "seguidores": 2.4,
-   "visitas_perfil": 11.7
+   "visitas_perfil": 11.8
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 837.4,
-   "views": 1029.8,
+   "alcance": 837.6,
+   "views": 1030.2,
    "compart": 9.5,
    "salvos": 2.9,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 9002,
-   "alcance": 5771,
+   "views": 9014,
+   "alcance": 5772,
    "compart": 120,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -328,7 +328,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4009,
+   "views": 4011,
    "alcance": 2971,
    "compart": 4,
    "formato": "reels",
@@ -346,7 +346,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3619,
+   "views": 3620,
    "alcance": 2477,
    "compart": 16,
    "formato": "carrossel",
