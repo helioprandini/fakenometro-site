@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-25T22:45:48",
+ "atualizado_em": "2026-12-25T23:49:13",
  "seguidores": 13569,
  "posts": 99,
  "t28": {
-  "views": 305385,
-  "accounts_engaged": 8554,
-  "total_interactions": 15092,
-  "profile_views": 9043,
-  "likes": 9908,
+  "views": 305517,
+  "accounts_engaged": 8557,
+  "total_interactions": 15102,
+  "profile_views": 9045,
+  "likes": 9916,
   "comments": 594,
-  "shares": 2115,
+  "shares": 2118,
   "saves": 2177,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 3527
+   "valor": 3543
   }
  ],
  "seguidores_serie": [
@@ -299,8 +299,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1619.5,
-   "views": 2623.0,
+   "alcance": 1622.8,
+   "views": 2626.2,
    "compart": 23.5,
    "salvos": 8.5,
    "seguidores": 2.4,
@@ -309,9 +309,9 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 836.1,
-   "views": 1028.1,
-   "compart": 9.4,
+   "alcance": 836.9,
+   "views": 1029.0,
+   "compart": 9.5,
    "salvos": 2.8,
    "seguidores": null,
    "visitas_perfil": null
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8956,
-   "alcance": 5732,
+   "views": 8987,
+   "alcance": 5769,
    "compart": 120,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -328,8 +328,8 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4005,
-   "alcance": 2967,
+   "views": 4007,
+   "alcance": 2971,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -346,7 +346,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3618,
+   "views": 3619,
    "alcance": 2477,
    "compart": 16,
    "formato": "carrossel",
@@ -382,9 +382,9 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2575,
+   "views": 2577,
    "alcance": 2085,
-   "compart": 24,
+   "compart": 27,
    "formato": "reels",
    "quando": "2026-12-16",
    "link": "https://www.instagram.com/reel/DhA4AhrpN3Y/",
@@ -394,7 +394,7 @@
  "canais": {
   "instagram": 1174,
   "comentario": 244,
-  "whatsapp": 938
+  "whatsapp": 939
  },
  "por_dia": [
   [
@@ -663,9 +663,9 @@
   ],
   [
    "2026-12-25",
-   58
+   59
   ]
  ],
  "repositorio": 98,
- "total_publico": 2356
+ "total_publico": 2357
 }
