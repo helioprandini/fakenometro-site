@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T11:56:04",
- "seguidores": 13615,
+ "atualizado_em": "2026-12-26T12:59:36",
+ "seguidores": 13618,
  "posts": 100,
  "t28": {
-  "views": 296362,
-  "accounts_engaged": 8334,
-  "total_interactions": 14773,
-  "profile_views": 8737,
-  "likes": 9659,
-  "comments": 584,
+  "views": 296568,
+  "accounts_engaged": 8340,
+  "total_interactions": 14793,
+  "profile_views": 8743,
+  "likes": 9670,
+  "comments": 591,
   "shares": 2104,
-  "saves": 2136,
+  "saves": 2138,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 1347
+   "valor": 1512
   }
  ],
  "seguidores_serie": [
@@ -294,14 +294,14 @@
   "2026-12-23": 23,
   "2026-12-24": 52,
   "2026-12-25": 14,
-  "2026-12-26": 1
+  "2026-12-26": 2
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1635.4,
-   "views": 2651.0,
+   "alcance": 1635.7,
+   "views": 2652.8,
    "compart": 23.5,
    "salvos": 8.7,
    "seguidores": 2.4,
@@ -310,8 +310,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 836.1,
-   "views": 1029.2,
+   "alcance": 837.1,
+   "views": 1030.6,
    "compart": 9.5,
    "salvos": 2.9,
    "seguidores": null,
@@ -320,8 +320,8 @@
  ],
  "top": [
   {
-   "views": 9244,
-   "alcance": 5896,
+   "views": 9264,
+   "alcance": 5900,
    "compart": 121,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -365,7 +365,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3284,
+   "views": 3285,
    "alcance": 2700,
    "compart": 22,
    "formato": "reels",
@@ -384,7 +384,7 @@
   },
   {
    "views": 2584,
-   "alcance": 2099,
+   "alcance": 2101,
    "compart": 27,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -393,9 +393,9 @@
   }
  ],
  "canais": {
-  "instagram": 1180,
+  "instagram": 1181,
   "comentario": 245,
-  "whatsapp": 952
+  "whatsapp": 954
  },
  "por_dia": [
   [
@@ -668,9 +668,9 @@
   ],
   [
    "2026-12-26",
-   20
+   23
   ]
  ],
- "repositorio": 98,
- "total_publico": 2377
+ "repositorio": 99,
+ "total_publico": 2380
 }
