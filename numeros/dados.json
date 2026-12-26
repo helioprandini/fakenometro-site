@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T10:56:46",
- "seguidores": 13609,
- "posts": 99,
+ "atualizado_em": "2026-12-26T11:56:04",
+ "seguidores": 13615,
+ "posts": 100,
  "t28": {
-  "views": 295975,
-  "accounts_engaged": 8304,
-  "total_interactions": 14742,
-  "profile_views": 8732,
-  "likes": 9632,
-  "comments": 583,
-  "shares": 2102,
-  "saves": 2133,
+  "views": 296362,
+  "accounts_engaged": 8334,
+  "total_interactions": 14773,
+  "profile_views": 8737,
+  "likes": 9659,
+  "comments": 584,
+  "shares": 2104,
+  "saves": 2136,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 1064
+   "valor": 1347
   }
  ],
  "seguidores_serie": [
@@ -300,8 +300,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1633.7,
-   "views": 2648.5,
+   "alcance": 1635.4,
+   "views": 2651.0,
    "compart": 23.5,
    "salvos": 8.7,
    "seguidores": 2.4,
@@ -310,8 +310,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 841.2,
-   "views": 1034.8,
+   "alcance": 836.1,
+   "views": 1029.2,
    "compart": 9.5,
    "salvos": 2.9,
    "seguidores": null,
@@ -320,9 +320,9 @@
  ],
  "top": [
   {
-   "views": 9219,
-   "alcance": 5881,
-   "compart": 120,
+   "views": 9244,
+   "alcance": 5896,
+   "compart": 121,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
@@ -330,7 +330,7 @@
   },
   {
    "views": 4016,
-   "alcance": 2971,
+   "alcance": 2976,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -347,8 +347,8 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3622,
-   "alcance": 2477,
+   "views": 3624,
+   "alcance": 2480,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -383,7 +383,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2583,
+   "views": 2584,
    "alcance": 2099,
    "compart": 27,
    "formato": "reels",
@@ -393,9 +393,9 @@
   }
  ],
  "canais": {
-  "instagram": 1178,
+  "instagram": 1180,
   "comentario": 245,
-  "whatsapp": 950
+  "whatsapp": 952
  },
  "por_dia": [
   [
@@ -668,9 +668,9 @@
   ],
   [
    "2026-12-26",
-   16
+   20
   ]
  ],
  "repositorio": 98,
- "total_publico": 2373
+ "total_publico": 2377
 }
