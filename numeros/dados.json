@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T15:59:18",
- "seguidores": 13669,
+ "atualizado_em": "2026-12-26T16:48:05",
+ "seguidores": 13684,
  "posts": 100,
  "t28": {
-  "views": 297865,
-  "accounts_engaged": 8445,
-  "total_interactions": 14924,
-  "profile_views": 8787,
-  "likes": 9774,
+  "views": 298198,
+  "accounts_engaged": 8458,
+  "total_interactions": 14971,
+  "profile_views": 8799,
+  "likes": 9801,
   "comments": 600,
   "shares": 2110,
-  "saves": 2156,
+  "saves": 2159,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 2457
+   "valor": 2700
   }
  ],
  "seguidores_serie": [
@@ -294,24 +294,24 @@
   "2026-12-23": 23,
   "2026-12-24": 52,
   "2026-12-25": 14,
-  "2026-12-26": 2
+  "2026-12-26": 3
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1644.2,
-   "views": 2660.0,
+   "alcance": 1644.6,
+   "views": 2661.3,
    "compart": 23.5,
-   "salvos": 8.7,
+   "salvos": 8.8,
    "seguidores": 2.4,
    "visitas_perfil": 11.8
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 840.3,
-   "views": 1036.3,
+   "alcance": 841.2,
+   "views": 1037.4,
    "compart": 9.5,
    "salvos": 2.9,
    "seguidores": null,
@@ -320,8 +320,8 @@
  ],
  "top": [
   {
-   "views": 9334,
-   "alcance": 5989,
+   "views": 9348,
+   "alcance": 5994,
    "compart": 121,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -329,8 +329,8 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4019,
-   "alcance": 2976,
+   "views": 4023,
+   "alcance": 2980,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -383,7 +383,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2589,
+   "views": 2591,
    "alcance": 2101,
    "compart": 27,
    "formato": "reels",
@@ -393,9 +393,9 @@
   }
  ],
  "canais": {
-  "instagram": 1182,
+  "instagram": 1183,
   "comentario": 247,
-  "whatsapp": 956
+  "whatsapp": 958
  },
  "por_dia": [
   [
@@ -668,9 +668,9 @@
   ],
   [
    "2026-12-26",
-   28
+   31
   ]
  ],
  "repositorio": 100,
- "total_publico": 2385
+ "total_publico": 2388
 }
