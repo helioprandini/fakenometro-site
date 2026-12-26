@@ -456,7 +456,7 @@ function cartaoCanais(c, i){
         s.estado === "agendado" ? `<div class="acoes" style="margin-top:8px"><button class="b-copiar" onclick="acaoCanal('${c.chave}','threads','cancelar')">Cancelar</button></div>` : s.link ? `<div style="margin-top:8px"><a href="${esc(s.link)}" target="_blank" rel="noopener">Abrir no Threads</a></div>` : "");
   } else if (aberto === "tiktok"){
     const s = k.tiktok, livre = s.estado === "falta" || s.estado === "falhou";
-    painel = `<div style="font-weight:800">Reels no TikTok</div><div class="sub">${livre ? "O envio é feito pelo Chrome, no computador. O rótulo de conteúdo de IA vai ligado." : s.estado === "pedido" ? "Pedido anotado" + (s.quando ? " para" + quandoCurto(s.quando) : ", para publicar assim que possível") + ". Aguardando o envio pelo Chrome." : "Situação: " + nomeEstado(s)}</div>` +
+    painel = `<div style="font-weight:800">Reels no TikTok</div><div class="sub">${livre ? "O envio é feito pelo Chrome, no computador." : s.estado === "pedido" ? "Pedido anotado" + (s.quando ? " para" + quandoCurto(s.quando) : ", para publicar assim que possível") + ". Aguardando o envio pelo Chrome." : "Situação: " + nomeEstado(s)}</div>` +
       (s.motivo ? `<div style="margin-top:6px;font-weight:800">Não saiu: ${esc(s.motivo)}.</div>` : "") +
       (s.estado === "publicado" ? "" : `<textarea id="tk-${c.chave}" rows="7" ${livre ? "" : "readonly"} style="${campo};margin-top:6px">${esc(s.legenda || k.legenda)}</textarea>`) +
       (livre ? `<div class="acoes" style="margin-top:8px"><button class="b-feito" onclick="tiktokAgora('${c.chave}')">Publicar agora</button><button class="b-copiar" onclick="mostrarQuando('${c.chave}')">Agendar para…</button></div>${agendarCampos(`tiktokAgendar('${c.chave}')`, 'tiktok')}` :
