@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-25T20:06:49",
- "seguidores": 13550,
+ "atualizado_em": "2026-12-25T20:38:29",
+ "seguidores": 13556,
  "posts": 99,
  "t28": {
-  "views": 304605,
+  "views": 304735,
   "accounts_engaged": 8539,
-  "total_interactions": 15038,
-  "profile_views": 9011,
-  "likes": 9874,
+  "total_interactions": 15045,
+  "profile_views": 9019,
+  "likes": 9879,
   "comments": 588,
   "shares": 2115,
-  "saves": 2168,
+  "saves": 2170,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-25",
-   "valor": 3014
+   "valor": 3108
   }
  ],
  "seguidores_serie": [
@@ -293,14 +293,14 @@
   "2026-12-22": 19,
   "2026-12-23": 23,
   "2026-12-24": 52,
-  "2026-12-25": 12
+  "2026-12-25": 14
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1611.5,
-   "views": 2613.3,
+   "alcance": 1613.4,
+   "views": 2615.5,
    "compart": 23.5,
    "salvos": 8.3,
    "seguidores": 2.4,
@@ -309,8 +309,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 834.5,
-   "views": 1025.4,
+   "alcance": 834.7,
+   "views": 1026.0,
    "compart": 9.4,
    "salvos": 2.8,
    "seguidores": null,
@@ -319,8 +319,8 @@
  ],
  "top": [
   {
-   "views": 8865,
-   "alcance": 5652,
+   "views": 8888,
+   "alcance": 5672,
    "compart": 120,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -337,7 +337,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3721,
+   "views": 3722,
    "alcance": 1571,
    "compart": 9,
    "formato": "carrossel",
@@ -346,7 +346,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3609,
+   "views": 3610,
    "alcance": 2470,
    "compart": 16,
    "formato": "carrossel",
@@ -364,7 +364,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3281,
+   "views": 3282,
    "alcance": 2696,
    "compart": 22,
    "formato": "reels",
