@@ -564,12 +564,32 @@ async function acaoPauta(id, acao){
 }
 
 // ---------- Do dia: a grade de 6 posts (às 7h) ----------
-let pacote = {}, diaBlobs = {}, desloc = 0;
+let pacote = {}, diaBlobs = {}, desloc = 0, canalDia = "instagram", canaisDia = {threads: [], tiktok: []}, canaisDiaDe = "";
 function dataDia(k){ return new Date(Date.now() + k * 864e5).toLocaleDateString("en-CA", {timeZone: "America/Sao_Paulo"}); }
 function rotuloDia(k){ if (!k) return "Hoje"; const d = new Date(Date.now() + k * 864e5); return d.toLocaleDateString("pt-BR", {weekday: "short", timeZone: "America/Sao_Paulo"}).replace(".", "") + " " + d.toLocaleDateString("pt-BR", {day: "2-digit", timeZone: "America/Sao_Paulo"}); }
-function trocarDia(k){ desloc = k; pacote = {}; diaBlobs = {}; desenharDia(); carregarDia(); }
+function trocarDia(k){ desloc = k; pacote = {}; diaBlobs = {}; canaisDia = {threads: [], tiktok: []}; canaisDiaDe = ""; desenharDia(); carregarDia(); }
+function trocarCanalDia(c){ canalDia = c; desenharDia(); }
 // Sete dias, um botão pequeno por dia (Roberta, 9/11: "7 botoes... pequenininho mesmo").
-function abasDia(){ return `<div style="display:flex;gap:4px;margin-bottom:12px">` + [0,1,2,3,4,5,6].map(k => `<button class="${k === desloc ? "b-feito" : "b-copiar"}" onclick="trocarDia(${k})" style="flex:1;min-width:0;padding:6px 2px;font-size:11px;line-height:1.1">${rotuloDia(k)}</button>`).join("") + `</div>`; }
+function abasDia(){ return `<div style="display:flex;gap:4px;margin-bottom:12px">` + [0,1,2,3,4,5,6].map(k => `<button class="${k === desloc ? "b-feito" : "b-copiar"}" onclick="trocarDia(${k})" style="flex:1;min-width:0;padding:6px 2px;font-size:11px;line-height:1.1">${rotuloDia(k)}</button>`).join("") + `</div><div style="display:flex;gap:4px;margin-bottom:12px">` + [["instagram", "Instagram"], ["threads", "Threads"], ["tiktok", "TikTok"]].map(([c, n]) => `<button class="${c === canalDia ? "b-feito" : "b-desc"}" onclick="trocarCanalDia('${c}')" style="flex:1;min-width:0;padding:8px 2px;font-size:13px">${n}</button>`).join("") + `</div>`; }
+const ESTADO_CANAL = {pedido: ["#f2c14e", "Pedido, ainda não agendado"], agendado: ["#5b9cf5", "Agendado"], publicando: ["#f2c14e", "Publicando"], publicado: ["#5fb878", "Publicado"], falhou: ["#e5645c", "Falhou"]};
+function desenharCanalDia(el){
+  const nome = canalDia === "threads" ? "Threads" : "TikTok", L = canaisDia[canalDia] || [];
+  el.innerHTML = abasDia() + `<div class="cartao" style="margin-bottom:12px"><h2>${nome} · ${dataDia(desloc).slice(8,10)}/${dataDia(desloc).slice(5,7)} · ${L.filter(x => x.estado === "publicado").length}/${L.length} publicados</h2>` +
+    (!canaisDiaDe ? `<div class="sub">Carregando…</div>` : !L.length ? `<div class="sub">Nada marcado no ${nome} para este dia.</div>` : L.map(x => { const [cor, rot] = ESTADO_CANAL[x.estado] || ["#999", x.estado];
+      return `<div style="margin-top:18px;border-top:1px solid var(--linha);padding-top:12px"><div style="font-weight:700">${x.hora} · ${esc(x.titulo.replace(/^Reels:\s*(\[[^\]]*\]\s*)?/, ""))}</div>
+        <div style="display:inline-block;margin-top:6px;padding:3px 10px;border-radius:8px;background:${cor};color:#111;font-weight:800;font-size:12px">${rot}</div>
+        ${x.motivo ? `<div class="meta">${esc(x.motivo)}</div>` : ""}
+        ${x.video ? `<video id="cd-${x.id}" controls playsinline preload="metadata" style="display:block;width:100%;max-width:240px;aspect-ratio:9/16;border-radius:10px;margin-top:8px;background:#000"></video>` : ""}
+        <div class="sub" style="margin-top:8px;white-space:pre-wrap">${esc(x.texto)}</div></div>`; }).join("")) + `</div>`;
+  L.filter(x => x.video).forEach(x => bibImg(x.id, "v.mp4").then(b => { const e = $("cd-" + x.id); if (e && !e.src) e.src = URL.createObjectURL(b) + "#t=0.5"; }).catch(() => {}));
+}
+async function carregarCanaisDia(){
+  const dia = dataDia(desloc);
+  try{ const r = await fetch(`${BASE}/cockpit/canais/${dia}`, {headers: H(), cache: "no-store"}); if (!r.ok) return; const novo = await r.json();
+       if (dia !== dataDia(desloc)) return;
+       const mudou = canaisDiaDe !== dia || JSON.stringify(novo) !== JSON.stringify(canaisDia); canaisDia = novo; canaisDiaDe = dia; if (mudou && canalDia !== "instagram") desenharDia(); }
+  catch(e){}
+}
 async function blobDia(nome){
   if (!diaBlobs[nome]){ const r = await fetch(`${BASE}/cockpit/dia/arquivo/${pacote.dia}/${nome}`, {headers: H()}); if (!r.ok) throw new Error(r.status); diaBlobs[nome] = await r.blob(); }
   return diaBlobs[nome];
@@ -594,6 +614,7 @@ function blocoMusica(m){ return m ? `<div class="sub" style="margin:8px 0">🎵 
 // Grade da Roberta (2026-10-21): 08h e 09h carrossel curto · 12h e 14h carrossel longo · 18h e 20h Reels
 function desenharDia(){
   const el = $("dia"), posts = pacote.posts || [];
+  if (canalDia !== "instagram"){ desenharCanalDia(el); return; }
   if (!posts.length){ el.innerHTML = abasDia() + (desloc ? `<div class="sub" style="margin-bottom:12px">Nada programado para ${rotuloDia(desloc)} ainda.</div>` : ""); return; }
   const feito = x => x.status === "publicado";
   const lado = l => ({direita: "favorece a direita", esquerda: "favorece a esquerda", neutro: "neutro / sem prova"})[l] || "";
@@ -625,6 +646,7 @@ function desenharDia(){
     const e = $(`dia-${p.slot}-${i}`); if (e) e.src = URL.createObjectURL(b); }).catch(() => {})));
 }
 async function carregarDia(){
+  carregarCanaisDia();
   try{ const r = await fetch(desloc ? `${BASE}/cockpit/dia/arquivo/${dataDia(desloc)}/dia.json` : BASE + "/cockpit/dia", {headers: H(), cache: "no-store"}); const novo = r.ok ? await r.json() : {};
        if (novo.gerado_em !== pacote.gerado_em) diaBlobs = {};
        const mudou = JSON.stringify(novo) !== JSON.stringify(pacote); pacote = novo; if (mudou) desenharDia(); }
