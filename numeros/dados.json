@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-27T04:41:27",
- "seguidores": 13825,
+ "atualizado_em": "2026-12-27T05:46:00",
+ "seguidores": 13832,
  "posts": 102,
  "t28": {
-  "views": 302999,
-  "accounts_engaged": 8710,
-  "total_interactions": 15738,
-  "profile_views": 9046,
-  "likes": 10142,
-  "comments": 624,
-  "shares": 2427,
-  "saves": 2231,
+  "views": 283110,
+  "accounts_engaged": 8436,
+  "total_interactions": 15270,
+  "profile_views": 8605,
+  "likes": 9811,
+  "comments": 604,
+  "shares": 2384,
+  "saves": 2163,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-11-29",
-   "valor": 10841
-  },
   {
    "dia": "2026-11-30",
    "valor": 8754
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 6194
+   "valor": 6234
+  },
+  {
+   "dia": "2026-12-27",
+   "valor": 109
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-11-29",
-   "valor": 331
-  },
   {
    "dia": "2026-11-30",
    "valor": 111
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-26",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-27",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -294,14 +294,15 @@
   "2026-12-23": 23,
   "2026-12-24": 52,
   "2026-12-25": 14,
-  "2026-12-26": 11
+  "2026-12-26": 11,
+  "2026-12-27": 1
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1782.4,
-   "views": 2876.9,
+   "alcance": 1783.1,
+   "views": 2877.6,
    "compart": 26.1,
    "salvos": 9.9,
    "seguidores": 2.7,
@@ -310,8 +311,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 839.5,
-   "views": 1039.1,
+   "alcance": 840.1,
+   "views": 1039.7,
    "compart": 16.1,
    "salvos": 3.0,
    "seguidores": null,
@@ -320,8 +321,8 @@
  ],
  "top": [
   {
-   "views": 9591,
-   "alcance": 6125,
+   "views": 9598,
+   "alcance": 6132,
    "compart": 122,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -329,7 +330,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4033,
+   "views": 4037,
    "alcance": 2993,
    "compart": 4,
    "formato": "reels",
@@ -395,7 +396,7 @@
  "canais": {
   "instagram": 1192,
   "comentario": 251,
-  "whatsapp": 970
+  "whatsapp": 971
  },
  "por_dia": [
   [
@@ -672,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   5
+   6
   ]
  ],
  "repositorio": 100,
- "total_publico": 2413
+ "total_publico": 2414
 }
