@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-27T03:38:08",
- "seguidores": 13822,
+ "atualizado_em": "2026-12-27T04:41:27",
+ "seguidores": 13825,
  "posts": 102,
  "t28": {
-  "views": 302942,
-  "accounts_engaged": 8691,
-  "total_interactions": 15730,
-  "profile_views": 9043,
-  "likes": 10135,
+  "views": 302999,
+  "accounts_engaged": 8710,
+  "total_interactions": 15738,
+  "profile_views": 9046,
+  "likes": 10142,
   "comments": 624,
   "shares": 2427,
   "saves": 2231,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 6161
+   "valor": 6194
   }
  ],
  "seguidores_serie": [
@@ -301,7 +301,7 @@
    "grupo": "carrossel",
    "posts": 10,
    "alcance": 1782.4,
-   "views": 2876.7,
+   "views": 2876.9,
    "compart": 26.1,
    "salvos": 9.9,
    "seguidores": 2.7,
@@ -310,8 +310,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 839.2,
-   "views": 1038.6,
+   "alcance": 839.5,
+   "views": 1039.1,
    "compart": 16.1,
    "salvos": 3.0,
    "seguidores": null,
@@ -320,7 +320,7 @@
  ],
  "top": [
   {
-   "views": 9589,
+   "views": 9591,
    "alcance": 6125,
    "compart": 122,
    "formato": "carrossel",
