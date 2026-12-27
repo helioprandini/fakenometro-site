@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T19:05:30",
- "seguidores": 14012,
+ "atualizado_em": "2026-12-27T19:47:16",
+ "seguidores": 14022,
  "posts": 105,
  "t28": {
-  "views": 294040,
-  "accounts_engaged": 8705,
-  "total_interactions": 15894,
-  "profile_views": 8850,
-  "likes": 10258,
+  "views": 294848,
+  "accounts_engaged": 8725,
+  "total_interactions": 15915,
+  "profile_views": 8858,
+  "likes": 10280,
   "comments": 642,
-  "shares": 2449,
-  "saves": 2222,
+  "shares": 2450,
+  "saves": 2225,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 5590
+   "valor": 5905
   }
  ],
  "seguidores_serie": [
@@ -295,15 +295,15 @@
   "2026-12-24": 52,
   "2026-12-25": 14,
   "2026-12-26": 11,
-  "2026-12-27": 9
+  "2026-12-27": 11
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1617.5,
-   "views": 2667.3,
-   "compart": 24.4,
+   "alcance": 1638.7,
+   "views": 2692.6,
+   "compart": 25.9,
    "salvos": 9.2,
    "seguidores": 2.7,
    "visitas_perfil": 12.3
@@ -311,8 +311,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 884.0,
-   "views": 1097.2,
+   "alcance": 887.0,
+   "views": 1100.9,
    "compart": 16.2,
    "salvos": 3.1,
    "seguidores": null,
@@ -321,8 +321,8 @@
  ],
  "top": [
   {
-   "views": 9928,
-   "alcance": 6313,
+   "views": 9942,
+   "alcance": 6321,
    "compart": 126,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -366,7 +366,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2650,
+   "views": 2651,
    "alcance": 1753,
    "compart": 85,
    "formato": "reels",
@@ -396,7 +396,7 @@
  "canais": {
   "instagram": 1208,
   "comentario": 254,
-  "whatsapp": 993
+  "whatsapp": 999
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   47
+   53
   ]
  ],
- "repositorio": 100,
- "total_publico": 2455
+ "repositorio": 101,
+ "total_publico": 2461
 }
