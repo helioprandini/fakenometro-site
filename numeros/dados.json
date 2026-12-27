@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T20:44:27",
- "seguidores": 13734,
+ "atualizado_em": "2026-12-26T21:48:52",
+ "seguidores": 13768,
  "posts": 102,
  "t28": {
-  "views": 300143,
-  "accounts_engaged": 8575,
-  "total_interactions": 15151,
-  "profile_views": 8900,
-  "likes": 9936,
-  "comments": 609,
-  "shares": 2121,
-  "saves": 2182,
+  "views": 300883,
+  "accounts_engaged": 8594,
+  "total_interactions": 15222,
+  "profile_views": 8933,
+  "likes": 9990,
+  "comments": 611,
+  "shares": 2124,
+  "saves": 2194,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 4157
+   "valor": 4674
   }
  ],
  "seguidores_serie": [
@@ -294,14 +294,14 @@
   "2026-12-23": 23,
   "2026-12-24": 52,
   "2026-12-25": 14,
-  "2026-12-26": 7
+  "2026-12-26": 8
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1773.9,
-   "views": 2861.0,
+   "alcance": 1776.4,
+   "views": 2865.5,
    "compart": 26.1,
    "salvos": 9.7,
    "seguidores": 2.7,
@@ -310,8 +310,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 821.8,
-   "views": 1016.3,
+   "alcance": 827.4,
+   "views": 1024.3,
    "compart": 9.2,
    "salvos": 2.9,
    "seguidores": null,
@@ -320,8 +320,8 @@
  ],
  "top": [
   {
-   "views": 9453,
-   "alcance": 6053,
+   "views": 9497,
+   "alcance": 6078,
    "compart": 122,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -347,7 +347,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3635,
+   "views": 3636,
    "alcance": 2484,
    "compart": 16,
    "formato": "carrossel",
@@ -383,8 +383,8 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2600,
-   "alcance": 2110,
+   "views": 2602,
+   "alcance": 2115,
    "compart": 27,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -393,7 +393,7 @@
   }
  ],
  "canais": {
-  "instagram": 1186,
+  "instagram": 1188,
   "comentario": 249,
   "whatsapp": 966
  },
@@ -668,9 +668,9 @@
   ],
   [
    "2026-12-26",
-   44
+   46
   ]
  ],
  "repositorio": 100,
- "total_publico": 2401
+ "total_publico": 2403
 }
