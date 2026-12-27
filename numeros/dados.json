@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T15:43:29",
- "seguidores": 13966,
+ "atualizado_em": "2026-12-27T16:57:18",
+ "seguidores": 13978,
  "posts": 104,
  "t28": {
-  "views": 290808,
-  "accounts_engaged": 8661,
-  "total_interactions": 15697,
-  "profile_views": 8793,
-  "likes": 10137,
-  "comments": 626,
-  "shares": 2422,
-  "saves": 2202,
+  "views": 291587,
+  "accounts_engaged": 8686,
+  "total_interactions": 15761,
+  "profile_views": 8806,
+  "likes": 10179,
+  "comments": 636,
+  "shares": 2428,
+  "saves": 2208,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 4315
+   "valor": 4664
   }
  ],
  "seguidores_serie": [
@@ -295,14 +295,14 @@
   "2026-12-24": 52,
   "2026-12-25": 14,
   "2026-12-26": 11,
-  "2026-12-27": 5
+  "2026-12-27": 7
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 9,
-   "alcance": 1732.4,
-   "views": 2856.9,
+   "alcance": 1734.0,
+   "views": 2859.2,
    "compart": 26.9,
    "salvos": 10.1,
    "seguidores": 3.0,
@@ -311,8 +311,8 @@
   {
    "grupo": "reels",
    "posts": 41,
-   "alcance": 856.5,
-   "views": 1059.4,
+   "alcance": 861.0,
+   "views": 1066.1,
    "compart": 15.9,
    "salvos": 3.0,
    "seguidores": null,
@@ -321,8 +321,8 @@
  ],
  "top": [
   {
-   "views": 9860,
-   "alcance": 6261,
+   "views": 9880,
+   "alcance": 6275,
    "compart": 125,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -330,7 +330,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4057,
+   "views": 4058,
    "alcance": 3006,
    "compart": 4,
    "formato": "reels",
@@ -348,7 +348,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3657,
+   "views": 3658,
    "alcance": 2497,
    "compart": 16,
    "formato": "carrossel",
@@ -375,7 +375,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2620,
+   "views": 2622,
    "alcance": 2132,
    "compart": 28,
    "formato": "reels",
@@ -396,7 +396,7 @@
  "canais": {
   "instagram": 1205,
   "comentario": 253,
-  "whatsapp": 990
+  "whatsapp": 991
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   40
+   41
   ]
  ],
  "repositorio": 100,
- "total_publico": 2448
+ "total_publico": 2449
 }
