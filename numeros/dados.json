@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T14:39:40",
- "seguidores": 13960,
+ "atualizado_em": "2026-12-27T15:43:29",
+ "seguidores": 13966,
  "posts": 104,
  "t28": {
-  "views": 290092,
-  "accounts_engaged": 8655,
-  "total_interactions": 15673,
-  "profile_views": 8788,
-  "likes": 10117,
+  "views": 290808,
+  "accounts_engaged": 8661,
+  "total_interactions": 15697,
+  "profile_views": 8793,
+  "likes": 10137,
   "comments": 626,
-  "shares": 2419,
-  "saves": 2201,
+  "shares": 2422,
+  "saves": 2202,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 4061
+   "valor": 4315
   }
  ],
  "seguidores_serie": [
@@ -301,18 +301,18 @@
   {
    "grupo": "carrossel",
    "posts": 9,
-   "alcance": 1732.1,
-   "views": 2852.8,
-   "compart": 26.8,
-   "salvos": 9.9,
-   "seguidores": 2.9,
-   "visitas_perfil": 12.7
+   "alcance": 1732.4,
+   "views": 2856.9,
+   "compart": 26.9,
+   "salvos": 10.1,
+   "seguidores": 3.0,
+   "visitas_perfil": 12.9
   },
   {
    "grupo": "reels",
    "posts": 41,
-   "alcance": 850.6,
-   "views": 1053.4,
+   "alcance": 856.5,
+   "views": 1059.4,
    "compart": 15.9,
    "salvos": 3.0,
    "seguidores": null,
@@ -321,16 +321,16 @@
  ],
  "top": [
   {
-   "views": 9827,
-   "alcance": 6258,
-   "compart": 124,
+   "views": 9860,
+   "alcance": 6261,
+   "compart": 125,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4056,
+   "views": 4057,
    "alcance": 3006,
    "compart": 4,
    "formato": "reels",
@@ -348,7 +348,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3655,
+   "views": 3657,
    "alcance": 2497,
    "compart": 16,
    "formato": "carrossel",
@@ -375,7 +375,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2618,
+   "views": 2620,
    "alcance": 2132,
    "compart": 28,
    "formato": "reels",
@@ -394,7 +394,7 @@
   }
  ],
  "canais": {
-  "instagram": 1204,
+  "instagram": 1205,
   "comentario": 253,
   "whatsapp": 990
  },
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   39
+   40
   ]
  ],
  "repositorio": 100,
- "total_publico": 2447
+ "total_publico": 2448
 }
