@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-26T19:40:44",
- "seguidores": 13722,
- "posts": 101,
+ "atualizado_em": "2026-12-26T20:44:27",
+ "seguidores": 13734,
+ "posts": 102,
  "t28": {
-  "views": 299834,
-  "accounts_engaged": 8565,
-  "total_interactions": 15123,
-  "profile_views": 8885,
-  "likes": 9915,
+  "views": 300143,
+  "accounts_engaged": 8575,
+  "total_interactions": 15151,
+  "profile_views": 8900,
+  "likes": 9936,
   "comments": 609,
-  "shares": 2120,
-  "saves": 2177,
+  "shares": 2121,
+  "saves": 2182,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-26",
-   "valor": 3913
+   "valor": 4157
   }
  ],
  "seguidores_serie": [
@@ -294,25 +294,25 @@
   "2026-12-23": 23,
   "2026-12-24": 52,
   "2026-12-25": 14,
-  "2026-12-26": 6
+  "2026-12-26": 7
  },
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 11,
-   "alcance": 1650.1,
-   "views": 2669.2,
-   "compart": 23.6,
-   "salvos": 8.9,
-   "seguidores": 2.5,
-   "visitas_perfil": 11.8
+   "posts": 10,
+   "alcance": 1773.9,
+   "views": 2861.0,
+   "compart": 26.1,
+   "salvos": 9.7,
+   "seguidores": 2.7,
+   "visitas_perfil": 12.6
   },
   {
    "grupo": "reels",
-   "posts": 39,
-   "alcance": 840.6,
-   "views": 1039.0,
-   "compart": 9.4,
+   "posts": 40,
+   "alcance": 821.8,
+   "views": 1016.3,
+   "compart": 9.2,
    "salvos": 2.9,
    "seguidores": null,
    "visitas_perfil": null
@@ -320,9 +320,9 @@
  ],
  "top": [
   {
-   "views": 9427,
-   "alcance": 6052,
-   "compart": 121,
+   "views": 9453,
+   "alcance": 6053,
+   "compart": 122,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
@@ -338,7 +338,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3730,
+   "views": 3733,
    "alcance": 1575,
    "compart": 10,
    "formato": "carrossel",
@@ -347,7 +347,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3634,
+   "views": 3635,
    "alcance": 2484,
    "compart": 16,
    "formato": "carrossel",
@@ -365,7 +365,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3295,
+   "views": 3296,
    "alcance": 2704,
    "compart": 22,
    "formato": "reels",
@@ -383,7 +383,7 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2596,
+   "views": 2600,
    "alcance": 2110,
    "compart": 27,
    "formato": "reels",
@@ -395,7 +395,7 @@
  "canais": {
   "instagram": 1186,
   "comentario": 249,
-  "whatsapp": 963
+  "whatsapp": 966
  },
  "por_dia": [
   [
@@ -668,9 +668,9 @@
   ],
   [
    "2026-12-26",
-   41
+   44
   ]
  ],
  "repositorio": 100,
- "total_publico": 2398
+ "total_publico": 2401
 }
