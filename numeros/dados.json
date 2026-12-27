@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T08:55:46",
- "seguidores": 13880,
+ "atualizado_em": "2026-12-27T09:41:46",
+ "seguidores": 13896,
  "posts": 102,
  "t28": {
-  "views": 284478,
-  "accounts_engaged": 8490,
-  "total_interactions": 15403,
-  "profile_views": 8670,
-  "likes": 9909,
-  "comments": 613,
-  "shares": 2393,
-  "saves": 2179,
+  "views": 285019,
+  "accounts_engaged": 8528,
+  "total_interactions": 15453,
+  "profile_views": 8687,
+  "likes": 9942,
+  "comments": 614,
+  "shares": 2404,
+  "saves": 2184,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 1245
+   "valor": 1610
   }
  ],
  "seguidores_serie": [
@@ -295,14 +295,14 @@
   "2026-12-24": 52,
   "2026-12-25": 14,
   "2026-12-26": 11,
-  "2026-12-27": 3
+  "2026-12-27": 5
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1786.8,
-   "views": 2884.8,
+   "alcance": 1787.1,
+   "views": 2886.8,
    "compart": 26.3,
    "salvos": 10.1,
    "seguidores": 2.7,
@@ -311,8 +311,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 844.3,
-   "views": 1045.5,
+   "alcance": 846.2,
+   "views": 1048.0,
    "compart": 16.1,
    "salvos": 3.0,
    "seguidores": null,
@@ -321,8 +321,8 @@
  ],
  "top": [
   {
-   "views": 9662,
-   "alcance": 6166,
+   "views": 9682,
+   "alcance": 6169,
    "compart": 124,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -330,7 +330,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4040,
+   "views": 4043,
    "alcance": 2993,
    "compart": 4,
    "formato": "reels",
@@ -366,7 +366,7 @@
    "titulo": "fakenometro dando alerta: Caiu num golpe e pagou por Pix? Peça a devolução pelo app do seu"
   },
   {
-   "views": 3297,
+   "views": 3299,
    "alcance": 2704,
    "compart": 22,
    "formato": "reels",
@@ -394,9 +394,9 @@
   }
  ],
  "canais": {
-  "instagram": 1194,
+  "instagram": 1196,
   "comentario": 251,
-  "whatsapp": 973
+  "whatsapp": 977
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   10
+   16
   ]
  ],
  "repositorio": 100,
- "total_publico": 2418
+ "total_publico": 2424
 }
