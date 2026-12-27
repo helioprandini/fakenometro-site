@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T13:03:20",
- "seguidores": 13947,
+ "atualizado_em": "2026-12-27T13:35:34",
+ "seguidores": 13953,
  "posts": 104,
  "t28": {
-  "views": 289055,
-  "accounts_engaged": 8641,
-  "total_interactions": 15633,
-  "profile_views": 8765,
-  "likes": 10085,
+  "views": 289406,
+  "accounts_engaged": 8647,
+  "total_interactions": 15648,
+  "profile_views": 8773,
+  "likes": 10100,
   "comments": 624,
   "shares": 2417,
-  "saves": 2198,
+  "saves": 2197,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 3708
+   "valor": 3840
   }
  ],
  "seguidores_serie": [
@@ -301,8 +301,8 @@
   {
    "grupo": "carrossel",
    "posts": 9,
-   "alcance": 1729.7,
-   "views": 2848.4,
+   "alcance": 1730.2,
+   "views": 2850.3,
    "compart": 26.8,
    "salvos": 9.9,
    "seguidores": 2.9,
@@ -311,9 +311,9 @@
   {
    "grupo": "reels",
    "posts": 41,
-   "alcance": 842.7,
-   "views": 1044.3,
-   "compart": 15.8,
+   "alcance": 845.5,
+   "views": 1046.6,
+   "compart": 15.9,
    "salvos": 3.0,
    "seguidores": null,
    "visitas_perfil": null
@@ -321,8 +321,8 @@
  ],
  "top": [
   {
-   "views": 9794,
-   "alcance": 6238,
+   "views": 9808,
+   "alcance": 6243,
    "compart": 124,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -348,7 +348,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3652,
+   "views": 3655,
    "alcance": 2497,
    "compart": 16,
    "formato": "carrossel",
@@ -357,7 +357,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3304,
+   "views": 3305,
    "alcance": 2704,
    "compart": 22,
    "formato": "reels",
@@ -375,9 +375,9 @@
    "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
   },
   {
-   "views": 2616,
+   "views": 2617,
    "alcance": 2132,
-   "compart": 27,
+   "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
    "link": "https://www.instagram.com/reel/DhA4AhrpN3Y/",
@@ -394,9 +394,9 @@
   }
  ],
  "canais": {
-  "instagram": 1199,
+  "instagram": 1203,
   "comentario": 253,
-  "whatsapp": 987
+  "whatsapp": 989
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   31
+   37
   ]
  ],
  "repositorio": 100,
- "total_publico": 2439
+ "total_publico": 2445
 }
