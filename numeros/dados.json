@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T16:57:18",
- "seguidores": 13978,
- "posts": 104,
+ "atualizado_em": "2026-12-27T18:01:45",
+ "seguidores": 14001,
+ "posts": 105,
  "t28": {
-  "views": 291587,
-  "accounts_engaged": 8686,
-  "total_interactions": 15761,
-  "profile_views": 8806,
-  "likes": 10179,
-  "comments": 636,
-  "shares": 2428,
-  "saves": 2208,
+  "views": 292471,
+  "accounts_engaged": 8689,
+  "total_interactions": 15841,
+  "profile_views": 8827,
+  "likes": 10229,
+  "comments": 640,
+  "shares": 2443,
+  "saves": 2219,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 4664
+   "valor": 5138
   }
  ],
  "seguidores_serie": [
@@ -295,35 +295,35 @@
   "2026-12-24": 52,
   "2026-12-25": 14,
   "2026-12-26": 11,
-  "2026-12-27": 7
+  "2026-12-27": 8
  },
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 9,
-   "alcance": 1734.0,
-   "views": 2859.2,
-   "compart": 26.9,
-   "salvos": 10.1,
-   "seguidores": 3.0,
-   "visitas_perfil": 12.9
+   "posts": 10,
+   "alcance": 1568.3,
+   "views": 2602.4,
+   "compart": 24.4,
+   "salvos": 9.2,
+   "seguidores": 2.7,
+   "visitas_perfil": 11.9
   },
   {
    "grupo": "reels",
-   "posts": 41,
-   "alcance": 861.0,
-   "views": 1066.1,
-   "compart": 15.9,
-   "salvos": 3.0,
+   "posts": 40,
+   "alcance": 879.4,
+   "views": 1091.4,
+   "compart": 16.2,
+   "salvos": 3.1,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 9880,
-   "alcance": 6275,
-   "compart": 125,
+   "views": 9903,
+   "alcance": 6301,
+   "compart": 126,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
@@ -357,7 +357,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3306,
+   "views": 3308,
    "alcance": 2704,
    "compart": 22,
    "formato": "reels",
@@ -394,9 +394,9 @@
   }
  ],
  "canais": {
-  "instagram": 1205,
-  "comentario": 253,
-  "whatsapp": 991
+  "instagram": 1206,
+  "comentario": 254,
+  "whatsapp": 992
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   41
+   44
   ]
  ],
  "repositorio": 100,
- "total_publico": 2449
+ "total_publico": 2452
 }
