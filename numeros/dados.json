@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T13:06:09",
- "seguidores": 14247,
+ "atualizado_em": "2026-12-28T13:56:21",
+ "seguidores": 14260,
  "posts": 106,
  "t28": {
-  "views": 288025,
-  "accounts_engaged": 8814,
-  "total_interactions": 16267,
-  "profile_views": 8793,
-  "likes": 10613,
-  "comments": 659,
-  "shares": 2480,
-  "saves": 2195,
+  "views": 288258,
+  "accounts_engaged": 8827,
+  "total_interactions": 16292,
+  "profile_views": 8806,
+  "likes": 10630,
+  "comments": 661,
+  "shares": 2485,
+  "saves": 2198,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 3555
+   "valor": 3708
   }
  ],
  "seguidores_serie": [
@@ -302,19 +302,19 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1755.7,
-   "views": 2888.2,
+   "alcance": 1757.6,
+   "views": 2895.1,
    "compart": 27.7,
-   "salvos": 9.9,
+   "salvos": 10.0,
    "seguidores": 3.4,
-   "visitas_perfil": 13.5
+   "visitas_perfil": 13.6
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 871.2,
-   "views": 1068.4,
-   "compart": 14.2,
+   "alcance": 871.7,
+   "views": 1068.9,
+   "compart": 15.4,
    "salvos": 2.3,
    "seguidores": null,
    "visitas_perfil": null
@@ -322,8 +322,8 @@
  ],
  "top": [
   {
-   "views": 10274,
-   "alcance": 6435,
+   "views": 10289,
+   "alcance": 6438,
    "compart": 142,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3752,
+   "views": 3753,
    "alcance": 1584,
    "compart": 10,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3694,
+   "views": 3695,
    "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
@@ -367,8 +367,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2653,
-   "alcance": 1725,
+   "views": 2701,
+   "alcance": 1739,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -376,8 +376,8 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2644,
-   "alcance": 2147,
+   "views": 2645,
+   "alcance": 2149,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -397,7 +397,7 @@
  "canais": {
   "instagram": 1228,
   "comentario": 258,
-  "whatsapp": 1015
+  "whatsapp": 1017
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   31
+   33
   ]
  ],
  "repositorio": 104,
- "total_publico": 2501
+ "total_publico": 2503
 }
