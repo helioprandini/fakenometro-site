@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-27T19:47:16",
- "seguidores": 14022,
- "posts": 105,
+ "atualizado_em": "2026-12-27T20:50:52",
+ "seguidores": 14039,
+ "posts": 106,
  "t28": {
-  "views": 294848,
-  "accounts_engaged": 8725,
-  "total_interactions": 15915,
-  "profile_views": 8858,
-  "likes": 10280,
+  "views": 295670,
+  "accounts_engaged": 8743,
+  "total_interactions": 15958,
+  "profile_views": 8878,
+  "likes": 10320,
   "comments": 642,
-  "shares": 2450,
-  "saves": 2225,
+  "shares": 2453,
+  "saves": 2229,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 5905
+   "valor": 6153
   }
  ],
  "seguidores_serie": [
@@ -301,28 +301,28 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1638.7,
-   "views": 2692.6,
+   "alcance": 1659.2,
+   "views": 2721.4,
    "compart": 25.9,
-   "salvos": 9.2,
-   "seguidores": 2.7,
-   "visitas_perfil": 12.3
+   "salvos": 9.3,
+   "seguidores": 2.8,
+   "visitas_perfil": 12.4
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 887.0,
-   "views": 1100.9,
-   "compart": 16.2,
-   "salvos": 3.1,
+   "alcance": 846.5,
+   "views": 1038.3,
+   "compart": 14.2,
+   "salvos": 2.3,
    "seguidores": null,
    "visitas_perfil": null
   }
  ],
  "top": [
   {
-   "views": 9942,
-   "alcance": 6321,
+   "views": 9966,
+   "alcance": 6341,
    "compart": 126,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -330,7 +330,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4059,
+   "views": 4060,
    "alcance": 3006,
    "compart": 4,
    "formato": "reels",
@@ -348,7 +348,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3658,
+   "views": 3659,
    "alcance": 2497,
    "compart": 16,
    "formato": "carrossel",
@@ -357,26 +357,17 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3308,
+   "views": 3311,
    "alcance": 2707,
-   "compart": 22,
+   "compart": 25,
    "formato": "reels",
    "quando": "2026-12-14",
    "link": "https://www.instagram.com/reel/Dg6HbULCzkD/",
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2651,
-   "alcance": 1753,
-   "compart": 85,
-   "formato": "reels",
-   "quando": "2026-12-02",
-   "link": "https://www.instagram.com/reel/Dgc9dqGOAqM/",
-   "titulo": "Governo Lula quer trocar carne por insetos? Em parte. O Plano Clima é o plano do governo f"
-  },
-  {
-   "views": 2624,
-   "alcance": 2132,
+   "views": 2627,
+   "alcance": 2135,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -391,12 +382,21 @@
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
+  },
+  {
+   "views": 2535,
+   "alcance": 2049,
+   "compart": 91,
+   "formato": "reels",
+   "quando": "2026-12-07",
+   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
+   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   }
  ],
  "canais": {
   "instagram": 1208,
   "comentario": 254,
-  "whatsapp": 999
+  "whatsapp": 1000
  },
  "por_dia": [
   [
@@ -673,9 +673,9 @@
   ],
   [
    "2026-12-27",
-   53
+   54
   ]
  ],
  "repositorio": 101,
- "total_publico": 2461
+ "total_publico": 2462
 }
