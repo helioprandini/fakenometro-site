@@ -456,7 +456,7 @@ function cartaoCanais(c, i){
         s.estado === "agendado" ? `<div class="acoes" style="margin-top:8px"><button class="b-copiar" onclick="acaoCanal('${c.chave}','threads','cancelar')">Cancelar</button></div>` : s.link ? `<div style="margin-top:8px"><a href="${esc(s.link)}" target="_blank" rel="noopener">Abrir no Threads</a></div>` : "");
   } else if (aberto === "tiktok"){
     const s = k.tiktok, livre = s.estado === "falta" || s.estado === "falhou";
-    painel = `<div style="font-weight:800">Reels no TikTok</div><div class="sub">${livre ? "O envio é feito pelo Chrome, no computador." : s.estado === "pedido" ? "Pedido anotado" + (s.quando ? " para" + quandoCurto(s.quando) : ", para publicar assim que possível") + ". Aguardando o envio pelo Chrome." : "Situação: " + nomeEstado(s)}</div>` +
+    painel = `<div style="font-weight:800">Reels no TikTok</div><div class="sub">${livre ? "O envio é feito pelo Buffer." : s.estado === "pedido" ? "Pedido anotado" + (s.quando ? " para" + quandoCurto(s.quando) : ", para publicar assim que possível") + ". Enviando ao Buffer em até um minuto." : "Situação: " + nomeEstado(s)}</div>` +
       (s.motivo ? `<div style="margin-top:6px;font-weight:800">Não saiu: ${esc(s.motivo)}.</div>` : "") +
       (s.estado === "publicado" ? "" : `<textarea id="tk-${c.chave}" rows="7" ${livre ? "" : "readonly"} style="${campo};margin-top:6px">${esc(s.legenda || k.legenda)}</textarea>`) +
       (livre ? `<div class="acoes" style="margin-top:8px"><button class="b-feito" onclick="tiktokAgora('${c.chave}')">Publicar agora</button><button class="b-copiar" onclick="mostrarQuando('${c.chave}')">Agendar para…</button></div>${agendarCampos(`tiktokAgendar('${c.chave}')`, 'tiktok')}` :
@@ -576,12 +576,13 @@ function desenharCanalDia(el){
   const nome = canalDia === "threads" ? "Threads" : "TikTok", L = canaisDia[canalDia] || [];
   el.innerHTML = abasDia() + `<div class="cartao" style="margin-bottom:12px"><h2>${nome} · ${dataDia(desloc).slice(8,10)}/${dataDia(desloc).slice(5,7)} · ${L.filter(x => x.estado === "publicado").length}/${L.length} publicados</h2>` +
     (!canaisDiaDe ? `<div class="sub">Carregando…</div>` : !L.length ? `<div class="sub">Nada marcado no ${nome} para este dia.</div>` : L.map(x => { const [cor, rot] = ESTADO_CANAL[x.estado] || ["#999", x.estado];
+      if (x.estado === "publicado") return `<div style="display:flex;align-items:center;gap:8px;margin-top:8px;padding:6px 0;border-top:1px solid var(--linha);font-size:14px;color:var(--cinza,#999)"><span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">✅ ${esc(x.titulo.replace(/^Reels:\s*(\[[^\]]*\]\s*)?/, "Reels: "))}</span></div>`;
       return `<div style="margin-top:18px;border-top:1px solid var(--linha);padding-top:12px"><div style="font-weight:700">${x.hora} · ${esc(x.titulo.replace(/^Reels:\s*(\[[^\]]*\]\s*)?/, ""))}</div>
         <div style="display:inline-block;margin-top:6px;padding:3px 10px;border-radius:8px;background:${cor};color:#111;font-weight:800;font-size:12px">${rot}</div>
         ${x.motivo ? `<div class="meta">${esc(x.motivo)}</div>` : ""}
         ${x.video ? `<video id="cd-${x.id}" controls playsinline preload="metadata" style="display:block;width:100%;max-width:240px;aspect-ratio:9/16;border-radius:10px;margin-top:8px;background:#000"></video>` : ""}
         <div class="sub" style="margin-top:8px;white-space:pre-wrap">${esc(x.texto)}</div></div>`; }).join("")) + `</div>`;
-  L.filter(x => x.video).forEach(x => bibImg(x.id, "v.mp4").then(b => { const e = $("cd-" + x.id); if (e && !e.src) e.src = URL.createObjectURL(b) + "#t=0.5"; }).catch(() => {}));
+  L.filter(x => x.video && x.estado !== "publicado").forEach(x => bibImg(x.id, "v.mp4").then(b => { const e = $("cd-" + x.id); if (e && !e.src) e.src = URL.createObjectURL(b) + "#t=0.5"; }).catch(() => {}));
 }
 async function carregarCanaisDia(){
   const dia = dataDia(desloc);
