@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T06:53:13",
- "seguidores": 14148,
+ "atualizado_em": "2026-12-28T07:57:00",
+ "seguidores": 14177,
  "posts": 106,
  "t28": {
-  "views": 283984,
-  "accounts_engaged": 8650,
-  "total_interactions": 15883,
-  "profile_views": 8674,
-  "likes": 10335,
-  "comments": 649,
-  "shares": 2425,
-  "saves": 2159,
+  "views": 285027,
+  "accounts_engaged": 8702,
+  "total_interactions": 15942,
+  "profile_views": 8708,
+  "likes": 10379,
+  "comments": 651,
+  "shares": 2426,
+  "saves": 2170,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 679
+   "valor": 1524
   }
  ],
  "seguidores_serie": [
@@ -302,18 +302,18 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1721.5,
-   "views": 2823.1,
-   "compart": 27.3,
+   "alcance": 1727.7,
+   "views": 2832.1,
+   "compart": 27.4,
    "salvos": 9.8,
    "seguidores": 3.2,
-   "visitas_perfil": 12.9
+   "visitas_perfil": 13.0
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 860.9,
-   "views": 1056.3,
+   "alcance": 862.5,
+   "views": 1058.6,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,16 +322,16 @@
  ],
  "top": [
   {
-   "views": 10124,
-   "alcance": 6407,
-   "compart": 140,
+   "views": 10153,
+   "alcance": 6417,
+   "compart": 141,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4065,
+   "views": 4066,
    "alcance": 3006,
    "compart": 4,
    "formato": "reels",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3746,
+   "views": 3747,
    "alcance": 1580,
    "compart": 10,
    "formato": "carrossel",
@@ -367,7 +367,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2635,
+   "views": 2636,
    "alcance": 2141,
    "compart": 28,
    "formato": "reels",
