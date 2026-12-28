@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T12:02:31",
- "seguidores": 14241,
+ "atualizado_em": "2026-12-28T13:06:09",
+ "seguidores": 14247,
  "posts": 106,
  "t28": {
-  "views": 287656,
+  "views": 288025,
   "accounts_engaged": 8814,
-  "total_interactions": 16208,
-  "profile_views": 8777,
-  "likes": 10602,
+  "total_interactions": 16267,
+  "profile_views": 8793,
+  "likes": 10613,
   "comments": 659,
-  "shares": 2438,
-  "saves": 2192,
+  "shares": 2480,
+  "saves": 2195,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 3386
+   "valor": 3555
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 0
+   "valor": 272
   },
   {
    "dia": "2026-12-28",
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1750.7,
-   "views": 2879.7,
+   "alcance": 1755.7,
+   "views": 2888.2,
    "compart": 27.7,
    "salvos": 9.9,
    "seguidores": 3.4,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 870.4,
-   "views": 1067.6,
+   "alcance": 871.2,
+   "views": 1068.4,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,7 +322,7 @@
  ],
  "top": [
   {
-   "views": 10259,
+   "views": 10274,
    "alcance": 6435,
    "compart": 142,
    "formato": "carrossel",
@@ -367,6 +367,15 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
+   "views": 2653,
+   "alcance": 1725,
+   "compart": 16,
+   "formato": "carrossel",
+   "quando": "2026-12-27",
+   "link": "https://www.instagram.com/p/DhdxnB6lhOD/",
+   "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
+  },
+  {
    "views": 2644,
    "alcance": 2147,
    "compart": 28,
@@ -374,15 +383,6 @@
    "quando": "2026-12-16",
    "link": "https://www.instagram.com/reel/DhA4AhrpN3Y/",
    "titulo": "O governo mexeu no prêmio da Mega-Sena? Confere. A Medida Provisória 1.407, assinada em 10"
-  },
-  {
-   "views": 2594,
-   "alcance": 1693,
-   "compart": 16,
-   "formato": "carrossel",
-   "quando": "2026-12-27",
-   "link": "https://www.instagram.com/p/DhdxnB6lhOD/",
-   "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
    "views": 2563,
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1227,
-  "comentario": 257,
-  "whatsapp": 1012
+  "instagram": 1228,
+  "comentario": 258,
+  "whatsapp": 1015
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   26
+   31
   ]
  ],
  "repositorio": 104,
- "total_publico": 2496
+ "total_publico": 2501
 }
