@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T16:44:24",
- "seguidores": 14293,
+ "atualizado_em": "2026-12-28T17:57:30",
+ "seguidores": 14310,
  "posts": 107,
  "t28": {
-  "views": 289439,
-  "accounts_engaged": 8859,
-  "total_interactions": 16409,
-  "profile_views": 8845,
-  "likes": 10723,
-  "comments": 667,
-  "shares": 2495,
-  "saves": 2213,
+  "views": 290002,
+  "accounts_engaged": 8899,
+  "total_interactions": 16465,
+  "profile_views": 8859,
+  "likes": 10760,
+  "comments": 668,
+  "shares": 2499,
+  "saves": 2216,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 4434
+   "valor": 4806
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1776.3,
-   "views": 2923.8,
+   "alcance": 1783.3,
+   "views": 2936.9,
    "compart": 28.0,
    "salvos": 10.1,
    "seguidores": 3.5,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 869.3,
-   "views": 1067.1,
+   "alcance": 871.5,
+   "views": 1069.9,
    "compart": 15.4,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,7 +322,7 @@
  ],
  "top": [
   {
-   "views": 10324,
+   "views": 10339,
    "alcance": 6471,
    "compart": 142,
    "formato": "carrossel",
@@ -331,7 +331,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4077,
+   "views": 4078,
    "alcance": 3023,
    "compart": 4,
    "formato": "reels",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3753,
+   "views": 3754,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3695,
+   "views": 3698,
    "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
@@ -358,7 +358,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3312,
+   "views": 3313,
    "alcance": 2707,
    "compart": 25,
    "formato": "reels",
@@ -367,8 +367,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2945,
-   "alcance": 1882,
+   "views": 3049,
+   "alcance": 1943,
    "compart": 19,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -376,8 +376,8 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2647,
-   "alcance": 2149,
+   "views": 2648,
+   "alcance": 2152,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1230,
+  "instagram": 1232,
   "comentario": 259,
-  "whatsapp": 1024
+  "whatsapp": 1026
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   43
+   47
   ]
  ],
  "repositorio": 104,
- "total_publico": 2513
+ "total_publico": 2517
 }
