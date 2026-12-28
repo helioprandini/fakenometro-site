@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T09:54:45",
- "seguidores": 14217,
+ "atualizado_em": "2026-12-28T10:58:56",
+ "seguidores": 14230,
  "posts": 106,
  "t28": {
-  "views": 286610,
-  "accounts_engaged": 8810,
-  "total_interactions": 16059,
-  "profile_views": 8745,
-  "likes": 10470,
+  "views": 287232,
+  "accounts_engaged": 8814,
+  "total_interactions": 16120,
+  "profile_views": 8765,
+  "likes": 10527,
   "comments": 657,
   "shares": 2433,
-  "saves": 2183,
+  "saves": 2186,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 2723
+   "valor": 3150
   }
  ],
  "seguidores_serie": [
@@ -296,24 +296,24 @@
   "2026-12-25": 14,
   "2026-12-26": 11,
   "2026-12-27": 12,
-  "2026-12-28": 4
+  "2026-12-28": 5
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1739.8,
-   "views": 2856.7,
-   "compart": 27.5,
+   "alcance": 1745.2,
+   "views": 2869.1,
+   "compart": 27.6,
    "salvos": 9.9,
    "seguidores": 3.3,
-   "visitas_perfil": 13.2
+   "visitas_perfil": 13.3
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 866.5,
-   "views": 1064.0,
+   "alcance": 868.7,
+   "views": 1066.5,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,17 +322,17 @@
  ],
  "top": [
   {
-   "views": 10219,
-   "alcance": 6434,
-   "compart": 141,
+   "views": 10239,
+   "alcance": 6435,
+   "compart": 142,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4072,
-   "alcance": 3010,
+   "views": 4074,
+   "alcance": 3023,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3749,
+   "views": 3752,
    "alcance": 1582,
    "compart": 10,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3688,
+   "views": 3693,
    "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
@@ -358,7 +358,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3311,
+   "views": 3312,
    "alcance": 2707,
    "compart": 25,
    "formato": "reels",
@@ -367,7 +367,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2642,
+   "views": 2644,
    "alcance": 2144,
    "compart": 28,
    "formato": "reels",
@@ -376,7 +376,7 @@
    "titulo": "O governo mexeu no prêmio da Mega-Sena? Confere. A Medida Provisória 1.407, assinada em 10"
   },
   {
-   "views": 2562,
+   "views": 2563,
    "alcance": 1988,
    "compart": 23,
    "formato": "reels",
@@ -385,7 +385,7 @@
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
   },
   {
-   "views": 2535,
+   "views": 2536,
    "alcance": 2049,
    "compart": 91,
    "formato": "reels",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1225,
+  "instagram": 1226,
   "comentario": 256,
-  "whatsapp": 1008
+  "whatsapp": 1010
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   19
+   22
   ]
  ],
- "repositorio": 102,
- "total_publico": 2489
+ "repositorio": 104,
+ "total_publico": 2492
 }
