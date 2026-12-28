@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T08:51:08",
- "seguidores": 14202,
+ "atualizado_em": "2026-12-28T09:54:45",
+ "seguidores": 14217,
  "posts": 106,
  "t28": {
-  "views": 285956,
-  "accounts_engaged": 8731,
-  "total_interactions": 16006,
-  "profile_views": 8732,
-  "likes": 10427,
-  "comments": 654,
-  "shares": 2429,
-  "saves": 2180,
+  "views": 286610,
+  "accounts_engaged": 8810,
+  "total_interactions": 16059,
+  "profile_views": 8745,
+  "likes": 10470,
+  "comments": 657,
+  "shares": 2433,
+  "saves": 2183,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 2196
+   "valor": 2723
   }
  ],
  "seguidores_serie": [
@@ -296,24 +296,24 @@
   "2026-12-25": 14,
   "2026-12-26": 11,
   "2026-12-27": 12,
-  "2026-12-28": 3
+  "2026-12-28": 4
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1733.4,
-   "views": 2843.6,
-   "compart": 27.4,
+   "alcance": 1739.8,
+   "views": 2856.7,
+   "compart": 27.5,
    "salvos": 9.9,
-   "seguidores": 3.2,
-   "visitas_perfil": 13.1
+   "seguidores": 3.3,
+   "visitas_perfil": 13.2
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 864.7,
-   "views": 1061.2,
+   "alcance": 866.5,
+   "views": 1064.0,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,8 +322,8 @@
  ],
  "top": [
   {
-   "views": 10186,
-   "alcance": 6423,
+   "views": 10219,
+   "alcance": 6434,
    "compart": 141,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -331,8 +331,8 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4068,
-   "alcance": 3006,
+   "views": 4072,
+   "alcance": 3010,
    "compart": 4,
    "formato": "reels",
    "quando": "2026-12-19",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3748,
+   "views": 3749,
    "alcance": 1582,
    "compart": 10,
    "formato": "carrossel",
@@ -349,8 +349,8 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3677,
-   "alcance": 2504,
+   "views": 3688,
+   "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
    "quando": "2026-12-14",
@@ -367,8 +367,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2638,
-   "alcance": 2141,
+   "views": 2642,
+   "alcance": 2144,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1222,
+  "instagram": 1225,
   "comentario": 256,
-  "whatsapp": 1005
+  "whatsapp": 1008
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   13
+   19
   ]
  ],
  "repositorio": 102,
- "total_publico": 2483
+ "total_publico": 2489
 }
