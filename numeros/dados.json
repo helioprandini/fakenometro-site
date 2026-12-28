@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T10:58:56",
- "seguidores": 14230,
+ "atualizado_em": "2026-12-28T12:02:31",
+ "seguidores": 14241,
  "posts": 106,
  "t28": {
-  "views": 287232,
+  "views": 287656,
   "accounts_engaged": 8814,
-  "total_interactions": 16120,
-  "profile_views": 8765,
-  "likes": 10527,
-  "comments": 657,
-  "shares": 2433,
-  "saves": 2186,
+  "total_interactions": 16208,
+  "profile_views": 8777,
+  "likes": 10602,
+  "comments": 659,
+  "shares": 2438,
+  "saves": 2192,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 3150
+   "valor": 3386
   }
  ],
  "seguidores_serie": [
@@ -302,18 +302,18 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1745.2,
-   "views": 2869.1,
-   "compart": 27.6,
+   "alcance": 1750.7,
+   "views": 2879.7,
+   "compart": 27.7,
    "salvos": 9.9,
-   "seguidores": 3.3,
-   "visitas_perfil": 13.3
+   "seguidores": 3.4,
+   "visitas_perfil": 13.5
   },
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 868.7,
-   "views": 1066.5,
+   "alcance": 870.4,
+   "views": 1067.6,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,7 +322,7 @@
  ],
  "top": [
   {
-   "views": 10239,
+   "views": 10259,
    "alcance": 6435,
    "compart": 142,
    "formato": "carrossel",
@@ -341,7 +341,7 @@
   },
   {
    "views": 3752,
-   "alcance": 1582,
+   "alcance": 1584,
    "compart": 10,
    "formato": "carrossel",
    "quando": "2026-12-20",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3693,
+   "views": 3694,
    "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
@@ -368,7 +368,7 @@
   },
   {
    "views": 2644,
-   "alcance": 2144,
+   "alcance": 2147,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -376,28 +376,28 @@
    "titulo": "O governo mexeu no prêmio da Mega-Sena? Confere. A Medida Provisória 1.407, assinada em 10"
   },
   {
+   "views": 2594,
+   "alcance": 1693,
+   "compart": 16,
+   "formato": "carrossel",
+   "quando": "2026-12-27",
+   "link": "https://www.instagram.com/p/DhdxnB6lhOD/",
+   "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
+  },
+  {
    "views": 2563,
-   "alcance": 1988,
+   "alcance": 1990,
    "compart": 23,
    "formato": "reels",
    "quando": "2026-12-03",
    "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
    "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
-  },
-  {
-   "views": 2536,
-   "alcance": 2049,
-   "compart": 91,
-   "formato": "reels",
-   "quando": "2026-12-07",
-   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
-   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   }
  ],
  "canais": {
-  "instagram": 1226,
-  "comentario": 256,
-  "whatsapp": 1010
+  "instagram": 1227,
+  "comentario": 257,
+  "whatsapp": 1012
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   22
+   26
   ]
  ],
  "repositorio": 104,
- "total_publico": 2492
+ "total_publico": 2496
 }
