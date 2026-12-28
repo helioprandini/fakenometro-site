@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T05:50:06",
- "seguidores": 14109,
+ "atualizado_em": "2026-12-28T06:53:13",
+ "seguidores": 14148,
  "posts": 106,
  "t28": {
-  "views": 283255,
-  "accounts_engaged": 8616,
-  "total_interactions": 15828,
-  "profile_views": 8641,
-  "likes": 10294,
-  "comments": 646,
-  "shares": 2421,
-  "saves": 2154,
+  "views": 283984,
+  "accounts_engaged": 8650,
+  "total_interactions": 15883,
+  "profile_views": 8674,
+  "likes": 10335,
+  "comments": 649,
+  "shares": 2425,
+  "saves": 2159,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 101
+   "valor": 679
   }
  ],
  "seguidores_serie": [
@@ -296,14 +296,14 @@
   "2026-12-25": 14,
   "2026-12-26": 11,
   "2026-12-27": 12,
-  "2026-12-28": 2
+  "2026-12-28": 3
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1718.2,
-   "views": 2814.8,
+   "alcance": 1721.5,
+   "views": 2823.1,
    "compart": 27.3,
    "salvos": 9.8,
    "seguidores": 3.2,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 859.5,
-   "views": 1054.8,
+   "alcance": 860.9,
+   "views": 1056.3,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,8 +322,8 @@
  ],
  "top": [
   {
-   "views": 10107,
-   "alcance": 6400,
+   "views": 10124,
+   "alcance": 6407,
    "compart": 140,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -331,7 +331,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4063,
+   "views": 4065,
    "alcance": 3006,
    "compart": 4,
    "formato": "reels",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3673,
+   "views": 3674,
    "alcance": 2504,
    "compart": 16,
    "formato": "carrossel",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1215,
+  "instagram": 1219,
   "comentario": 255,
-  "whatsapp": 1004
+  "whatsapp": 1005
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   4
+   9
   ]
  ],
  "repositorio": 102,
- "total_publico": 2474
+ "total_publico": 2479
 }
