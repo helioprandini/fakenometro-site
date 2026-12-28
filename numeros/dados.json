@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T03:43:40",
- "seguidores": 14090,
+ "atualizado_em": "2026-12-28T04:46:57",
+ "seguidores": 14092,
  "posts": 106,
  "t28": {
-  "views": 298933,
+  "views": 299039,
   "accounts_engaged": 8839,
-  "total_interactions": 16124,
-  "profile_views": 8936,
-  "likes": 10444,
+  "total_interactions": 16141,
+  "profile_views": 8941,
+  "likes": 10445,
   "comments": 653,
-  "shares": 2458,
-  "saves": 2254,
+  "shares": 2471,
+  "saves": 2255,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-27",
-   "valor": 7823
+   "valor": 7895
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1715.2,
-   "views": 2805.1,
+   "alcance": 1717.0,
+   "views": 2809.9,
    "compart": 26.0,
    "salvos": 9.8,
    "seguidores": 3.2,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 858.6,
-   "views": 1052.8,
+   "alcance": 858.9,
+   "views": 1053.4,
    "compart": 14.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,7 +322,7 @@
  ],
  "top": [
   {
-   "views": 10069,
+   "views": 10090,
    "alcance": 6400,
    "compart": 127,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3663,
+   "views": 3665,
    "alcance": 2504,
    "compart": 16,
    "formato": "carrossel",
@@ -367,7 +367,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2633,
+   "views": 2634,
    "alcance": 2138,
    "compart": 28,
    "formato": "reels",
