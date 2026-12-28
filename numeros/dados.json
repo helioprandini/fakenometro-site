@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T16:01:34",
- "seguidores": 14284,
+ "atualizado_em": "2026-12-28T16:44:24",
+ "seguidores": 14293,
  "posts": 107,
  "t28": {
-  "views": 289111,
-  "accounts_engaged": 8839,
-  "total_interactions": 16378,
-  "profile_views": 8835,
-  "likes": 10695,
-  "comments": 664,
-  "shares": 2492,
-  "saves": 2207,
+  "views": 289439,
+  "accounts_engaged": 8859,
+  "total_interactions": 16409,
+  "profile_views": 8845,
+  "likes": 10723,
+  "comments": 667,
+  "shares": 2495,
+  "saves": 2213,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 4267
+   "valor": 4434
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1768.6,
-   "views": 2917.9,
+   "alcance": 1776.3,
+   "views": 2923.8,
    "compart": 28.0,
    "salvos": 10.1,
    "seguidores": 3.5,
@@ -312,9 +312,9 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 867.8,
-   "views": 1065.4,
-   "compart": 15.3,
+   "alcance": 869.3,
+   "views": 1067.1,
+   "compart": 15.4,
    "salvos": 2.3,
    "seguidores": null,
    "visitas_perfil": null
@@ -322,8 +322,8 @@
  ],
  "top": [
   {
-   "views": 10311,
-   "alcance": 6444,
+   "views": 10324,
+   "alcance": 6471,
    "compart": 142,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -331,7 +331,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4074,
+   "views": 4077,
    "alcance": 3023,
    "compart": 4,
    "formato": "reels",
@@ -367,8 +367,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 2901,
-   "alcance": 1835,
+   "views": 2945,
+   "alcance": 1882,
    "compart": 19,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1229,
-  "comentario": 258,
-  "whatsapp": 1022
+  "instagram": 1230,
+  "comentario": 259,
+  "whatsapp": 1024
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   39
+   43
   ]
  ],
  "repositorio": 104,
- "total_publico": 2509
+ "total_publico": 2513
 }
