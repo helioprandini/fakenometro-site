@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-29T18:01:37",
+ "atualizado_em": "2026-12-29T19:05:33",
  "seguidores": 14444,
- "posts": 108,
+ "posts": 109,
  "t28": {
-  "views": 276595,
+  "views": 276654,
   "accounts_engaged": 9058,
-  "total_interactions": 16549,
-  "profile_views": 8705,
-  "likes": 10820,
-  "comments": 679,
+  "total_interactions": 16554,
+  "profile_views": 8706,
+  "likes": 10824,
+  "comments": 680,
   "shares": 2511,
   "saves": 2219,
   "follows_and_unfollows": 0,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-29",
-   "valor": 1173
+   "valor": 1203
   }
  ],
  "seguidores_serie": [
@@ -302,20 +302,20 @@
  "formatos": [
   {
    "grupo": "carrossel",
-   "posts": 10,
-   "alcance": 1803.8,
-   "views": 2974.0,
-   "compart": 28.4,
-   "salvos": 10.3,
-   "seguidores": 3.5,
-   "visitas_perfil": 13.8
+   "posts": 11,
+   "alcance": 1642.2,
+   "views": 2717.1,
+   "compart": 25.8,
+   "salvos": 9.5,
+   "seguidores": 3.2,
+   "visitas_perfil": 12.5
   },
   {
    "grupo": "reels",
-   "posts": 40,
-   "alcance": 877.2,
-   "views": 1078.8,
-   "compart": 15.3,
+   "posts": 39,
+   "alcance": 848.8,
+   "views": 1041.1,
+   "compart": 15.1,
    "salvos": 2.4,
    "seguidores": null,
    "visitas_perfil": null
@@ -323,7 +323,7 @@
  ],
  "top": [
   {
-   "views": 10490,
+   "views": 10495,
    "alcance": 6559,
    "compart": 144,
    "formato": "carrossel",
@@ -377,7 +377,7 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2668,
+   "views": 2669,
    "alcance": 2155,
    "compart": 28,
    "formato": "reels",
@@ -386,13 +386,13 @@
    "titulo": "O governo mexeu no prêmio da Mega-Sena? Confere. A Medida Provisória 1.407, assinada em 10"
   },
   {
-   "views": 2563,
-   "alcance": 1990,
-   "compart": 23,
+   "views": 2536,
+   "alcance": 2052,
+   "compart": 91,
    "formato": "reels",
-   "quando": "2026-12-03",
-   "link": "https://www.instagram.com/reel/DggC3zJSlbD/",
-   "titulo": "Moraes usou avião da FAB 241 vezes? Fato. De janeiro de 2023 a 1º de outubro de 2026, o mi"
+   "quando": "2026-12-07",
+   "link": "https://www.instagram.com/reel/DgqWDd7zVOY/",
+   "titulo": "Hoje a gente vai te ensinar como o Fakenômetro funciona, com uma pergunta que continua em "
   }
  ],
  "canais": {
