@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-29T16:48:41",
- "seguidores": 14442,
+ "atualizado_em": "2026-12-29T18:01:37",
+ "seguidores": 14444,
  "posts": 108,
  "t28": {
-  "views": 276551,
+  "views": 276595,
   "accounts_engaged": 9058,
-  "total_interactions": 16543,
-  "profile_views": 8701,
-  "likes": 10819,
+  "total_interactions": 16549,
+  "profile_views": 8705,
+  "likes": 10820,
   "comments": 679,
   "shares": 2511,
-  "saves": 2217,
+  "saves": 2219,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-29",
-   "valor": 1166
+   "valor": 1173
   }
  ],
  "seguidores_serie": [
@@ -303,9 +303,9 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1803.6,
-   "views": 2972.9,
-   "compart": 28.3,
+   "alcance": 1803.8,
+   "views": 2974.0,
+   "compart": 28.4,
    "salvos": 10.3,
    "seguidores": 3.5,
    "visitas_perfil": 13.8
@@ -313,9 +313,9 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 876.8,
-   "views": 1078.2,
-   "compart": 15.2,
+   "alcance": 877.2,
+   "views": 1078.8,
+   "compart": 15.3,
    "salvos": 2.4,
    "seguidores": null,
    "visitas_perfil": null
@@ -323,9 +323,9 @@
  ],
  "top": [
   {
-   "views": 10483,
+   "views": 10490,
    "alcance": 6559,
-   "compart": 143,
+   "compart": 144,
    "formato": "carrossel",
    "quando": "2026-12-22",
    "link": "https://www.instagram.com/p/DhQbMcnFnG6/",
@@ -368,8 +368,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3155,
-   "alcance": 2001,
+   "views": 3159,
+   "alcance": 2003,
    "compart": 21,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -377,7 +377,7 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2665,
+   "views": 2668,
    "alcance": 2155,
    "compart": 28,
    "formato": "reels",
@@ -396,9 +396,9 @@
   }
  ],
  "canais": {
-  "instagram": 1251,
+  "instagram": 1254,
   "comentario": 263,
-  "whatsapp": 1051
+  "whatsapp": 1052
  },
  "por_dia": [
   [
@@ -683,9 +683,9 @@
   ],
   [
    "2026-12-29",
-   28
+   32
   ]
  ],
  "repositorio": 105,
- "total_publico": 2565
+ "total_publico": 2569
 }
