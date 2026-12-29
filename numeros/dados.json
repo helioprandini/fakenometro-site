@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-29T01:00:26",
- "seguidores": 14389,
+ "atualizado_em": "2026-12-29T02:03:36",
+ "seguidores": 14388,
  "posts": 108,
  "t28": {
-  "views": 292366,
-  "accounts_engaged": 9067,
-  "total_interactions": 16683,
-  "profile_views": 8937,
-  "likes": 10926,
+  "views": 292435,
+  "accounts_engaged": 9079,
+  "total_interactions": 16685,
+  "profile_views": 8941,
+  "likes": 10928,
   "comments": 677,
   "shares": 2511,
   "saves": 2247,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 6645
+   "valor": 6691
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1793.5,
-   "views": 2954.3,
+   "alcance": 1794.0,
+   "views": 2954.4,
    "compart": 28.0,
    "salvos": 10.2,
    "seguidores": 3.5,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 871.6,
-   "views": 1071.6,
+   "alcance": 872.0,
+   "views": 1072.2,
    "compart": 15.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -323,7 +323,7 @@
  "top": [
   {
    "views": 10390,
-   "alcance": 6498,
+   "alcance": 6501,
    "compart": 142,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -331,7 +331,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4082,
+   "views": 4083,
    "alcance": 3023,
    "compart": 4,
    "formato": "reels",
@@ -376,7 +376,7 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2657,
+   "views": 2658,
    "alcance": 2155,
    "compart": 28,
    "formato": "reels",
