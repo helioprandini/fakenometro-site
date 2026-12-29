@@ -97,6 +97,9 @@ pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:
 .aviso{font-size:12px;color:var(--apagado);margin-top:8px}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#fff;color:#111;font-weight:700;padding:10px 16px;border-radius:24px;box-shadow:0 6px 24px rgba(0,0,0,.4);z-index:9;display:none}
 #cur-view .filtros{gap:4px}#cur-view .filtros button{padding:7px 9px;font-size:12.5px}.tiras{display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px}.mini{position:relative;flex:0 0 auto;width:96px}.mini img{width:96px;height:120px;object-fit:cover;border-radius:8px;background:#222;display:block}.mini span{position:absolute;left:5px;bottom:5px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;font-weight:700;border-radius:8px;padding:1px 6px}.mini.vid,.mini.vid img{width:120px}.mini.vid img{height:213px}.mini .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:34px;color:#fff;text-shadow:0 1px 8px #000}.cartao.tema{margin-bottom:8px;padding:12px}.tema-t{font-size:15px;line-height:1.4;margin-top:4px}.tema-c{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.tema-b{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}.tema-b button{border:0;border-radius:10px;padding:10px 2px;font-size:12.5px;font-weight:800;min-width:0}.tema-b button:disabled{opacity:.35}.b-canal-on{background:#F6BD27;color:#111}
+.fin-sd{color:var(--apagado);font-weight:600;font-size:.75em}.fin-ok{color:var(--verde)}.fin-ruim{color:#ff6b72}.fin-selo{font-size:12px;font-weight:800;color:var(--apagado)}.fin-selo.ok{color:var(--verde)}.fin-selo.aten{color:var(--amarelo)}.fin-selo.crit{color:#ff6b72}
+.fin-g{grid-template-columns:repeat(auto-fill,minmax(158px,1fr))}.fin-g .ind-num{font-size:21px;white-space:nowrap}.fin-graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin-bottom:12px}.fin-graf>*{min-width:0}.fin-al{margin-bottom:8px;border-left:4px solid var(--linha)}.fin-al.atencao{border-left-color:var(--amarelo)}.fin-al.critico{border-left-color:var(--vermelho)}
+#fin .ind-tab td{vertical-align:top}@media (min-width:601px){#fin .ind-tab td:last-child{white-space:normal;max-width:420px}}@media (max-width:600px){#fin .ind-tab td,#fin .ind-tab th{white-space:normal;padding:6px 4px;font-size:12px;overflow-wrap:break-word}#fin .ind-tab th{font-size:10px;letter-spacing:0}#fin .ind-tab svg{width:88px}}#fin .fin-b:hover rect:last-child{opacity:.75}
 </style>
 </head>
 <body>
@@ -114,10 +117,11 @@ pre.leg{white-space:pre-wrap;font:13px/1.45 -apple-system,sans-serif;background:
   <button onclick="salvarChave()">Entrar</button>
 </section>
 
-<nav class="abas" id="abas" hidden><button class="ativa" onclick="aba('val')" id="t-val">Validações<span id="val-n"></span></button><button onclick="aba('resp')" id="t-resp">Hoje</button><button onclick="aba('com')" id="t-com">Comentários<span id="com-n"></span></button><button onclick="aba('cur')" id="t-cur">🗳️ Curadoria</button><button onclick="aba('pend')" id="t-pend">Pendências</button><button onclick="aba('ind')" id="t-ind">Indicadores</button><button onclick="aba('painel')" id="t-painel">📊 Painel</button><button onclick="aba('ig')" id="t-ig">📈 Instagram</button></nav>
+<nav class="abas" id="abas" hidden><button class="ativa" onclick="aba('val')" id="t-val">Validações<span id="val-n"></span></button><button onclick="aba('resp')" id="t-resp">Hoje</button><button onclick="aba('com')" id="t-com">Comentários<span id="com-n"></span></button><button onclick="aba('cur')" id="t-cur">🗳️ Curadoria</button><button onclick="aba('pend')" id="t-pend">Pendências</button><button onclick="aba('ind')" id="t-ind">Indicadores</button><button onclick="aba('fin')" id="t-fin">Financeiro</button><button onclick="aba('painel')" id="t-painel">📊 Painel</button><button onclick="aba('ig')" id="t-ig">📈 Instagram</button></nav>
 <div id="com-view" hidden><div id="com"><div class="vazio">Carregando…</div></div></div>
 <div id="resp-view" hidden><div class="cartao" style="margin-bottom:12px"><div style="font-weight:800">Hoje</div><div class="sub">O que chegou e o que o robô respondeu no dia, por canal, sem os avisos automáticos. Toque num texto longo para ver inteiro. Só para consulta: nada aqui pede ação sua.</div><div class="acoes" style="margin-top:10px"><input id="resp-dia" type="date" onchange="carregarResp()" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:inherit"></div></div><div id="resp"><div class="vazio">Carregando…</div></div></div>
 <div id="ind-view" hidden><div class="filtros" style="display:flex;gap:6px;margin-bottom:12px"><button id="ind-b-op" class="b-feito" onclick="indQual('op')" style="flex:1">Operação · diário</button><button id="ind-b-inv" class="b-copiar" onclick="indQual('inv')" style="flex:1">Investidor · mensal</button></div><div id="ind"><div class="vazio">Carregando…</div></div></div>
+<div id="fin-view" hidden><div id="fin"><div class="vazio">Carregando…</div></div></div>
 <div id="val-view" hidden><div class="filtros" id="val-botoes"></div><div id="amostra"></div><div id="amao"><div class="vazio">Carregando…</div></div></div>
 
 <div id="pend-view" hidden>
@@ -289,12 +293,138 @@ function aba(qual){
   if (qual === "com") carregarCom();
   $("ind-view").hidden = qual !== "ind"; $("t-ind").classList.toggle("ativa", qual === "ind");
   if (qual === "ind") carregarInd();
+  $("fin-view").hidden = qual !== "fin"; $("t-fin").classList.toggle("ativa", qual === "fin");
+  if (qual === "fin") carregarFin();
   $("painel").hidden = qual !== "painel"; $("cur-view").hidden = qual !== "cur"; $("ig-view").hidden = qual !== "ig"; $("pend-view").hidden = qual !== "pend"; $("val-view").hidden = qual !== "val";
   $("t-painel").classList.toggle("ativa", qual === "painel"); $("t-cur").classList.toggle("ativa", qual === "cur"); $("t-ig").classList.toggle("ativa", qual === "ig"); $("t-pend").classList.toggle("ativa", qual === "pend"); $("t-val").classList.toggle("ativa", qual === "val");
   if (qual === "cur") carregarCur();
   if (qual === "ig") carregarIG(false);
   if (qual === "pend") carregarPend();
   if (qual === "val") { carregarAmostra(); carregarAmao(); }
+}
+// ---------- Financeiro do Radar (Decisão 36, Roberta, 29/12/2026). Dados de saida/financeiro_radar.json, a cada 10 min no servidor, sem IA. ----------
+let finD = null, finP = 30, finQ = "tudo", finAl = "abertos";
+async function carregarFin(){
+  try{ const r = await fetch(`${BASE}/cockpit/financeiro`, {headers: H(), cache: "no-store"}); if (!r.ok) throw new Error(r.status); finD = await r.json(); desenharFin(); }
+  catch(e){ $("fin").innerHTML = '<div class="vazio">Não consegui abrir o financeiro.</div>'; }
+}
+const finE = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const finSD = '<span class="fin-sd">sem dado</span>', finN = v => v === null || v === undefined || Number.isNaN(v);
+const finU = (v, c = 2) => finN(v) ? finSD : "US$ " + nf(v, c), finX = (v, c = 1, u = "") => finN(v) ? finSD : nf(v, c) + u;
+const finMed = v => { if (!v.length) return null; const s = [...v].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const finAvg = v => v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, finDiv = (a, b) => b ? a / b : null;
+const finQuando = t => t ? new Date(t).toLocaleString("pt-BR", {day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"}) : "";
+function finDias(n, pula = 0){           // n dias terminando em hoje menos `pula`; dia sem registro vem como null
+  const m = Object.fromEntries(finD.dias.map(x => [x.d, x])), f = new Date(finD.gerado.slice(0, 10) + "T12:00:00"), r = [];
+  for (let i = n - 1 + pula; i >= pula; i--){ const d = new Date(f); d.setDate(d.getDate() - i); const k = d.toISOString().slice(0, 10); r.push([k, m[k] || null]); }
+  return r;
+}
+const finGrupos = () => finQ === "publico" ? ["publico"] : finQ === "equipe" ? ["equipe"] : ["publico", "equipe", "sem_id"];
+function finSoma(L){                     // junta os dias: contagens somam, listas se emendam (a mediana é a do período, não a média das medianas)
+  const s = {at: 0, usd: 0, nc: 0, usdc: 0, of: [], t: [], lojas: [], conf: [0, 0], vend: [0, 0], gasto: 0, gastoN: 0, alt: 0, inv: 0, zy: [0, 0, 0], estim: 0, prod: []};
+  for (const [, x] of L){ if (!x) continue;
+    s.gasto += x.usd; s.gastoN++; if (x.estimado) s.estim++; s.alt += x.ativ["ofertas alternativas"] || 0; s.inv += x.ativ["investigacao de vendedor"] || 0;
+    if (x.zy) x.zy.forEach((v, i) => s.zy[i] += v); if (x.diario) s.prod.push(x.diario);
+    for (const g of finGrupos()){ const r = x.r[g]; if (!r) continue; s.at += r.at; s.usd += r.usd; s.nc += r.nc; s.usdc += r.usdc; s.of.push(...r.of); s.t.push(...r.t); s.lojas.push(...r.lojas); r.conf.forEach((v, i) => s.conf[i] += v); r.vend.forEach((v, i) => s.vend[i] += v); } }
+  const p = f => s.of.length ? 100 * s.of.filter(f).length / s.of.length : null;
+  return {...s, custo: finDiv(s.usd, s.at), completa: finDiv(s.usdc, s.nc), media: finAvg(s.of), mediana: finMed(s.of), sem: p(v => v === 0), uma: p(v => v === 1), cinco: p(v => v >= 5), util: p(v => v > 0),
+    tm: finAvg(s.t), tmed: finMed(s.t), pconf: s.conf[1] ? 100 * s.conf[0] / s.conf[1] : null, pvend: s.vend[1] ? 100 * s.vend[0] / s.vend[1] : null, mlojas: finAvg(s.lojas), gastoTotal: s.gastoN ? s.gasto : null};
+}
+function finEvo(a, b, bom, pp){          // bom: 1 subir é bom, -1 descer é bom, 0 neutro
+  if (finN(a) || finN(b) || (!pp && !b)) return '<span class="fin-sd">sem base</span>';
+  const v = pp ? a - b : 100 * (a - b) / b, t = (v > 0 ? "+" : "") + nf(v) + (pp ? " p.p." : "%");
+  if (Math.abs(v) < .5) return "estável"; const c = !bom ? "" : v * bom > 0 ? "fin-ok" : "fin-ruim";
+  return `<span class="${c}">${v > 0 ? "▲" : "▼"} ${t}${bom ? (v * bom > 0 ? ", melhor" : ", pior") : ""}</span>`;
+}
+const finNome = k => { k = ({"checagem do anuncio": "checagem do anúncio", "investigacao de vendedor": "investigação de vendedor", "monitoramento diario": "coleta diária de preços", "sem separacao (antes de 29/12)": "sem separação (antes de 29/12)"}[k] || k); return k[0].toUpperCase() + k.slice(1); };
+const finJusta = (A, B, h) => A.estim || B.estim ? '<span class="fin-sd">comparação justa só após 29/12</span>' : h;   // custo antigo não incluía todas as chamadas
+const finSel = (n, t) => `<span class="fin-selo ${n}">${n === "crit" ? "■ Crítico" : n === "aten" ? "▲ Atenção" : n === "ok" ? "● Normal" : "○ " + (t || "Sem dado")}</span>`;
+const finCx = (rot, num, sub, selo) => `<div class="cartao"><div class="rotulo">${rot}</div><div class="ind-num">${num}</div><div class="sub">${sub || ""}</div>${selo ? `<div style="margin-top:6px">${selo}</div>` : ""}</div>`;
+function finBarras(tit, f, fmt, sub, custo){    // uma medida por dia; dia sem dado fica vazio, nunca zero
+  const L = finDias(finP), v = L.map(([d, x]) => x ? f(x, d) : null), ha = v.filter(y => !finN(y)), W = 320, A = 84, max = Math.max(...ha, 0) || 1, w = W / L.length;
+  if (!ha.length) return `<div class="cartao"><h2>${tit}</h2><div class="vazio">Sem dado neste período.</div></div>`;
+  const m = finD.marcos.map(k => L.findIndex(([d]) => d === k.em)).filter(i => i >= 0);
+  const b = L.map(([d, x], i) => { const y = v[i]; const h = finN(y) ? 0 : Math.max(y ? 2 : 1, A * y / max), dica = `${dm(d)}: ${finN(y) ? "sem dado" : fmt(y).replace(/<[^>]+>/g, "")}${custo && x && x.estimado ? " (estimado)" : ""}`;
+    return `<g class="fin-b" data-dica="${finE(dica)}"><rect x="${i * w}" y="0" width="${w}" height="${A + 8}" fill="transparent"/>${finN(y) ? "" : `<rect x="${i * w + Math.min(1, w * .15)}" y="${A - h + 4}" width="${Math.max(1, w - Math.min(2, w * .3))}" height="${h}" rx="${Math.min(2, w / 4)}" fill="var(--azul)" opacity="${custo && x.estimado ? .42 : 1}"/>`}</g>`; }).join("");
+  return `<div class="cartao"><h2>${tit}</h2><div class="sub fin-dica">${sub || "Toque numa barra para ver o dia."}</div><svg viewBox="0 0 ${W} ${A + 22}" style="width:100%;display:block;margin-top:6px" role="img" aria-label="${finE(tit)}">
+    <line x1="0" x2="${W}" y1="${A + 4.5}" y2="${A + 4.5}" stroke="var(--linha)"/>${m.map(i => `<line x1="${i * w}" x2="${i * w}" y1="0" y2="${A + 4}" stroke="var(--apagado)" stroke-dasharray="3 3"/>`).join("")}${b}
+    <text x="0" y="${A + 18}" fill="var(--apagado)" font-size="10">${dm(L[0][0])}</text><text x="${W}" y="${A + 18}" text-anchor="end" fill="var(--apagado)" font-size="10">${dm(L[L.length - 1][0])}</text><text x="${W / 2}" y="${A + 18}" text-anchor="middle" fill="var(--apagado)" font-size="10">maior: ${fmt(max).replace(/<[^>]+>/g, "")}</text></svg></div>`;
+}
+const finR = (x, f) => { const s = finSoma([["", x]]); return f(s); };
+function finForn(){                      // consumo por fornecedor: uma linha de barras para cada, na mesma escala
+  const L = finDias(finP), n = {}; L.forEach(([, x]) => x && Object.entries(x.forn).forEach(([k, v]) => n[k] = (n[k] || 0) + v));
+  const o = Object.entries(n).sort((a, b) => b[1] - a[1]), tot = somaV(n), max = Math.max(...L.flatMap(([, x]) => x ? Object.values(x.forn) : [0]), 0) || 1, w = 220 / L.length;
+  const nome = k => ({serper: "Serper", litescrape: "Litescrape", anthropic: "Claude", zyte: "Zyte", gemini: "Gemini", serpkite: "SerpKite", apify: "Apify", groq: "Groq"}[k] || finNome(k));
+  return `<div class="cartao ind-tab"><h2>Consumo por fornecedor</h2><table><tr><th>Fornecedor</th><th style="text-align:left">Dia a dia, mesma escala</th><th>Total</th><th>Parte</th></tr>${o.map(([k, v]) => `<tr><td>${finE(nome(k))}</td><td style="text-align:left"><svg viewBox="0 0 220 26" width="180" height="22">${L.map(([, x], i) => { const y = x && x.forn[k]; return y ? `<rect x="${i * w}" y="${26 - Math.max(1.5, 25 * y / max)}" width="${Math.max(1, w * .8)}" height="${Math.max(1.5, 25 * y / max)}" fill="var(--azul)" opacity="${x.estimado ? .42 : 1}"/>` : ""; }).join("")}</svg></td><td>${finU(v, 3)}</td><td>${nf(100 * v / (tot || 1))}%</td></tr>`).join("") || `<tr><td colspan="4">${finSD}</td></tr>`}</table></div>`;
+}
+function finMuda(k, v){ if (k === "p") finP = v; else if (k === "q") finQ = v; else finAl = v; desenharFin(); }
+function desenharFin(){
+  const d = finD; if (!d || d.erro) return; const o = d.orcamento, A = finSoma(finDias(finP)), B = finSoma(finDias(finP, finP)), ab = d.alertas.filter(x => !x.normalizado), cr = ab.filter(x => x.gravidade === "critico").length;
+  const nivel = o.pct >= 90 ? "crit" : o.pct >= 70 ? "aten" : "ok", bt = (k, v, t, at) => `<button class="${at ? "ativa" : ""}" onclick="finMuda('${k}',${typeof v === "number" ? v : `'${v}'`})">${t}</button>`;
+  const base = `${finP} dias, ${finQ === "tudo" ? "público e equipe" : finQ === "publico" ? "só público" : "só equipe"}`;
+  let h = `<div class="filtros">${[7, 30, 90].map(n => bt("p", n, n + " dias", finP === n)).join("")}<span style="width:10px"></span>${[["tudo", "Tudo"], ["publico", "Público"], ["equipe", "Equipe"]].map(([k, t]) => bt("q", k, t, finQ === k)).join("")}</div>
+  <div class="ind-h">Resumo</div><div class="ind-grade fin-g">
+  ${finCx("Orçamento do mês", finU(o.autorizado), "só o Radar; editorial e checa@ à parte")}
+  ${finCx("Consumo acumulado", finU(o.consumo), `${nf(o.pct, 1)}% do limite, contado desde ${dm(o.desde)}${o.desde === "2026-12-29" ? " às 13h15" : ""}${barra(o.consumo, o.autorizado)}`, finSel(nivel))}
+  ${finCx("Saldo disponível", finU(o.saldo), "não autoriza gasto novo por si só")}
+  ${finCx("Projeção do mês", finU(o.projecao), `pelo ritmo de ${o.base_dias} dia${o.base_dias > 1 ? "s" : ""}`, o.base_dias < 3 ? finSel("sd", "Base curta") : finSel(o.projecao > o.autorizado ? "crit" : o.projecao > .9 * o.autorizado ? "aten" : "ok"))}
+  ${finCx("Autonomia", o.base_dias < 3 ? finSD : finX(o.autonomia_dias, 0, " dias"), o.base_dias < 3 ? "aparece com 3 dias de registro" : "do orçamento, no ritmo atual")}
+  ${finCx("Custo por atendimento", finU(A.custo, 3), `${base}. ${finJusta(A, B, finEvo(A.custo, B.custo, -1))}`)}
+  ${finCx("Custo por checagem completa", finU(A.completa, 3), `${base}. ${finJusta(A, B, finEvo(A.completa, B.completa, -1))}`)}
+  ${finCx("Consultas sem resultado", finX(A.sem, 0, "%"), `${A.of.length} comparações. ${finEvo(A.sem, B.sem, -1, true)}`)}
+  ${finCx("Média de ofertas", finX(A.media, 1), `mediana ${finN(A.mediana) ? "–" : nf(A.mediana, 1)}. ${finEvo(A.media, B.media, 1)}`)}
+  ${finCx("Tempo de resposta", finX(A.tmed, 0, " s"), `mediana; média ${finN(A.tm) ? "–" : nf(A.tm) + " s"}. ${finEvo(A.tmed, B.tmed, -1)}`)}
+  ${finCx("Alertas críticos", nf(cr), `${ab.length} aviso${ab.length !== 1 ? "s" : ""} aberto${ab.length !== 1 ? "s" : ""} ao todo`, finSel(cr ? "crit" : ab.length ? "aten" : "ok"))}</div>`;
+  // alertas
+  const al = finAl === "abertos" ? ab : d.alertas, rep = {}; d.alertas.forEach(x => rep[x.chave] = (rep[x.chave] || 0) + 1);
+  h += `<div class="ind-h">Alertas</div><div class="filtros">${bt("a", "abertos", `Pendentes (${ab.length})`, finAl === "abertos")}${bt("a", "todos", `Histórico (${d.alertas.length})`, finAl === "todos")}</div>` + (al.map(x => `<div class="cartao fin-al ${x.normalizado ? "" : x.gravidade}"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">${x.normalizado ? finSel("ok").replace("Normal", "Resolvido") : finSel(x.gravidade === "critico" ? "crit" : "aten")}<b>${finE(x.titulo)}</b></div><div class="sub" style="font-size:13px">${finE(x.texto)} ${finE(x.consequencia)}</div>
+    <div class="sub">${finE(x.categoria)}, ${finE(x.alvo)}. Aberto ${finQuando(x.aberto)}${x.normalizado ? `, resolvido ${finQuando(x.normalizado)} (${nf(x.duracao_min)} min)` : ""}. Quem resolve: ${finE(x.responsavel)}. O que fazer: ${finE(x.acao)}${x.providencia ? ` Feito: ${finE(x.providencia)}` : ""}${rep[x.chave] > 1 ? ` <b>Já aconteceu ${rep[x.chave]} vezes.</b>` : ""}</div></div>`).join("") || '<div class="cartao"><div class="vazio">Nenhum alerta.</div></div>');
+  // gráficos
+  h += `<div class="ind-h" style="margin-top:14px">Evolução em ${finP} dias</div><div class="sub" style="margin-bottom:8px">Barra clara: custo estimado, antes do registro único de 29/12. Linha tracejada: mudou a forma de contar ou o fornecedor. Dia vazio: sem dado.${finQ !== "tudo" ? " Antes de 29/12 não dá para separar público de equipe, então esses dias ficam vazios." : ""}</div><div class="fin-graf">
+  ${finBarras("Consumo por dia", x => x.usd, v => finU(v, 2), "Todo o Radar, com a coleta diária.", true)}
+  ${finBarras("Custo por atendimento", x => finR(x, s => s.custo), v => finU(v, 3), "", true)}
+  ${finBarras("Atendimentos", x => finR(x, s => s.at || null), v => nf(v))}
+  ${finBarras("Ofertas por consulta, média", x => finR(x, s => s.media), v => nf(v, 1))}
+  ${finBarras("Ofertas por consulta, mediana", x => finR(x, s => s.mediana), v => nf(v, 1))}
+  ${finBarras("Consultas sem resultado", x => finR(x, s => s.sem), v => nf(v) + "%")}
+  ${finBarras("Consultas com uma opção", x => finR(x, s => s.uma), v => nf(v) + "%")}
+  ${finBarras("Consultas com cinco ou mais", x => finR(x, s => s.cinco), v => nf(v) + "%")}
+  ${finBarras("Tempo de resposta, média", x => finR(x, s => s.tm), v => nf(v) + " s")}
+  ${finBarras("Tempo de resposta, mediana", x => finR(x, s => s.tmed), v => nf(v) + " s")}
+  ${finBarras("Preços confirmados na página", x => finR(x, s => s.pconf), v => nf(v) + "%")}
+  ${finBarras("Vendedores identificados", x => finR(x, s => s.pvend), v => nf(v) + "%")}</div>`;
+  h += finForn();
+  // comparação
+  const ln = (n, a, b, f, bom, pp) => [n, f(b), f(a), finEvo(a, b, bom, pp)], lc = (...x) => { const l = ln(...x); l[3] = finJusta(A, B, l[3]); return l; }, P = v => finX(v, 0, "%");
+  h += `<div class="ind-h">Este período contra o anterior</div>` + tabela(["Indicador", "Anterior", "Atual", "Evolução"], [
+    lc("Consumo do Radar", A.gastoTotal, B.gastoTotal, v => finU(v, 2), 0), ln("Atendimentos", A.at || null, B.at || null, v => finX(v, 0), 0), lc("Custo por atendimento", A.custo, B.custo, v => finU(v, 3), -1), lc("Custo por checagem completa", A.completa, B.completa, v => finU(v, 3), -1),
+    ln("Média de ofertas", A.media, B.media, v => finX(v, 1), 1), ln("Consultas sem resultado", A.sem, B.sem, P, -1, true), ln("Consultas com uma opção", A.uma, B.uma, P, -1, true), ln("Consultas com cinco ou mais", A.cinco, B.cinco, P, 1, true), ln("Consultas com resultado útil", A.util, B.util, P, 1, true),
+    ln("Tempo de resposta, mediana", A.tmed, B.tmed, v => finX(v, 0, " s"), -1), ln("Preços confirmados", A.pconf, B.pconf, P, 1, true), ln("Vendedores identificados", A.pvend, B.pvend, P, 1, true), ln("Lojas por consulta", A.mlojas, B.mlojas, v => finX(v, 1), 1)])
+    + (A.estim || B.estim ? '<div class="sub" style="margin:-6px 0 12px">O custo de antes de 29/12 não incluía todas as chamadas; por isso não dizemos se melhorou ou piorou.</div>' : "");
+  // economia
+  const e = d.economia, pv = e.prevista, q = e.qualidade;
+  h += `<div class="ind-h">Economia: coleta diária, Serper trocado pela Litescrape</div><div class="ind-grade fin-g">
+  ${finCx("Economia demonstrada", finU(e.demonstrada_usd), e.coletas ? `${e.coletas} coleta${e.coletas > 1 ? "s" : ""}: custaria ${finU(e.antes_usd)}, custou ${finU(e.agora_usd)}` : "começa com a coleta de 30/12")}
+  ${finCx("Por mês, no ritmo medido", finU(e.mensal_no_ritmo), "projeção a partir das coletas feitas")}${finCx("Por ano, no ritmo medido", finU(e.anual_no_ritmo), "projeção")}
+  ${finCx("Previsto no plano", finU(pv.mensal), `por mês: de ${finU(pv.antes_mes)} para ${finU(pv.agora_mes)}; ${finU(pv.anual, 0)} por ano. ${finE(pv.base)}`)}</div>`
+    + tabela(["Coleta diária", "Antes, últimas 7", "Depois da troca", "Evolução"], [["com_oferta", "Produtos com oferta"], ["ofertas", "Ofertas lidas"], ["lojas", "Lojas distintas"]].map(([k, n]) => [n, finX(q[k].antes, 0), finX(q[k].agora, 0), finEvo(q[k].agora, q[k].antes, 1)]))
+    + '<div class="sub" style="margin:-6px 0 12px">A conta usa os mesmos produtos, na mesma frequência. Produto que não foi atendido não vira economia.</div>';
+  // fornecedores
+  h += `<div class="ind-h">Fornecedores</div>` + tabela(["Fornecedor", "Saldo ou uso", "Limite", "Dura", "Validade"], d.fornecedores.map(f => [finE(f.nome), f.erro ? `<span class="fin-ruim">não respondeu</span>` : finN(f.saldo) ? finU(f.usado) + " usados" : nf(f.saldo) + " créditos", f.limite ? finU(f.limite) + " por mês" : "pré-pago", finN(f.saldo) ? "–" : finN(f.autonomia_dias) ? "medindo" : nf(f.autonomia_dias) + " dias", f.validade ? dm(f.validade) + "/" + f.validade.slice(0, 4) : f.ciclo_fim ? "ciclo até " + dm(f.ciclo_fim) : "–"]));
+  const at = {}, fo = {}; finDias(finP).forEach(([, x]) => { if (!x) return; Object.entries(x.ativ).forEach(([k, v]) => at[k] = (at[k] || 0) + v); Object.entries(x.fora).forEach(([k, v]) => fo[k] = (fo[k] || 0) + v); });
+  const zc = d.conciliacao.zyte, or = x => Object.entries(x).sort((a, b) => b[1] - a[1]).map(([k, v]) => [finE(finNome(k)), finU(v, 3)]);
+  h += `<div class="fin-graf"><div><div class="ind-h">Por atividade do Radar</div>${tabela(["Atividade", `${finP} dias`], or(at))}</div><div><div class="ind-h">Fora do orçamento do Radar</div>${tabela(["Atividade", "desde 29/12"], or(fo))}</div></div>
+  <div class="ind-h">Dinheiro, cada coisa no seu lugar</div>` + tabela(["O quê", "Valor", "Observação"], [["Consumo efetivo do mês", finU(o.consumo - o.estimado, 3), "medido chamada a chamada"], ["Consumo estimado do mês", finU(o.estimado, 3), "Apify, por média de rodada"], ["Testes pagos do mês", finU(o.testes, 3), "à parte do uso normal"],
+    ...d.recargas.map(r => [`Recarga ${finE(r.fornecedor)}, ${dm(r.em)}`, finU(r.usd), finE(r.obs) + "; compra de saldo, não entra no consumo"]), ...d.promocionais.map(r => [`Crédito promocional ${finE(r.fornecedor)}`, finU(r.usd), `de ${dm(r.de)} a ${dm(r.ate)}`]),
+    ["Zyte, nossa conta e a oficial", `${finU(zc.livro)} e ${finU(zc.oficial)}`, zc.em ? `conferido ${finQuando(zc.em)}; vale a maior` : "sem conferência este mês"], ["Sem preço conhecido", `${nf(d.conciliacao.sem_preco)} chamadas`, "Groq; valor ainda não conciliado"], ["Ainda não conferidos com o fornecedor", finE(d.conciliacao.nao_conferidos.join(", ")), "contamos pela tabela de preço"]]);
+  // qualidade
+  h += `<div class="ind-h">Custo da qualidade</div><div class="ind-grade fin-g">${finCx("Custo por oferta válida", finU(finDiv(A.alt, A.vend[1] ? A.of.reduce((a, b) => a + b, 0) : 0), 4), "busca de alternativas ÷ ofertas mostradas")}${finCx("Custo por vendedor identificado", finU(finDiv(A.inv, A.vend[0]), 4), `${nf(A.vend[0])} identificados`)}
+  ${finCx("Custo por preço recuperado", finU(finDiv(A.zy[2], A.zy[1]), 4), `${nf(A.zy[1])} de ${nf(A.zy[0])} leituras pagas trouxeram o preço`)}${finCx("Ofertas recuperadas por serviço pago", A.zy[0] && A.conf[1] ? nf(100 * Math.min(1, A.zy[1] / A.conf[1])) + "%" : finSD, "preço lido pela Zyte ÷ ofertas mostradas")}${finCx("Lojas por consulta", finX(A.mlojas, 1), "média")}${finCx("Produtos do diário com oferta", A.prod.length ? nf(A.prod[A.prod.length - 1].com_oferta) : finSD, A.prod.length ? `de ${nf(A.prod[A.prod.length - 1].produtos)}, em ${nf(A.prod[A.prod.length - 1].lojas)} lojas, na última coleta` : "")}${finCx("Menor preço correto, perda ou ganho", finSD, "só por auditoria")}</div>`;
+  h += d.auditorias.map(a => `<div class="ind-h">Auditoria: ${finE(a.nome)}</div>` + tabela(["Indicador", "Resultado", "Base"], a.itens.map(i => [finE(i[0]), nf(i[1], 1) + "%", finE(i[2])])) + `<div class="sub" style="margin:-6px 0 12px">Avaliada em ${dm(a.em)}. Amostra: ${finE(a.amostra)}. ${finE(a.abrangencia)}</div>`).join("");
+  h += `<div class="ind-h">Retorno comercial</div><div class="ind-grade fin-g">${[["cliques", "Cliques nas ofertas"], ["conversoes", "Conversões"], ["comissoes", "Comissões"], ["margem", "Margem"], ["rentabilidade", "Rentabilidade"]].map(([k, n]) => finCx(n, finX(d.comercial[k]), "espera integração autorizada")).join("")}</div>
+  <div class="sub" style="margin:4px 0 16px">Atualizado em ${finQuando(d.gerado)}, a cada 10 minutos. Consumo é o que foi usado; recarga é compra de saldo; os dois nunca se somam.</div>`;
+  $("fin").innerHTML = h;
+  $("fin").querySelectorAll(".fin-b").forEach(g => { const m = () => { g.closest(".cartao").querySelector(".fin-dica").textContent = g.dataset.dica; }; g.onmouseenter = m; g.onclick = m; });
 }
 // ---------- Indicadores: dois painéis (Roberta, 15/11). Dados de saida/indicadores.json, gerado de hora em hora no servidor, sem IA. ----------
 let indDados = null, indVista = "op";
