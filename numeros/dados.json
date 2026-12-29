@@ -1,24 +1,20 @@
 {
- "atualizado_em": "2026-12-29T04:41:00",
- "seguidores": 14394,
+ "atualizado_em": "2026-12-29T05:43:54",
+ "seguidores": 14397,
  "posts": 108,
  "t28": {
-  "views": 292589,
-  "accounts_engaged": 9091,
-  "total_interactions": 16694,
-  "profile_views": 8944,
-  "likes": 10933,
-  "comments": 677,
-  "shares": 2511,
-  "saves": 2250,
+  "views": 275080,
+  "accounts_engaged": 8954,
+  "total_interactions": 16422,
+  "profile_views": 8627,
+  "likes": 10730,
+  "comments": 672,
+  "shares": 2498,
+  "saves": 2205,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
  "alcance": [
-  {
-   "dia": "2026-12-01",
-   "valor": 9254
-  },
   {
    "dia": "2026-12-02",
    "valor": 5810
@@ -125,14 +121,14 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 6790
+   "valor": 6807
+  },
+  {
+   "dia": "2026-12-29",
+   "valor": 34
   }
  ],
  "seguidores_serie": [
-  {
-   "dia": "2026-12-01",
-   "valor": 171
-  },
   {
    "dia": "2026-12-02",
    "valor": 183
@@ -240,6 +236,10 @@
   {
    "dia": "2026-12-28",
    "valor": 0
+  },
+  {
+   "dia": "2026-12-29",
+   "valor": 0
   }
  ],
  "cliques_whatsapp": {
@@ -303,7 +303,7 @@
    "grupo": "carrossel",
    "posts": 10,
    "alcance": 1794.1,
-   "views": 2955.3,
+   "views": 2955.7,
    "compart": 28.0,
    "salvos": 10.2,
    "seguidores": 3.5,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 872.5,
-   "views": 1072.7,
+   "alcance": 872.6,
+   "views": 1072.8,
    "compart": 15.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3700,
+   "views": 3701,
    "alcance": 2511,
    "compart": 16,
    "formato": "carrossel",
@@ -367,7 +367,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3093,
+   "views": 3094,
    "alcance": 1977,
    "compart": 19,
    "formato": "carrossel",
