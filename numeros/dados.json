@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-28T20:04:32",
- "seguidores": 14321,
+ "atualizado_em": "2026-12-28T20:45:12",
+ "seguidores": 14328,
  "posts": 108,
  "t28": {
-  "views": 290414,
-  "accounts_engaged": 8905,
-  "total_interactions": 16492,
-  "profile_views": 8869,
-  "likes": 10783,
+  "views": 290626,
+  "accounts_engaged": 8918,
+  "total_interactions": 16511,
+  "profile_views": 8875,
+  "likes": 10795,
   "comments": 668,
   "shares": 2501,
-  "saves": 2217,
+  "saves": 2219,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-28",
-   "valor": 5316
+   "valor": 5441
   }
  ],
  "seguidores_serie": [
@@ -302,8 +302,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1786.8,
-   "views": 2942.8,
+   "alcance": 1789.5,
+   "views": 2944.4,
    "compart": 28.0,
    "salvos": 10.1,
    "seguidores": 3.5,
@@ -312,8 +312,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 864.7,
-   "views": 1062.8,
+   "alcance": 865.8,
+   "views": 1064.1,
    "compart": 15.2,
    "salvos": 2.3,
    "seguidores": null,
@@ -322,8 +322,8 @@
  ],
  "top": [
   {
-   "views": 10351,
-   "alcance": 6471,
+   "views": 10356,
+   "alcance": 6488,
    "compart": 142,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -340,7 +340,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3754,
+   "views": 3755,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -349,7 +349,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3698,
+   "views": 3699,
    "alcance": 2507,
    "compart": 16,
    "formato": "carrossel",
@@ -367,7 +367,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3063,
+   "views": 3064,
    "alcance": 1967,
    "compart": 19,
    "formato": "carrossel",
@@ -395,9 +395,9 @@
   }
  ],
  "canais": {
-  "instagram": 1236,
+  "instagram": 1237,
   "comentario": 259,
-  "whatsapp": 1029
+  "whatsapp": 1033
  },
  "por_dia": [
   [
@@ -678,9 +678,9 @@
   ],
   [
    "2026-12-28",
-   54
+   59
   ]
  ],
  "repositorio": 105,
- "total_publico": 2524
+ "total_publico": 2529
 }
