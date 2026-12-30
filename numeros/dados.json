@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-30T10:56:37",
- "seguidores": 14453,
+ "atualizado_em": "2026-12-30T12:00:19",
+ "seguidores": 14451,
  "posts": 109,
  "t28": {
-  "views": 268034,
+  "views": 268442,
   "accounts_engaged": 8755,
-  "total_interactions": 16082,
-  "profile_views": 8428,
-  "likes": 10545,
+  "total_interactions": 16093,
+  "profile_views": 8432,
+  "likes": 10553,
   "comments": 617,
-  "shares": 2449,
-  "saves": 2164,
+  "shares": 2451,
+  "saves": 2165,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-30",
-   "valor": 483
+   "valor": 645
   }
  ],
  "seguidores_serie": [
@@ -304,18 +304,18 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1721.7,
-   "views": 2855.4,
+   "alcance": 1726.0,
+   "views": 2861.3,
    "compart": 26.1,
-   "salvos": 10.0,
+   "salvos": 10.1,
    "seguidores": 3.3,
-   "visitas_perfil": 12.8
+   "visitas_perfil": 12.9
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 850.3,
-   "views": 1043.2,
+   "alcance": 850.4,
+   "views": 1043.4,
    "compart": 15.1,
    "salvos": 2.4,
    "seguidores": null,
@@ -324,8 +324,8 @@
  ],
  "top": [
   {
-   "views": 10581,
-   "alcance": 6600,
+   "views": 10608,
+   "alcance": 6624,
    "compart": 145,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -369,7 +369,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3193,
+   "views": 3194,
    "alcance": 2014,
    "compart": 21,
    "formato": "carrossel",
@@ -378,7 +378,7 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2671,
+   "views": 2672,
    "alcance": 2155,
    "compart": 28,
    "formato": "reels",
@@ -397,9 +397,9 @@
   }
  ],
  "canais": {
-  "instagram": 1261,
+  "instagram": 1262,
   "comentario": 263,
-  "whatsapp": 1064
+  "whatsapp": 1067
  },
  "por_dia": [
   [
@@ -688,9 +688,9 @@
   ],
   [
    "2026-12-30",
-   11
+   15
   ]
  ],
  "repositorio": 107,
- "total_publico": 2588
+ "total_publico": 2592
 }
