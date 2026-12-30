@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2026-12-30T07:45:52",
- "seguidores": 14447,
+ "atualizado_em": "2026-12-30T08:49:05",
+ "seguidores": 14448,
  "posts": 109,
  "t28": {
-  "views": 267178,
+  "views": 267257,
   "accounts_engaged": 8750,
-  "total_interactions": 16070,
-  "profile_views": 8414,
+  "total_interactions": 16071,
+  "profile_views": 8417,
   "likes": 10539,
   "comments": 617,
   "shares": 2445,
-  "saves": 2162,
+  "saves": 2163,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-30",
-   "valor": 60
+   "valor": 112
   }
  ],
  "seguidores_serie": [
@@ -303,18 +303,18 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1711.5,
-   "views": 2839.3,
+   "alcance": 1715.1,
+   "views": 2845.4,
    "compart": 25.9,
-   "salvos": 9.9,
+   "salvos": 10.0,
    "seguidores": 3.3,
    "visitas_perfil": 12.7
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 849.8,
-   "views": 1042.6,
+   "alcance": 850.0,
+   "views": 1042.8,
    "compart": 15.1,
    "salvos": 2.4,
    "seguidores": null,
@@ -323,7 +323,7 @@
  ],
  "top": [
   {
-   "views": 10540,
+   "views": 10553,
    "alcance": 6579,
    "compart": 144,
    "formato": "carrossel",
@@ -398,7 +398,7 @@
  "canais": {
   "instagram": 1258,
   "comentario": 263,
-  "whatsapp": 1059
+  "whatsapp": 1061
  },
  "por_dia": [
   [
@@ -687,9 +687,9 @@
   ],
   [
    "2026-12-30",
-   3
+   5
   ]
  ],
  "repositorio": 106,
- "total_publico": 2580
+ "total_publico": 2582
 }
