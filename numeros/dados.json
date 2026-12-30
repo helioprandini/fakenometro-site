@@ -1,14 +1,14 @@
 {
- "atualizado_em": "2026-12-29T19:37:09",
+ "atualizado_em": "2026-12-29T20:40:33",
  "seguidores": 14444,
  "posts": 109,
  "t28": {
-  "views": 276876,
-  "accounts_engaged": 9058,
-  "total_interactions": 16558,
-  "profile_views": 8708,
-  "likes": 10827,
-  "comments": 680,
+  "views": 277132,
+  "accounts_engaged": 9065,
+  "total_interactions": 16571,
+  "profile_views": 8710,
+  "likes": 10836,
+  "comments": 684,
   "shares": 2511,
   "saves": 2220,
   "follows_and_unfollows": 0,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-29",
-   "valor": 1314
+   "valor": 1434
   }
  ],
  "seguidores_serie": [
@@ -303,18 +303,18 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1651.9,
-   "views": 2729.5,
+   "alcance": 1664.4,
+   "views": 2749.9,
    "compart": 25.8,
    "salvos": 9.5,
    "seguidores": 3.2,
-   "visitas_perfil": 12.5
+   "visitas_perfil": 12.6
   },
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 849.0,
-   "views": 1041.3,
+   "alcance": 849.1,
+   "views": 1041.4,
    "compart": 15.1,
    "salvos": 2.4,
    "seguidores": null,
@@ -323,8 +323,8 @@
  ],
  "top": [
   {
-   "views": 10497,
-   "alcance": 6559,
+   "views": 10499,
+   "alcance": 6564,
    "compart": 144,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -368,8 +368,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3159,
-   "alcance": 2003,
+   "views": 3169,
+   "alcance": 2006,
    "compart": 21,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -377,7 +377,7 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2669,
+   "views": 2671,
    "alcance": 2155,
    "compart": 28,
    "formato": "reels",
@@ -398,7 +398,7 @@
  "canais": {
   "instagram": 1255,
   "comentario": 263,
-  "whatsapp": 1053
+  "whatsapp": 1055
  },
  "por_dia": [
   [
@@ -683,9 +683,9 @@
   ],
   [
    "2026-12-29",
-   34
+   36
   ]
  ],
- "repositorio": 105,
- "total_publico": 2571
+ "repositorio": 106,
+ "total_publico": 2573
 }
