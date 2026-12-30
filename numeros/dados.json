@@ -1,15 +1,15 @@
 {
- "atualizado_em": "2026-12-30T14:41:33",
- "seguidores": 14452,
+ "atualizado_em": "2026-12-30T15:45:15",
+ "seguidores": 14453,
  "posts": 110,
  "t28": {
-  "views": 269213,
+  "views": 269413,
   "accounts_engaged": 8765,
-  "total_interactions": 16121,
-  "profile_views": 8449,
-  "likes": 10577,
+  "total_interactions": 16122,
+  "profile_views": 8452,
+  "likes": 10578,
   "comments": 618,
-  "shares": 2452,
+  "shares": 2453,
   "saves": 2165,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-30",
-   "valor": 980
+   "valor": 1054
   }
  ],
  "seguidores_serie": [
@@ -235,7 +235,7 @@
   },
   {
    "dia": "2026-12-29",
-   "valor": 0
+   "valor": 62
   },
   {
    "dia": "2026-12-30",
@@ -304,8 +304,8 @@
   {
    "grupo": "carrossel",
    "posts": 11,
-   "alcance": 1732.4,
-   "views": 2873.5,
+   "alcance": 1734.2,
+   "views": 2878.6,
    "compart": 26.3,
    "salvos": 10.1,
    "seguidores": 3.3,
@@ -314,8 +314,8 @@
   {
    "grupo": "reels",
    "posts": 39,
-   "alcance": 819.1,
-   "views": 1006.7,
+   "alcance": 819.5,
+   "views": 1007.5,
    "compart": 15.1,
    "salvos": 2.4,
    "seguidores": null,
@@ -324,8 +324,8 @@
  ],
  "top": [
   {
-   "views": 10630,
-   "alcance": 6640,
+   "views": 10644,
+   "alcance": 6647,
    "compart": 145,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -333,7 +333,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4085,
+   "views": 4086,
    "alcance": 3023,
    "compart": 4,
    "formato": "reels",
@@ -342,7 +342,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3759,
+   "views": 3760,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -351,7 +351,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3704,
+   "views": 3705,
    "alcance": 2511,
    "compart": 16,
    "formato": "carrossel",
@@ -369,7 +369,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3199,
+   "views": 3200,
    "alcance": 2014,
    "compart": 21,
    "formato": "carrossel",
@@ -398,7 +398,7 @@
  ],
  "canais": {
   "instagram": 1262,
-  "comentario": 263,
+  "comentario": 265,
   "whatsapp": 1067
  },
  "por_dia": [
@@ -688,9 +688,9 @@
   ],
   [
    "2026-12-30",
-   15
+   17
   ]
  ],
  "repositorio": 107,
- "total_publico": 2592
+ "total_publico": 2594
 }
