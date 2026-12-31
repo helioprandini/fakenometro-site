@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-30T20:53:39",
- "seguidores": 14452,
+ "atualizado_em": "2026-12-30T21:57:20",
+ "seguidores": 14454,
  "posts": 112,
  "t28": {
-  "views": 270244,
+  "views": 270445,
   "accounts_engaged": 8783,
-  "total_interactions": 16147,
-  "profile_views": 8459,
-  "likes": 10593,
+  "total_interactions": 16154,
+  "profile_views": 8464,
+  "likes": 10600,
   "comments": 618,
   "shares": 2462,
   "saves": 2165,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-30",
-   "valor": 1444
+   "valor": 1514
   }
  ],
  "seguidores_serie": [
@@ -304,8 +304,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1825.3,
-   "views": 3028.3,
+   "alcance": 1826.4,
+   "views": 3032.0,
    "compart": 29.0,
    "salvos": 10.8,
    "seguidores": 3.6,
@@ -314,8 +314,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 790.3,
-   "views": 973.0,
+   "alcance": 791.3,
+   "views": 974.5,
    "compart": 14.7,
    "salvos": 2.3,
    "seguidores": null,
@@ -324,8 +324,8 @@
  ],
  "top": [
   {
-   "views": 10692,
-   "alcance": 6681,
+   "views": 10709,
+   "alcance": 6685,
    "compart": 146,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -360,8 +360,8 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3314,
-   "alcance": 2711,
+   "views": 3315,
+   "alcance": 2715,
    "compart": 25,
    "formato": "reels",
    "quando": "2026-12-14",
@@ -369,7 +369,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3200,
+   "views": 3201,
    "alcance": 2014,
    "compart": 21,
    "formato": "carrossel",
