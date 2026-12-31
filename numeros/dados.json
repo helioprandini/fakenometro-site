@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-31T10:37:36",
- "seguidores": 14453,
+ "atualizado_em": "2026-12-31T11:40:54",
+ "seguidores": 14457,
  "posts": 112,
  "t28": {
-  "views": 259214,
+  "views": 259288,
   "accounts_engaged": 8539,
-  "total_interactions": 15721,
-  "profile_views": 8206,
-  "likes": 10310,
+  "total_interactions": 15722,
+  "profile_views": 8210,
+  "likes": 10311,
   "comments": 591,
   "shares": 2413,
   "saves": 2107,
@@ -121,11 +121,11 @@
   },
   {
    "dia": "2026-12-30",
-   "valor": 1768
+   "valor": 1770
   },
   {
    "dia": "2026-12-31",
-   "valor": 292
+   "valor": 307
   }
  ],
  "seguidores_serie": [
@@ -304,8 +304,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1836.9,
-   "views": 3052.3,
+   "alcance": 1837.5,
+   "views": 3053.5,
    "compart": 29.5,
    "salvos": 10.9,
    "seguidores": 3.6,
@@ -314,8 +314,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 795.2,
-   "views": 979.5,
+   "alcance": 795.8,
+   "views": 980.3,
    "compart": 14.8,
    "salvos": 2.3,
    "seguidores": null,
@@ -324,8 +324,8 @@
  ],
  "top": [
   {
-   "views": 10773,
-   "alcance": 6710,
+   "views": 10780,
+   "alcance": 6711,
    "compart": 146,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -342,7 +342,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3760,
+   "views": 3761,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -369,7 +369,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3203,
+   "views": 3204,
    "alcance": 2014,
    "compart": 21,
    "formato": "carrossel",
@@ -399,7 +399,7 @@
  "canais": {
   "instagram": 1273,
   "comentario": 270,
-  "whatsapp": 1081
+  "whatsapp": 1082
  },
  "por_dia": [
   [
@@ -692,9 +692,9 @@
   ],
   [
    "2026-12-31",
-   8
+   9
   ]
  ],
  "repositorio": 107,
- "total_publico": 2624
+ "total_publico": 2625
 }
