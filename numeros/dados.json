@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-31T16:59:18",
+ "atualizado_em": "2026-12-31T18:02:48",
  "seguidores": 14458,
  "posts": 112,
  "t28": {
-  "views": 259537,
+  "views": 259598,
   "accounts_engaged": 8539,
-  "total_interactions": 15738,
+  "total_interactions": 15740,
   "profile_views": 8218,
-  "likes": 10325,
+  "likes": 10327,
   "comments": 592,
   "shares": 2414,
   "saves": 2107,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-31",
-   "valor": 417
+   "valor": 433
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1844.4,
-   "views": 3065.5,
+   "alcance": 1844.8,
+   "views": 3067.6,
    "compart": 29.6,
    "salvos": 10.9,
    "seguidores": 3.6,
@@ -315,8 +315,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 796.8,
-   "views": 982.0,
+   "alcance": 797.2,
+   "views": 982.6,
    "compart": 14.8,
    "salvos": 2.3,
    "seguidores": null,
@@ -325,8 +325,8 @@
  ],
  "top": [
   {
-   "views": 10821,
-   "alcance": 6726,
+   "views": 10832,
+   "alcance": 6730,
    "compart": 146,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -379,8 +379,8 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2674,
-   "alcance": 2155,
+   "views": 2676,
+   "alcance": 2158,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -400,7 +400,7 @@
  "canais": {
   "instagram": 1277,
   "comentario": 271,
-  "whatsapp": 1083
+  "whatsapp": 1085
  },
  "por_dia": [
   [
@@ -693,9 +693,9 @@
   ],
   [
    "2026-12-31",
-   15
+   17
   ]
  ],
  "repositorio": 107,
- "total_publico": 2631
+ "total_publico": 2633
 }
