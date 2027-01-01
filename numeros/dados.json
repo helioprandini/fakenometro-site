@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2027-01-01T16:41:59",
+ "atualizado_em": "2027-01-01T17:39:36",
  "seguidores": 14453,
  "posts": 112,
  "t28": {
-  "views": 250690,
-  "accounts_engaged": 8363,
-  "total_interactions": 15298,
+  "views": 250765,
+  "accounts_engaged": 8369,
+  "total_interactions": 15301,
   "profile_views": 7927,
-  "likes": 10022,
+  "likes": 10025,
   "comments": 580,
   "shares": 2384,
   "saves": 2026,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2027-01-01",
-   "valor": 379
+   "valor": 396
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1898.4,
-   "views": 3100.7,
+   "alcance": 1901.4,
+   "views": 3101.5,
    "compart": 29.7,
    "salvos": 11.1,
    "seguidores": 3.6,
@@ -315,8 +315,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 800.3,
-   "views": 987.0,
+   "alcance": 800.5,
+   "views": 987.3,
    "compart": 14.8,
    "salvos": 2.3,
    "seguidores": null,
@@ -325,8 +325,8 @@
  ],
  "top": [
   {
-   "views": 10936,
-   "alcance": 6812,
+   "views": 10941,
+   "alcance": 6836,
    "compart": 147,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -334,7 +334,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4090,
+   "views": 4091,
    "alcance": 3028,
    "compart": 4,
    "formato": "reels",
@@ -379,8 +379,8 @@
    "titulo": "O que vocês mais perguntaram de 20 a 26 de dezembro para o fakenometro."
   },
   {
-   "views": 2676,
-   "alcance": 2158,
+   "views": 2677,
+   "alcance": 2161,
    "compart": 28,
    "formato": "reels",
    "quando": "2026-12-16",
@@ -400,7 +400,7 @@
  "canais": {
   "instagram": 1279,
   "comentario": 272,
-  "whatsapp": 1090
+  "whatsapp": 1093
  },
  "por_dia": [
   [
@@ -697,9 +697,9 @@
   ],
   [
    "2027-01-01",
-   4
+   7
   ]
  ],
  "repositorio": 107,
- "total_publico": 2641
+ "total_publico": 2644
 }
