@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-31T22:49:55",
- "seguidores": 14458,
+ "atualizado_em": "2026-12-31T23:53:10",
+ "seguidores": 14457,
  "posts": 112,
  "t28": {
-  "views": 260038,
+  "views": 260155,
   "accounts_engaged": 8552,
-  "total_interactions": 15753,
-  "profile_views": 8219,
-  "likes": 10337,
+  "total_interactions": 15755,
+  "profile_views": 8220,
+  "likes": 10339,
   "comments": 592,
   "shares": 2416,
   "saves": 2108,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-31",
-   "valor": 534
+   "valor": 565
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1853.5,
-   "views": 3076.9,
+   "alcance": 1855.9,
+   "views": 3080.9,
    "compart": 29.7,
    "salvos": 10.9,
    "seguidores": 3.6,
@@ -315,8 +315,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 798.1,
-   "views": 983.9,
+   "alcance": 798.4,
+   "views": 984.3,
    "compart": 14.8,
    "salvos": 2.3,
    "seguidores": null,
@@ -325,7 +325,7 @@
  ],
  "top": [
   {
-   "views": 10853,
+   "views": 10859,
    "alcance": 6748,
    "compart": 147,
    "formato": "carrossel",
@@ -334,7 +334,7 @@
    "titulo": "O governo vai descontar uma parte de cada Pix que você receber em 2027? Diaristas, pedreir"
   },
   {
-   "views": 4086,
+   "views": 4087,
    "alcance": 3023,
    "compart": 4,
    "formato": "reels",
@@ -400,7 +400,7 @@
  "canais": {
   "instagram": 1278,
   "comentario": 271,
-  "whatsapp": 1087
+  "whatsapp": 1088
  },
  "por_dia": [
   [
@@ -693,9 +693,9 @@
   ],
   [
    "2026-12-31",
-   20
+   21
   ]
  ],
  "repositorio": 107,
- "total_publico": 2636
+ "total_publico": 2637
 }
