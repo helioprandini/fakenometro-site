@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2027-01-01T01:59:41",
+ "atualizado_em": "2027-01-01T03:02:48",
  "seguidores": 14457,
  "posts": 112,
  "t28": {
-  "views": 260370,
+  "views": 260459,
   "accounts_engaged": 8552,
-  "total_interactions": 15756,
+  "total_interactions": 15758,
   "profile_views": 8220,
-  "likes": 10340,
+  "likes": 10342,
   "comments": 592,
   "shares": 2416,
   "saves": 2108,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2026-12-31",
-   "valor": 612
+   "valor": 632
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1859.4,
-   "views": 3085.4,
+   "alcance": 1862.0,
+   "views": 3087.5,
    "compart": 29.7,
    "salvos": 10.9,
    "seguidores": 3.6,
@@ -315,8 +315,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 798.6,
-   "views": 984.6,
+   "alcance": 798.8,
+   "views": 984.8,
    "compart": 14.8,
    "salvos": 2.3,
    "seguidores": null,
@@ -325,8 +325,8 @@
  ],
  "top": [
   {
-   "views": 10875,
-   "alcance": 6751,
+   "views": 10877,
+   "alcance": 6759,
    "compart": 147,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -343,7 +343,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3761,
+   "views": 3762,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -370,7 +370,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3210,
+   "views": 3212,
    "alcance": 2019,
    "compart": 21,
    "formato": "carrossel",
