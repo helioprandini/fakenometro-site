@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2027-01-01T15:05:59",
+ "atualizado_em": "2027-01-01T15:37:47",
  "seguidores": 14453,
  "posts": 112,
  "t28": {
-  "views": 250573,
+  "views": 250622,
   "accounts_engaged": 8363,
-  "total_interactions": 15294,
+  "total_interactions": 15297,
   "profile_views": 7926,
-  "likes": 10018,
+  "likes": 10021,
   "comments": 580,
   "shares": 2384,
   "saves": 2026,
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2027-01-01",
-   "valor": 331
+   "valor": 342
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1894.2,
-   "views": 3098.5,
+   "alcance": 1894.8,
+   "views": 3099.4,
    "compart": 29.7,
    "salvos": 11.1,
    "seguidores": 3.6,
@@ -325,7 +325,7 @@
  ],
  "top": [
   {
-   "views": 10919,
+   "views": 10923,
    "alcance": 6794,
    "compart": 147,
    "formato": "carrossel",
@@ -370,7 +370,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3216,
+   "views": 3220,
    "alcance": 2019,
    "compart": 21,
    "formato": "carrossel",
@@ -400,7 +400,7 @@
  "canais": {
   "instagram": 1278,
   "comentario": 272,
-  "whatsapp": 1089
+  "whatsapp": 1090
  },
  "por_dia": [
   [
@@ -697,9 +697,9 @@
   ],
   [
    "2027-01-01",
-   2
+   3
   ]
  ],
  "repositorio": 107,
- "total_publico": 2639
+ "total_publico": 2640
 }
