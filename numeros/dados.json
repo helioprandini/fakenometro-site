@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2027-01-01T20:50:09",
- "seguidores": 14466,
+ "atualizado_em": "2027-01-01T21:54:10",
+ "seguidores": 14488,
  "posts": 113,
  "t28": {
-  "views": 252229,
-  "accounts_engaged": 8392,
-  "total_interactions": 15356,
-  "profile_views": 7948,
-  "likes": 10067,
+  "views": 253163,
+  "accounts_engaged": 8419,
+  "total_interactions": 15399,
+  "profile_views": 7970,
+  "likes": 10106,
   "comments": 580,
-  "shares": 2391,
-  "saves": 2032,
+  "shares": 2392,
+  "saves": 2035,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2027-01-01",
-   "valor": 1512
+   "valor": 2207
   }
  ],
  "seguidores_serie": [
@@ -305,8 +305,8 @@
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1904.4,
-   "views": 3103.1,
+   "alcance": 1906.2,
+   "views": 3105.0,
    "compart": 29.7,
    "salvos": 11.1,
    "seguidores": 3.6,
@@ -315,8 +315,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 811.8,
-   "views": 1001.3,
+   "alcance": 818.5,
+   "views": 1008.8,
    "compart": 14.9,
    "salvos": 2.3,
    "seguidores": null,
@@ -325,8 +325,8 @@
  ],
  "top": [
   {
-   "views": 10955,
-   "alcance": 6852,
+   "views": 10970,
+   "alcance": 6870,
    "compart": 147,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -370,7 +370,7 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3220,
+   "views": 3223,
    "alcance": 2019,
    "compart": 21,
    "formato": "carrossel",
@@ -400,7 +400,7 @@
  "canais": {
   "instagram": 1279,
   "comentario": 272,
-  "whatsapp": 1093
+  "whatsapp": 1094
  },
  "por_dia": [
   [
@@ -697,9 +697,9 @@
   ],
   [
    "2027-01-01",
-   7
+   8
   ]
  ],
  "repositorio": 107,
- "total_publico": 2644
+ "total_publico": 2645
 }
