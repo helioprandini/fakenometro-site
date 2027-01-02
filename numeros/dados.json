@@ -1,16 +1,16 @@
 {
- "atualizado_em": "2027-01-02T05:47:57",
- "seguidores": 14570,
+ "atualizado_em": "2027-01-02T06:50:51",
+ "seguidores": 14590,
  "posts": 113,
  "t28": {
-  "views": 247420,
-  "accounts_engaged": 8205,
-  "total_interactions": 14835,
-  "profile_views": 7729,
-  "likes": 9829,
+  "views": 248048,
+  "accounts_engaged": 8222,
+  "total_interactions": 14872,
+  "profile_views": 7756,
+  "likes": 9860,
   "comments": 572,
-  "shares": 2244,
-  "saves": 1912,
+  "shares": 2246,
+  "saves": 1915,
   "follows_and_unfollows": 0,
   "profile_links_taps": 0
  },
@@ -125,7 +125,7 @@
   },
   {
    "dia": "2027-01-02",
-   "valor": 101
+   "valor": 493
   }
  ],
  "seguidores_serie": [
@@ -301,14 +301,14 @@
   "2026-12-30": 1,
   "2026-12-31": 1,
   "2027-01-01": 3,
-  "2027-01-02": 2
+  "2027-01-02": 3
  },
  "formatos": [
   {
    "grupo": "carrossel",
    "posts": 10,
-   "alcance": 1915.3,
-   "views": 3117.0,
+   "alcance": 1917.7,
+   "views": 3122.1,
    "compart": 29.7,
    "salvos": 11.1,
    "seguidores": 3.6,
@@ -317,8 +317,8 @@
   {
    "grupo": "reels",
    "posts": 40,
-   "alcance": 835.5,
-   "views": 1029.2,
+   "alcance": 838.0,
+   "views": 1033.6,
    "compart": 15.0,
    "salvos": 2.4,
    "seguidores": null,
@@ -327,8 +327,8 @@
  ],
  "top": [
   {
-   "views": 11039,
-   "alcance": 6920,
+   "views": 11063,
+   "alcance": 6933,
    "compart": 147,
    "formato": "carrossel",
    "quando": "2026-12-22",
@@ -345,7 +345,7 @@
    "titulo": "O deputado André Janones foi excluído da OAB? Em parte. O Tribunal de Ética da OAB de Mina"
   },
   {
-   "views": 3762,
+   "views": 3763,
    "alcance": 1586,
    "compart": 10,
    "formato": "carrossel",
@@ -354,7 +354,7 @@
    "titulo": "O que vocês mais perguntaram de 13 a 19 de dezembro, com o que a gente achou e a fonte. Te"
   },
   {
-   "views": 3705,
+   "views": 3708,
    "alcance": 2511,
    "compart": 16,
    "formato": "carrossel",
@@ -363,7 +363,7 @@
    "titulo": "Suas comprinhas na internet vão ficar mais caras? Em parte. O Congresso aprovou a Cide-Dig"
   },
   {
-   "views": 3317,
+   "views": 3318,
    "alcance": 2715,
    "compart": 25,
    "formato": "reels",
@@ -372,8 +372,8 @@
    "titulo": "Polícia alertou para a saída de 50 mil presos até 18 de dezembro? O alerta atribuído à pol"
   },
   {
-   "views": 3239,
-   "alcance": 2027,
+   "views": 3244,
+   "alcance": 2030,
    "compart": 21,
    "formato": "carrossel",
    "quando": "2026-12-27",
@@ -390,7 +390,7 @@
    "titulo": "O governo mexeu no prêmio da Mega-Sena? Confere. A Medida Provisória 1.407, assinada em 10"
   },
   {
-   "views": 2536,
+   "views": 2538,
    "alcance": 2052,
    "compart": 91,
    "formato": "reels",
@@ -402,7 +402,7 @@
  "canais": {
   "instagram": 1282,
   "comentario": 273,
-  "whatsapp": 1097
+  "whatsapp": 1098
  },
  "por_dia": [
   [
@@ -703,9 +703,9 @@
   ],
   [
    "2027-01-02",
-   4
+   5
   ]
  ],
  "repositorio": 107,
- "total_publico": 2652
+ "total_publico": 2653
 }
